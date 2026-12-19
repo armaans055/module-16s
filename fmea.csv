@@ -1,0 +1,6 @@
+Process Step,Potential Failure Mode,Potential Failure Effect,SEV,Potential Causes,OCC,Current Process Controls,DET,RPN,Action Recommended
+Cell monitoring,Open cell tap,Cell voltage misread,9,Loose sense lead,3,Open-wire test at startup and every 100 scans,3,81,Inject an open circuit at each of the 17 taps.
+Cell monitoring,Thermistor reads low,Overheating goes unseen,10,Sensor lifts off cell,3,Eight sensor range checks,8,240,Secure each sensor. Test loss of contact.
+Power control,Balancer stays on,Cell drains or overheats,9,Switch fails short,2,Mask readback and timed clear,9,162,Add independent current sensing and cutoff.
+Power control,Precharge incomplete,Inrush at main closure,9,Bus reading biased high,3,95% bus check and 1 s timeout,6,162,Cross-check bus voltage before closure.
+Power control,Contactor welds shut,Bus stays live after shutdown,10,Contact arcing,2,Auxiliary contact check within 100 ms,4,80,Verify bus discharge and independent isolation.
