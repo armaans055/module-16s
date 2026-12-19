@@ -1,28 +1,25 @@
 name: verify project
-on:
-  push:
-    branches: [main]
-    paths: ['.github/workflows/verify.yml']
+on: [push, pull_request]
+permissions:
+  contents: read
 jobs:
-  unpack:
-    if: github.event.before == 'cb27b187fc1217c3867e3c51dfbbc1b9b6c87b9f' && github.repository == 'armaans055/module-16s'
+  verify:
     runs-on: ubuntu-latest
-    permissions:
-      contents: write
     steps:
       - uses: actions/checkout@v6
-      - name: expand verified design
+        with:
+          persist-credentials: false
+      - run: python3 verify.py
+      - name: check risk scores
         run: |
-          echo 'a2ec53aa60e2d44e6b1d0009672b37d690aae47987f62024552050b6a1efcd35  module-16s.zip' | sha256sum -c -
-          python3 -m zipfile -e module-16s.zip .
-          mkdir -p docs
-          git mv master-layout.png master-sheet.png monitor-layout.png monitor-sheet.png fmea.csv fmea.pdf fmea.png docs/
-          mv -f overview.md README.md
-          cmp master.pdf boards/master.pdf
-          cmp monitor.pdf boards/monitor.pdf
-          cmp stackup.pdf boards/stackup.pdf
-          python3 verify.py
-          git rm module-16s.zip master.pdf monitor.pdf stackup.pdf
-          git add -A
-          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'publish hardware firmware and simulations'
-          git push origin HEAD:main
+          python3 - <<'PY'
+          import csv
+          with open('docs/fmea.csv', encoding='utf-8-sig') as f:
+              rows = list(csv.DictReader(f))
+          assert rows
+          for row in rows:
+              s, o, d = [int(row[key]) for key in ('SEV', 'OCC', 'DET')]
+              assert all(1 <= n <= 10 for n in (s, o, d))
+              assert s * o * d == int(row['RPN'])
+              assert s < 9 or row['Action Recommended'].strip()
+          PY
