@@ -1,0 +1,13 @@
+Cable_m,Clock_source,SCK_kHz,Period_ns,Early_edge_ns,Minimum_period_ns,Period_floor_margin_ns,ADI_cable_margin_ns,Screen
+2,HSI16 high at 30C div32,502.5,1990.0498,0,1990.0498,990.0498,1066.4098,within
+2,ideal div16,1000,1000.0,0,1000.0,0.0,76.36,within
+2,ideal div16 with jitter,1000,1000.0,1,999.0,-1.0,75.36,derate
+2,HSI16 high at 30C div16,1005.0,995.0249,0,995.0249,-4.9751,71.3849,derate
+2,qualified target 990k +0.5%,994.95,1005.0756,2,1003.0756,3.0756,79.4356,within
+2,backoff 950k +0.5%,954.75,1047.3946,2,1045.3946,45.3946,121.7546,within
+10,HSI16 high at 30C div32,502.5,1990.0498,0,1990.0498,990.0498,997.6098,within
+10,ideal div16,1000,1000.0,0,1000.0,0.0,7.56,within
+10,ideal div16 with jitter,1000,1000.0,1,999.0,-1.0,6.56,derate
+10,HSI16 high at 30C div16,1005.0,995.0249,0,995.0249,-4.9751,2.5849,derate
+10,qualified target 990k +0.5%,994.95,1005.0756,2,1003.0756,3.0756,10.6356,within
+10,backoff 950k +0.5%,954.75,1047.3946,2,1045.3946,45.3946,52.9546,within

@@ -1,0 +1,82 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-19T15:20:37",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.9",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/97697f84-2386-546d-a92a-49e8b3924473",
+            "violations": []
+        },
+        {
+            "path": "/Power/",
+            "uuid_path": "/97697f84-2386-546d-a92a-49e8b3924473/996b9d4d-2b11-5700-99bd-5f3d833887c3",
+            "violations": []
+        },
+        {
+            "path": "/Control/",
+            "uuid_path": "/97697f84-2386-546d-a92a-49e8b3924473/31d82714-179a-5f32-90dd-0730731c6758",
+            "violations": []
+        },
+        {
+            "path": "/CAN FD/",
+            "uuid_path": "/97697f84-2386-546d-a92a-49e8b3924473/3d310a18-f339-5afc-94f6-079c97484d73",
+            "violations": []
+        },
+        {
+            "path": "/isoSPI/",
+            "uuid_path": "/97697f84-2386-546d-a92a-49e8b3924473/8aeabb9d-cac3-5bd6-b05d-07a7778b1394",
+            "violations": []
+        },
+        {
+            "path": "/Current sense/",
+            "uuid_path": "/97697f84-2386-546d-a92a-49e8b3924473/7e7daea4-42d0-501c-8aa9-108b3eb3529a",
+            "violations": []
+        },
+        {
+            "path": "/Voltage sense/",
+            "uuid_path": "/97697f84-2386-546d-a92a-49e8b3924473/c581dfb4-086c-5dbb-b245-61104bbe70e4",
+            "violations": []
+        },
+        {
+            "path": "/Interlock and feedback/",
+            "uuid_path": "/97697f84-2386-546d-a92a-49e8b3924473/4bcd9acd-90f6-52e0-83d5-5be3e05f16a2",
+            "violations": []
+        },
+        {
+            "path": "/Coil drivers/",
+            "uuid_path": "/97697f84-2386-546d-a92a-49e8b3924473/8b81a4ef-96a4-53d3-b336-4ce9e96a0eb6",
+            "violations": []
+        },
+        {
+            "path": "/Mechanical/",
+            "uuid_path": "/97697f84-2386-546d-a92a-49e8b3924473/d5a1883a-90c3-556c-ae15-2575b74966a1",
+            "violations": []
+        }
+    ],
+    "source": "master.kicad_sch"
+}

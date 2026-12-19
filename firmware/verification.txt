@@ -1,0 +1,9 @@
+pass command PEC and 19 donor selections
+pass open wire arithmetic including endpoint heuristic
+pass sequence wrap startup interlock and contactor order
+pass stale bus shutdown timeout fault latch and welded feedback
+pass temperature HVIL overcurrent channel mask pack mismatch and communication faults
+pass ARM ELF Thumb reset 0x0800005d SP 0x20018000 vector segment 3632 bytes
+pass ten auxiliary failures, single pulse, eight inhibitions and mock IO write, clear and interlock faults
+pass ARM ELF Thumb reset 0x0800005d SP 0x20018000 vector segment 3632 bytes
+pass ARM ELF Thumb reset 0x0800005d SP 0x20018000 vector segment 4324 bytes

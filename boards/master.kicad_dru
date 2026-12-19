@@ -1,0 +1,3 @@
+(version 1)
+(rule "Shunt isolation" (condition "(A.NetName == 'GND_ISO' || A.NetName == '+5V_ISO' || A.NetName == 'SHUNT_N' || A.NetName == 'SHUNT_P' || A.NetName == 'IN_N' || A.NetName == 'IN_P') && B.NetName != 'GND_ISO' && B.NetName != '+5V_ISO' && B.NetName != 'SHUNT_N' && B.NetName != 'SHUNT_P' && B.NetName != 'IN_N' && B.NetName != 'IN_P' && B.NetName != ''") (constraint clearance (min 5mm)))
+(rule "Cable isolation" (condition "(A.NetName == 'J3_IP' || A.NetName == 'J3_IM') && B.NetName != 'J3_IP' && B.NetName != 'J3_IM' && B.NetName != '' && !B.NetName.startsWith('unconnected-(T1-')") (constraint clearance (min 3mm)))

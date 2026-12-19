@@ -1,0 +1,4494 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>master.kicad_sch</source>
+    <date>2026-12-19T15:20:20</date>
+    <tool>Eeschema 10.0.9</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>Functional index</title>
+        <company>16S    /    MASTER     +     ENGINEERING REVIEW</company>
+        <rev>B</rev>
+        <date>2026-12-19</date>
+        <source>master.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="2" name="/Power/" tstamps="/996b9d4d-2b11-5700-99bd-5f3d833887c3/">
+      <title_block>
+        <title>Power</title>
+        <company>16S    /    MASTER     +     ENGINEERING REVIEW</company>
+        <rev>B</rev>
+        <date>2026-12-19</date>
+        <source>master.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="3" name="/Control/" tstamps="/31d82714-179a-5f32-90dd-0730731c6758/">
+      <title_block>
+        <title>Control</title>
+        <company>16S    /    MASTER     +     ENGINEERING REVIEW</company>
+        <rev>B</rev>
+        <date>2026-12-19</date>
+        <source>master.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="4" name="/CAN FD/" tstamps="/3d310a18-f339-5afc-94f6-079c97484d73/">
+      <title_block>
+        <title>CAN FD</title>
+        <company>16S    /    MASTER     +     ENGINEERING REVIEW</company>
+        <rev>B</rev>
+        <date>2026-12-19</date>
+        <source>master.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="5" name="/isoSPI/" tstamps="/8aeabb9d-cac3-5bd6-b05d-07a7778b1394/">
+      <title_block>
+        <title>isoSPI</title>
+        <company>16S    /    MASTER     +     ENGINEERING REVIEW</company>
+        <rev>B</rev>
+        <date>2026-12-19</date>
+        <source>master.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="6" name="/Current sense/" tstamps="/7e7daea4-42d0-501c-8aa9-108b3eb3529a/">
+      <title_block>
+        <title>Current sense</title>
+        <company>16S    /    MASTER     +     ENGINEERING REVIEW</company>
+        <rev>B</rev>
+        <date>2026-12-19</date>
+        <source>master.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="7" name="/Voltage sense/" tstamps="/c581dfb4-086c-5dbb-b245-61104bbe70e4/">
+      <title_block>
+        <title>Voltage sense</title>
+        <company>16S    /    MASTER     +     ENGINEERING REVIEW</company>
+        <rev>B</rev>
+        <date>2026-12-19</date>
+        <source>master.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="8" name="/Interlock and feedback/" tstamps="/4bcd9acd-90f6-52e0-83d5-5be3e05f16a2/">
+      <title_block>
+        <title>Interlock and feedback</title>
+        <company>16S    /    MASTER     +     ENGINEERING REVIEW</company>
+        <rev>B</rev>
+        <date>2026-12-19</date>
+        <source>master.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="9" name="/Coil drivers/" tstamps="/8b81a4ef-96a4-53d3-b336-4ce9e96a0eb6/">
+      <title_block>
+        <title>Coil drivers</title>
+        <company>16S    /    MASTER     +     ENGINEERING REVIEW</company>
+        <rev>B</rev>
+        <date>2026-12-19</date>
+        <source>master.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="10" name="/Mechanical/" tstamps="/d5a1883a-90c3-556c-ae15-2575b74966a1/">
+      <title_block>
+        <title>Mechanical</title>
+        <company>16S    /    MASTER     +     ENGINEERING REVIEW</company>
+        <rev>B</rev>
+        <date>2026-12-19</date>
+        <source>master.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C15">
+      <value>4.7u</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Rating">10 V 0603</field>
+        <field name="MPN">GRM188R61A475KE15D</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M16" part="master_C15" description=""/>
+      <property name="Rating" value="10 V 0603"/>
+      <property name="MPN" value="GRM188R61A475KE15D"/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="master_power.kicad_sch"/>
+      <sheetpath names="/Power/" tstamps="/996b9d4d-2b11-5700-99bd-5f3d833887c3/"/>
+      <tstamps>bc71e171-c736-5a4f-8a80-0d7947a67f06</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D5">
+      <value>ESD 5V</value>
+      <footprint>Diode_SMD:D_SOD-323</footprint>
+      <fields>
+        <field name="Rating">5 V bidirectional</field>
+        <field name="MPN">PESD5V0S1BA,115</field>
+        <field name="Footprint">Diode_SMD:D_SOD-323</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M16" part="master_D5" description=""/>
+      <property name="Rating" value="5 V bidirectional"/>
+      <property name="MPN" value="PESD5V0S1BA,115"/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="master_power.kicad_sch"/>
+      <sheetpath names="/Power/" tstamps="/996b9d4d-2b11-5700-99bd-5f3d833887c3/"/>
+      <tstamps>ee871548-8c8c-56d3-b5c4-7fc937da6fed</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D6">
+      <value>ESD 5V</value>
+      <footprint>Diode_SMD:D_SOD-323</footprint>
+      <fields>
+        <field name="Rating">5 V bidirectional</field>
+        <field name="MPN">PESD5V0S1BA,115</field>
+        <field name="Footprint">Diode_SMD:D_SOD-323</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M16" part="master_D6" description=""/>
+      <property name="Rating" value="5 V bidirectional"/>
+      <property name="MPN" value="PESD5V0S1BA,115"/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="master_power.kicad_sch"/>
+      <sheetpath names="/Power/" tstamps="/996b9d4d-2b11-5700-99bd-5f3d833887c3/"/>
+      <tstamps>7e81afbe-c9f0-520a-8ee4-e6f59a8efa88</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D19">
+      <value>Green</value>
+      <footprint>LED_SMD:LED_0603_1608Metric</footprint>
+      <fields>
+        <field name="Rating">20 mA max</field>
+        <field name="MPN">LTST-C190KGKT</field>
+        <field name="Footprint">LED_SMD:LED_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M16" part="master_D19" description=""/>
+      <property name="Rating" value="20 mA max"/>
+      <property name="MPN" value="LTST-C190KGKT"/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="master_power.kicad_sch"/>
+      <sheetpath names="/Power/" tstamps="/996b9d4d-2b11-5700-99bd-5f3d833887c3/"/>
+      <tstamps>31b288c9-acf7-591a-82b9-a83663326e42</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J1">
+      <value>1x4</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="Rating">2.54 mm THT</field>
+        <field name="MPN">TSW-104-07-G-S</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M16" part="master_J1" description=""/>
+      <property name="Rating" value="2.54 mm THT"/>
+      <property name="MPN" value="TSW-104-07-G-S"/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="master_power.kicad_sch"/>
+      <sheetpath names="/Power/" tstamps="/996b9d4d-2b11-5700-99bd-5f3d833887c3/"/>
+      <tstamps>9e4b5eaa-8d72-58b9-b544-25e8cff76aff</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="4"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R23">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Rating">1% 0.1 W 0603</field>
+        <field name="MPN">RC0603FR-071KL</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M16" part="master_R23" description=""/>
+      <property name="Rating" value="1% 0.1 W 0603"/>
+      <property name="MPN" value="RC0603FR-071KL"/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="master_power.kicad_sch"/>
+      <sheetpath names="/Power/" tstamps="/996b9d4d-2b11-5700-99bd-5f3d833887c3/"/>
+      <tstamps>a59add38-5588-59be-80ea-d9872057a475</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP1">
+      <value>GND</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.0mm</footprint>
+      <fields>
+        <field name="Rating"/>
+        <field name="MPN"/>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M16" part="master_TP1" description=""/>
+      <property name="Rating" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="master_power.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/Power/" tstamps="/996b9d4d-2b11-5700-99bd-5f3d833887c3/"/>
+      <tstamps>dbb851ed-fca6-5bdb-826a-3558023e3d48</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP2">
+      <value>3V3</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.0mm</footprint>
+      <fields>
+        <field name="Rating"/>
+        <field name="MPN"/>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M16" part="master_TP2" description=""/>
+      <property name="Rating" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="master_power.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/Power/" tstamps="/996b9d4d-2b11-5700-99bd-5f3d833887c3/"/>
+      <tstamps>89367926-1b72-514b-b827-8948ff5b1e4d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP3">
+      <value>5V</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.0mm</footprint>
+      <fields>
+        <field name="Rating"/>
+        <field name="MPN"/>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M16" part="master_TP3" description=""/>
+      <property name="Rating" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="master_power.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/Power/" tstamps="/996b9d4d-2b11-5700-99bd-5f3d833887c3/"/>
+      <tstamps>096a8b59-e294-5711-8184-268f7768a987</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C1">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Rating">16 V 0603</field>
+        <field name="MPN">GRM188R71C104KA01D</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M16" part="master_C1" description=""/>
+      <property name="Rating" value="16 V 0603"/>
+      <property name="MPN" value="GRM188R71C104KA01D"/>
+      <property name="Sheetname" value="Control"/>
+      <property name="Sheetfile" value="master_control.kicad_sch"/>
+      <sheetpath names="/Control/" tstamps="/31d82714-179a-5f32-90dd-0730731c6758/"/>
+      <tstamps>327cb46f-0f17-5a5d-9738-91d587f8b49b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C2">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Rating">16 V 0603</field>
+        <field name="MPN">GRM188R71C104KA01D</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M16" part="master_C2" description=""/>
+      <property name="Rating" value="16 V 0603"/>
+      <property name="MPN" value="GRM188R71C104KA01D"/>
+      <property name="Sheetname" value="Control"/>
+      <property name="Sheetfile" value="master_control.kicad_sch"/>
+      <sheetpath names="/Control/" tstamps="/31d82714-179a-5f32-90dd-0730731c6758/"/>
+      <tstamps>cb166e42-6e2f-5d7f-85a7-0b6367f8e331</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C3">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Rating">16 V 0603</field>
+        <field name="MPN">GRM188R71C104KA01D</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M16" part="master_C3" description=""/>
+      <property name="Rating" value="16 V 0603"/>
+      <property name="MPN" value="GRM188R71C104KA01D"/>
+      <property name="Sheetname" value="Control"/>
+      <property name="Sheetfile" value="master_control.kicad_sch"/>
+      <sheetpath names="/Control/" tstamps="/31d82714-179a-5f32-90dd-0730731c6758/"/>
+      <tstamps>7157afd5-0368-5bea-8831-e29e9ef783df</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C4">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Rating">16 V 0603</field>
+        <field name="MPN">GRM188R71C104KA01D</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M16" part="master_C4" description=""/>
+      <property name="Rating" value="16 V 0603"/>
+      <property name="MPN" value="GRM188R71C104KA01D"/>
+      <property name="Sheetname" value="Control"/>
+      <property name="Sheetfile" value="master_control.kicad_sch"/>
+      <sheetpath names="/Control/" tstamps="/31d82714-179a-5f32-90dd-0730731c6758/"/>
+      <tstamps>a6ce4878-1bab-56d7-8455-658e251fed9b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C5">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Rating">16 V 0603</field>
+        <field name="MPN">GRM188R71C104KA01D</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M16" part="master_C5" description=""/>
+      <property name="Rating" value="16 V 0603"/>
+      <property name="MPN" value="GRM188R71C104KA01D"/>
+      <property name="Sheetname" value="Control"/>
+      <property name="Sheetfile" value="master_control.kicad_sch"/>
+      <sheetpath names="/Control/" tstamps="/31d82714-179a-5f32-90dd-0730731c6758/"/>
+      <tstamps>87ea4fb3-f910-5c60-9c3c-416015dded0e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C6">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Rating">16 V 0603</field>
+        <field name="MPN">GRM188R71C104KA01D</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M16" part="master_C6" description=""/>
+      <property name="Rating" value="16 V 0603"/>
+      <property name="MPN" value="GRM188R71C104KA01D"/>
+      <property name="Sheetname" value="Control"/>
+      <property name="Sheetfile" value="master_control.kicad_sch"/>
+      <sheetpath names="/Control/" tstamps="/31d82714-179a-5f32-90dd-0730731c6758/"/>
+      <tstamps>9da3def9-cec0-526e-b98e-47ebdd74fb07</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C14">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Rating">16 V 0603</field>
+        <field name="MPN">GRM188R71C104KA01D</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M16" part="master_C14" description=""/>
+      <property name="Rating" value="16 V 0603"/>
+      <property name="MPN" value="GRM188R71C104KA01D"/>
+      <property name="Sheetname" value="Control"/>
+      <property name="Sheetfile" value="master_control.kicad_sch"/>
+      <sheetpath names="/Control/" tstamps="/31d82714-179a-5f32-90dd-0730731c6758/"/>
+      <tstamps>59e9ae6b-d341-581d-95b9-15e4f72ad503</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D12">
+      <value>ESD 5V</value>
+      <footprint>Diode_SMD:D_SOD-323</footprint>
+      <fields>
+        <field name="Rating">5 V bidirectional</field>
+        <field name="MPN">PESD5V0S1BA,115</field>
+        <field name="Footprint">Diode_SMD:D_SOD-323</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M16" part="master_D12" description=""/>
+      <property name="Rating" value="5 V bidirectional"/>
+      <property name="MPN" value="PESD5V0S1BA,115"/>
+      <property name="Sheetname" value="Control"/>
+      <property name="Sheetfile" value="master_control.kicad_sch"/>
+      <sheetpath names="/Control/" tstamps="/31d82714-179a-5f32-90dd-0730731c6758/"/>
+      <tstamps>7e555ad3-7c75-5fbc-b127-e028458f6794</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D13">
+      <value>ESD 5V</value>
+      <footprint>Diode_SMD:D_SOD-323</footprint>
+      <fields>
+        <field name="Rating">5 V bidirectional</field>
+        <field name="MPN">PESD5V0S1BA,115</field>
+        <field name="Footprint">Diode_SMD:D_SOD-323</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M16" part="master_D13" description=""/>
+      <property name="Rating" value="5 V bidirectional"/>
+      <property name="MPN" value="PESD5V0S1BA,115"/>
+      <property name="Sheetname" value="Control"/>
+      <property name="Sheetfile" value="master_control.kicad_sch"/>
+      <sheetpath names="/Control/" tstamps="/31d82714-179a-5f32-90dd-0730731c6758/"/>
+      <tstamps>b131d48c-7966-5172-b940-ea621d402090</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D14">
+      <value>ESD 5V</value>
+      <footprint>Diode_SMD:D_SOD-323</footprint>
+      <fields>
+        <field name="Rating">5 V bidirectional</field>
+        <field name="MPN">PESD5V0S1BA,115</field>
+        <field name="Footprint">Diode_SMD:D_SOD-323</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M16" part="master_D14" description=""/>
+      <property name="Rating" value="5 V bidirectional"/>
+      <property name="MPN" value="PESD5V0S1BA,115"/>
+      <property name="Sheetname" value="Control"/>
+      <property name="Sheetfile" value="master_control.kicad_sch"/>
+      <sheetpath names="/Control/" tstamps="/31d82714-179a-5f32-90dd-0730731c6758/"/>
+      <tstamps>c3c35e79-48f1-5ff3-ab0a-1b3a9d079943</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J7">
+      <value>1x5</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="Rating">2.54 mm THT</field>
+        <field name="MPN">TSW-105-07-G-S</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M16" part="master_J7" description=""/>
+      <property name="Rating" value="2.54 mm THT"/>
+      <property name="MPN" value="TSW-105-07-G-S"/>
+      <property name="Sheetname" value="Control"/>
+      <property name="Sheetfile" value="master_control.kicad_sch"/>
+      <sheetpath names="/Control/" tstamps="/31d82714-179a-5f32-90dd-0730731c6758/"/>
+      <tstamps>cc953fdd-bfdb-533b-a281-1f5b5d7830dc</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="5"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R9">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Rating">1% 0.1 W 0603</field>
+        <field name="MPN">RC0603FR-0710KL</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M16" part="master_R9" description=""/>
+      <property name="Rating" value="1% 0.1 W 0603"/>
+      <property name="MPN" value="RC0603FR-0710KL"/>
+      <property name="Sheetname" value="Control"/>
+      <property name="Sheetfile" value="master_control.kicad_sch"/>
+      <sheetpath names="/Control/" tstamps="/31d82714-179a-5f32-90dd-0730731c6758/"/>
+      <tstamps>a168f3d5-a42d-579d-aae1-14b5b78a9f5d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U1">
+      <value>STM32G474RET6</value>
+      <footprint>Package_QFP:LQFP-64_10x10mm_P0.5mm</footprint>
+      <fields>
+        <field name="Rating">3.3 V</field>
+        <field name="MPN">STM32G474RET6</field>
+        <field name="Footprint">Package_QFP:LQFP-64_10x10mm_P0.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M16" part="master_U1" description=""/>
+      <property name="Rating" value="3.3 V"/>
+      <property name="MPN" value="STM32G474RET6"/>
+      <property name="Sheetname" value="Control"/>
+      <property name="Sheetfile" value="master_control.kicad_sch"/>
+      <sheetpath names="/Control/" tstamps="/31d82714-179a-5f32-90dd-0730731c6758/"/>
+      <tstamps>d9502eac-4560-5e05-8c83-735a2ff3301b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="14"/>
+            <pin num="15"/>
+            <pin num="16"/>
+            <pin num="17"/>
+            <pin num="18"/>
+            <pin num="19"/>
+            <pin num="20"/>
+            <pin num="21"/>
+            <pin num="22"/>
+            <pin num="23"/>
+            <pin num="24"/>
+            <pin num="25"/>
+            <pin num="26"/>
+            <pin num="27"/>
+            <pin num="28"/>
+            <pin num="29"/>
+            <pin num="30"/>
+            <pin num="31"/>
+            <pin num="32"/>
+            <pin num="64"/>
+            <pin num="63"/>
+            <pin num="62"/>
+            <pin num="61"/>
+            <pin num="60"/>
+            <pin num="59"/>
+            <pin num="58"/>
+            <pin num="57"/>
+            <pin num="56"/>
+            <pin num="55"/>
+            <pin num="54"/>
+            <pin num="53"/>
+            <pin num="52"/>
+            <pin num="51"/>
+            <pin num="50"/>
+            <pin num="49"/>
+            <pin num="48"/>
+            <pin num="47"/>
+            <pin num="46"/>
+            <pin num="45"/>
+            <pin num="44"/>
+            <pin num="43"/>
+            <pin num="42"/>
+            <pin num="41"/>
+            <pin num="40"/>
+            <pin num="39"/>
+            <pin num="38"/>
+            <pin num="37"/>
+            <pin num="36"/>
+            <pin num="35"/>
+            <pin num="34"/>
+            <pin num="33"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C7">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Rating">16 V 0603</field>
+        <field name="MPN">GRM188R71C104KA01D</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M16" part="master_C7" description=""/>
+      <property name="Rating" value="16 V 0603"/>
+      <property name="MPN" value="GRM188R71C104KA01D"/>
+      <property name="Sheetname" value="CAN FD"/>
+      <property name="Sheetfile" value="master_can_fd.kicad_sch"/>
+      <sheetpath names="/CAN FD/" tstamps="/3d310a18-f339-5afc-94f6-079c97484d73/"/>
+      <tstamps>f65d5620-5310-5eac-bee9-0cd6d637c4a5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C8">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Rating">16 V 0603</field>
+        <field name="MPN">GRM188R71C104KA01D</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M16" part="master_C8" description=""/>
+      <property name="Rating" value="16 V 0603"/>
+      <property name="MPN" value="GRM188R71C104KA01D"/>
+      <property name="Sheetname" value="CAN FD"/>
+      <property name="Sheetfile" value="master_can_fd.kicad_sch"/>
+      <sheetpath names="/CAN FD/" tstamps="/3d310a18-f339-5afc-94f6-079c97484d73/"/>
+      <tstamps>5c1fc43b-c842-5576-857d-4eebfcef42fe</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D3">
+      <value>PESD1CAN</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <fields>
+        <field name="Rating">24 V standoff</field>
+        <field name="MPN">PESD1CAN,215</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M16" part="master_D3" description=""/>
+      <property name="Rating" value="24 V standoff"/>
+      <property name="MPN" value="PESD1CAN,215"/>
+      <property name="Sheetname" value="CAN FD"/>
+      <property name="Sheetfile" value="master_can_fd.kicad_sch"/>
+      <sheetpath names="/CAN FD/" tstamps="/3d310a18-f339-5afc-94f6-079c97484d73/"/>
+      <tstamps>792a7284-6c20-5723-babf-cb01a6e8c880</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J2">
+      <value>1x3</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="Rating">2.54 mm THT</field>
+        <field name="MPN">TSW-103-07-G-S</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M16" part="master_J2" description=""/>
+      <property name="Rating" value="2.54 mm THT"/>
+      <property name="MPN" value="TSW-103-07-G-S"/>
+      <property name="Sheetname" value="CAN FD"/>
+      <property name="Sheetfile" value="master_can_fd.kicad_sch"/>
+      <sheetpath names="/CAN FD/" tstamps="/3d310a18-f339-5afc-94f6-079c97484d73/"/>
+      <tstamps>b0fb6a9d-fdf7-571c-8281-06e522d06e5f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R1">
+      <value>120</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Rating">1% 0.1 W 0603</field>
+        <field name="MPN">RC0603FR-07120RL</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M16" part="master_R1" description=""/>
+      <property name="Rating" value="1% 0.1 W 0603"/>
+      <property name="MPN" value="RC0603FR-07120RL"/>
+      <property name="Sheetname" value="CAN FD"/>
+      <property name="Sheetfile" value="master_can_fd.kicad_sch"/>
+      <sheetpath names="/CAN FD/" tstamps="/3d310a18-f339-5afc-94f6-079c97484d73/"/>
+      <tstamps>b3c050a7-666f-5785-b108-93dbae44ebd9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U2">
+      <value>TCAN1042HGVDRQ1</value>
+      <footprint>Package_SO:SOIC-8_3.9x4.9mm_P1.27mm</footprint>
+      <fields>
+        <field name="Rating">5 V / 3.3 V</field>
+        <field name="MPN">TCAN1042HGVDRQ1</field>
+        <field name="Footprint">Package_SO:SOIC-8_3.9x4.9mm_P1.27mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M16" part="master_U2" description=""/>
+      <property name="Rating" value="5 V / 3.3 V"/>
+      <property name="MPN" value="TCAN1042HGVDRQ1"/>
+      <property name="Sheetname" value="CAN FD"/>
+      <property name="Sheetfile" value="master_can_fd.kicad_sch"/>
+      <sheetpath names="/CAN FD/" tstamps="/3d310a18-f339-5afc-94f6-079c97484d73/"/>
+      <tstamps>f8cf0f2d-1f8d-5054-a321-25899a39abd9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="8"/>
+            <pin num="7"/>
+            <pin num="6"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C9">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Rating">16 V 0603</field>
+        <field name="MPN">GRM188R71C104KA01D</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M16" part="master_C9" description=""/>
+      <property name="Rating" value="16 V 0603"/>
+      <property name="MPN" value="GRM188R71C104KA01D"/>
+      <property name="Sheetname" value="isoSPI"/>
+      <property name="Sheetfile" value="master_isospi.kicad_sch"/>
+      <sheetpath names="/isoSPI/" tstamps="/8aeabb9d-cac3-5bd6-b05d-07a7778b1394/"/>
+      <tstamps>e1f1baca-dd25-5acd-abac-ebb38f6a81fd</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C10">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Rating">16 V 0603</field>
+        <field name="MPN">GRM188R71C104KA01D</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M16" part="master_C10" description=""/>
+      <property name="Rating" value="16 V 0603"/>
+      <property name="MPN" value="GRM188R71C104KA01D"/>
+      <property name="Sheetname" value="isoSPI"/>
+      <property name="Sheetfile" value="master_isospi.kicad_sch"/>
+      <sheetpath names="/isoSPI/" tstamps="/8aeabb9d-cac3-5bd6-b05d-07a7778b1394/"/>
+      <tstamps>aab05bbd-d273-5b86-abf2-4212993533cf</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C18">
+      <value>10n</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Rating">50 V 0603</field>
+        <field name="MPN">GRM188R71H103KA01D</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M16" part="master_C18" description=""/>
+      <property name="Rating" value="50 V 0603"/>
+      <property name="MPN" value="GRM188R71H103KA01D"/>
+      <property name="Sheetname" value="isoSPI"/>
+      <property name="Sheetfile" value="master_isospi.kicad_sch"/>
+      <sheetpath names="/isoSPI/" tstamps="/8aeabb9d-cac3-5bd6-b05d-07a7778b1394/"/>
+      <tstamps>a4b44944-c25d-501d-b928-23dc2d7ce428</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D4">
+      <value>ESD 5V</value>
+      <footprint>Diode_SMD:D_SOD-323</footprint>
+      <fields>
+        <field name="Rating">5 V bidirectional</field>
+        <field name="MPN">CDSOD323-T05LC</field>
+        <field name="Footprint">Diode_SMD:D_SOD-323</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M16" part="master_D4" description=""/>
+      <property name="Rating" value="5 V bidirectional"/>
+      <property name="MPN" value="CDSOD323-T05LC"/>
+      <property name="Sheetname" value="isoSPI"/>
+      <property name="Sheetfile" value="master_isospi.kicad_sch"/>
+      <sheetpath names="/isoSPI/" tstamps="/8aeabb9d-cac3-5bd6-b05d-07a7778b1394/"/>
+      <tstamps>31ce7041-83a6-59f7-8d74-31cbe866c3d6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J3">
+      <value>1x2</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="Rating">2.54 mm THT</field>
+        <field name="MPN">TSW-102-07-G-S</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M16" part="master_J3" description=""/>
+      <property name="Rating" value="2.54 mm THT"/>
+      <property name="MPN" value="TSW-102-07-G-S"/>
+      <property name="Sheetname" value="isoSPI"/>
+      <property name="Sheetfile" value="master_isospi.kicad_sch"/>
+      <sheetpath names="/isoSPI/" tstamps="/8aeabb9d-cac3-5bd6-b05d-07a7778b1394/"/>
+      <tstamps>6512d045-69f7-535b-b086-654d54c449c9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R2">
+      <value>1.5k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Rating">1% 0.1 W 0603</field>
+        <field name="MPN">RC0603FR-071K5L</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M16" part="master_R2" description=""/>
+      <property name="Rating" value="1% 0.1 W 0603"/>
+      <property name="MPN" value="RC0603FR-071K5L"/>
+      <property name="Sheetname" value="isoSPI"/>
+      <property name="Sheetfile" value="master_isospi.kicad_sch"/>
+      <sheetpath names="/isoSPI/" tstamps="/8aeabb9d-cac3-5bd6-b05d-07a7778b1394/"/>
+      <tstamps>7b1c683c-d9a9-5165-95ac-233d6c675688</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R3">
+      <value>634</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Rating">1% 0.1 W 0603</field>
+        <field name="MPN">RC0603FR-07634RL</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M16" part="master_R3" description=""/>
+      <property name="Rating" value="1% 0.1 W 0603"/>
+      <property name="MPN" value="RC0603FR-07634RL"/>
+      <property name="Sheetname" value="isoSPI"/>
+      <property name="Sheetfile" value="master_isospi.kicad_sch"/>
+      <sheetpath names="/isoSPI/" tstamps="/8aeabb9d-cac3-5bd6-b05d-07a7778b1394/"/>
+      <tstamps>b6c3ddca-ee1d-5a31-a3d8-c3c5df007597</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R4">
+      <value>100</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Rating">1% 0.1 W 0603</field>
+        <field name="MPN">RC0603FR-07100RL</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M16" part="master_R4" description=""/>
+      <property name="Rating" value="1% 0.1 W 0603"/>
+      <property name="MPN" value="RC0603FR-07100RL"/>
+      <property name="Sheetname" value="isoSPI"/>
+      <property name="Sheetfile" value="master_isospi.kicad_sch"/>
+      <sheetpath names="/isoSPI/" tstamps="/8aeabb9d-cac3-5bd6-b05d-07a7778b1394/"/>
+      <tstamps>aa9ca25a-2e87-5852-a7bb-c1d8bda58bdb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R5">
+      <value>4.7k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Rating">1% 0.1 W 0603</field>
+        <field name="MPN">RC0603FR-074K7L</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M16" part="master_R5" description=""/>
+      <property name="Rating" value="1% 0.1 W 0603"/>
+      <property name="MPN" value="RC0603FR-074K7L"/>
+      <property name="Sheetname" value="isoSPI"/>
+      <property name="Sheetfile" value="master_isospi.kicad_sch"/>
+      <sheetpath names="/isoSPI/" tstamps="/8aeabb9d-cac3-5bd6-b05d-07a7778b1394/"/>
+      <tstamps>9225a96c-b3ea-5458-ad53-e4246fb75652</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R6">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Rating">1% 0.1 W 0603</field>
+        <field name="MPN">RC0603FR-0710KL</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M16" part="master_R6" description=""/>
+      <property name="Rating" value="1% 0.1 W 0603"/>
+      <property name="MPN" value="RC0603FR-0710KL"/>
+      <property name="Sheetname" value="isoSPI"/>
+      <property name="Sheetfile" value="master_isospi.kicad_sch"/>
+      <sheetpath names="/isoSPI/" tstamps="/8aeabb9d-cac3-5bd6-b05d-07a7778b1394/"/>
+      <tstamps>bff79a9b-5676-59cb-bc42-2acbedb39800</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="T1">
+      <value>SM91502ALA-E</value>
+      <footprint>Module16:SM91502AL</footprint>
+      <fields>
+        <field name="Rating">1:1</field>
+        <field name="MPN">SM91502ALA-E</field>
+        <field name="Footprint">Module16:SM91502AL</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M16" part="master_T1" description=""/>
+      <property name="Rating" value="1:1"/>
+      <property name="MPN" value="SM91502ALA-E"/>
+      <property name="Sheetname" value="isoSPI"/>
+      <property name="Sheetfile" value="master_isospi.kicad_sch"/>
+      <sheetpath names="/isoSPI/" tstamps="/8aeabb9d-cac3-5bd6-b05d-07a7778b1394/"/>
+      <tstamps>772cd81d-f842-5e9c-9eec-a570f20daa7c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="6"/>
+            <pin num="5"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U3">
+      <value>LTC6820IMS#PBF</value>
+      <footprint>Package_SO:MSOP-16_3x4.039mm_P0.5mm</footprint>
+      <fields>
+        <field name="Rating">5 V / 3.3 V</field>
+        <field name="MPN">LTC6820IMS#PBF</field>
+        <field name="Footprint">Package_SO:MSOP-16_3x4.039mm_P0.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M16" part="master_U3" description=""/>
+      <property name="Rating" value="5 V / 3.3 V"/>
+      <property name="MPN" value="LTC6820IMS#PBF"/>
+      <property name="Sheetname" value="isoSPI"/>
+      <property name="Sheetfile" value="master_isospi.kicad_sch"/>
+      <sheetpath names="/isoSPI/" tstamps="/8aeabb9d-cac3-5bd6-b05d-07a7778b1394/"/>
+      <tstamps>b37d7d58-7b12-538d-a8af-f898ed934def</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="16"/>
+            <pin num="15"/>
+            <pin num="14"/>
+            <pin num="13"/>
+            <pin num="12"/>
+            <pin num="11"/>
+            <pin num="10"/>
+            <pin num="9"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C11">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Rating">16 V 0603</field>
+        <field name="MPN">GRM188R71C104KA01D</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M16" part="master_C11" description=""/>
+      <property name="Rating" value="16 V 0603"/>
+      <property name="MPN" value="GRM188R71C104KA01D"/>
+      <property name="Sheetname" value="Current sense"/>
+      <property name="Sheetfile" value="master_current_sense.kicad_sch"/>
+      <sheetpath names="/Current sense/" tstamps="/7e7daea4-42d0-501c-8aa9-108b3eb3529a/"/>
+      <tstamps>e8299fe1-0280-519e-a20a-66072b39132d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C12">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Rating">16 V 0603</field>
+        <field name="MPN">GRM188R71C104KA01D</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M16" part="master_C12" description=""/>
+      <property name="Rating" value="16 V 0603"/>
+      <property name="MPN" value="GRM188R71C104KA01D"/>
+      <property name="Sheetname" value="Current sense"/>
+      <property name="Sheetfile" value="master_current_sense.kicad_sch"/>
+      <sheetpath names="/Current sense/" tstamps="/7e7daea4-42d0-501c-8aa9-108b3eb3529a/"/>
+      <tstamps>94a863c8-b9f0-5ea9-a02f-448e990d51a4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C13">
+      <value>1n</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Rating">50 V 0603</field>
+        <field name="MPN">GRM1885C1H102JA01D</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M16" part="master_C13" description=""/>
+      <property name="Rating" value="50 V 0603"/>
+      <property name="MPN" value="GRM1885C1H102JA01D"/>
+      <property name="Sheetname" value="Current sense"/>
+      <property name="Sheetfile" value="master_current_sense.kicad_sch"/>
+      <sheetpath names="/Current sense/" tstamps="/7e7daea4-42d0-501c-8aa9-108b3eb3529a/"/>
+      <tstamps>c1653916-5424-58b9-8091-7f8b2a5ca4e9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D10">
+      <value>ESD 5V</value>
+      <footprint>Diode_SMD:D_SOD-323</footprint>
+      <fields>
+        <field name="Rating">5 V bidirectional</field>
+        <field name="MPN">PESD5V0S1BA,115</field>
+        <field name="Footprint">Diode_SMD:D_SOD-323</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M16" part="master_D10" description=""/>
+      <property name="Rating" value="5 V bidirectional"/>
+      <property name="MPN" value="PESD5V0S1BA,115"/>
+      <property name="Sheetname" value="Current sense"/>
+      <property name="Sheetfile" value="master_current_sense.kicad_sch"/>
+      <sheetpath names="/Current sense/" tstamps="/7e7daea4-42d0-501c-8aa9-108b3eb3529a/"/>
+      <tstamps>a00042df-d124-5bad-bd6c-59b37245456f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D11">
+      <value>ESD 5V</value>
+      <footprint>Diode_SMD:D_SOD-323</footprint>
+      <fields>
+        <field name="Rating">5 V bidirectional</field>
+        <field name="MPN">PESD5V0S1BA,115</field>
+        <field name="Footprint">Diode_SMD:D_SOD-323</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M16" part="master_D11" description=""/>
+      <property name="Rating" value="5 V bidirectional"/>
+      <property name="MPN" value="PESD5V0S1BA,115"/>
+      <property name="Sheetname" value="Current sense"/>
+      <property name="Sheetfile" value="master_current_sense.kicad_sch"/>
+      <sheetpath names="/Current sense/" tstamps="/7e7daea4-42d0-501c-8aa9-108b3eb3529a/"/>
+      <tstamps>f9a983d6-a5b6-54d2-bcf7-37f99dc62b0d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J4">
+      <value>1x4</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="Rating">2.54 mm THT</field>
+        <field name="MPN">TSW-104-07-G-S</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M16" part="master_J4" description=""/>
+      <property name="Rating" value="2.54 mm THT"/>
+      <property name="MPN" value="TSW-104-07-G-S"/>
+      <property name="Sheetname" value="Current sense"/>
+      <property name="Sheetfile" value="master_current_sense.kicad_sch"/>
+      <sheetpath names="/Current sense/" tstamps="/7e7daea4-42d0-501c-8aa9-108b3eb3529a/"/>
+      <tstamps>5926fc78-0757-589d-b1a6-180fb1a155e3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="4"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R7">
+      <value>10</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Rating">1% 0.1 W 0603</field>
+        <field name="MPN">RC0603FR-0710RL</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M16" part="master_R7" description=""/>
+      <property name="Rating" value="1% 0.1 W 0603"/>
+      <property name="MPN" value="RC0603FR-0710RL"/>
+      <property name="Sheetname" value="Current sense"/>
+      <property name="Sheetfile" value="master_current_sense.kicad_sch"/>
+      <sheetpath names="/Current sense/" tstamps="/7e7daea4-42d0-501c-8aa9-108b3eb3529a/"/>
+      <tstamps>4d022c32-17ce-5315-a0f3-ca2c589d09f0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R8">
+      <value>10</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Rating">1% 0.1 W 0603</field>
+        <field name="MPN">RC0603FR-0710RL</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M16" part="master_R8" description=""/>
+      <property name="Rating" value="1% 0.1 W 0603"/>
+      <property name="MPN" value="RC0603FR-0710RL"/>
+      <property name="Sheetname" value="Current sense"/>
+      <property name="Sheetfile" value="master_current_sense.kicad_sch"/>
+      <sheetpath names="/Current sense/" tstamps="/7e7daea4-42d0-501c-8aa9-108b3eb3529a/"/>
+      <tstamps>64e3c0da-d1e8-5750-9b53-6c4fa1b51849</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP5">
+      <value>ADC_P</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.0mm</footprint>
+      <fields>
+        <field name="Rating"/>
+        <field name="MPN"/>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M16" part="master_TP5" description=""/>
+      <property name="Rating" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="Current sense"/>
+      <property name="Sheetfile" value="master_current_sense.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/Current sense/" tstamps="/7e7daea4-42d0-501c-8aa9-108b3eb3529a/"/>
+      <tstamps>3061a03e-5f02-5b5b-b29e-153daf8c3e19</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP6">
+      <value>ADC_N</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.0mm</footprint>
+      <fields>
+        <field name="Rating"/>
+        <field name="MPN"/>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M16" part="master_TP6" description=""/>
+      <property name="Rating" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="Current sense"/>
+      <property name="Sheetfile" value="master_current_sense.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/Current sense/" tstamps="/7e7daea4-42d0-501c-8aa9-108b3eb3529a/"/>
+      <tstamps>c63cb8c1-05c5-5107-9f52-43de61224398</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U4">
+      <value>AMC1300BDWVR</value>
+      <footprint>Package_SO:SOIC-8_7.5x5.85mm_P1.27mm</footprint>
+      <fields>
+        <field name="Rating">+/-250 mV</field>
+        <field name="MPN">AMC1300BDWVR</field>
+        <field name="Footprint">Package_SO:SOIC-8_7.5x5.85mm_P1.27mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M16" part="master_U4" description=""/>
+      <property name="Rating" value="+/-250 mV"/>
+      <property name="MPN" value="AMC1300BDWVR"/>
+      <property name="Sheetname" value="Current sense"/>
+      <property name="Sheetfile" value="master_current_sense.kicad_sch"/>
+      <sheetpath names="/Current sense/" tstamps="/7e7daea4-42d0-501c-8aa9-108b3eb3529a/"/>
+      <tstamps>477bcf86-6e0c-53a9-a5d8-252268abed66</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="8"/>
+            <pin num="7"/>
+            <pin num="6"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C16">
+      <value>1n</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Rating">50 V 0603</field>
+        <field name="MPN">GRM1885C1H102JA01D</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M16" part="master_C16" description=""/>
+      <property name="Rating" value="50 V 0603"/>
+      <property name="MPN" value="GRM1885C1H102JA01D"/>
+      <property name="Sheetname" value="Voltage sense"/>
+      <property name="Sheetfile" value="master_voltage_sense.kicad_sch"/>
+      <sheetpath names="/Voltage sense/" tstamps="/c581dfb4-086c-5dbb-b245-61104bbe70e4/"/>
+      <tstamps>67ee2209-2a22-58f0-9927-b6a72ccf8393</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C17">
+      <value>1n</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Rating">50 V 0603</field>
+        <field name="MPN">GRM1885C1H102JA01D</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M16" part="master_C17" description=""/>
+      <property name="Rating" value="50 V 0603"/>
+      <property name="MPN" value="GRM1885C1H102JA01D"/>
+      <property name="Sheetname" value="Voltage sense"/>
+      <property name="Sheetfile" value="master_voltage_sense.kicad_sch"/>
+      <sheetpath names="/Voltage sense/" tstamps="/c581dfb4-086c-5dbb-b245-61104bbe70e4/"/>
+      <tstamps>5d597532-8c73-5c07-ae38-3a2c6d510841</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D8">
+      <value>ESD 5V</value>
+      <footprint>Diode_SMD:D_SOD-323</footprint>
+      <fields>
+        <field name="Rating">5 V bidirectional</field>
+        <field name="MPN">PESD5V0S1BA,115</field>
+        <field name="Footprint">Diode_SMD:D_SOD-323</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M16" part="master_D8" description=""/>
+      <property name="Rating" value="5 V bidirectional"/>
+      <property name="MPN" value="PESD5V0S1BA,115"/>
+      <property name="Sheetname" value="Voltage sense"/>
+      <property name="Sheetfile" value="master_voltage_sense.kicad_sch"/>
+      <sheetpath names="/Voltage sense/" tstamps="/c581dfb4-086c-5dbb-b245-61104bbe70e4/"/>
+      <tstamps>3e08e771-d72e-5c4c-a7c5-0ef2106b65bb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D9">
+      <value>ESD 5V</value>
+      <footprint>Diode_SMD:D_SOD-323</footprint>
+      <fields>
+        <field name="Rating">5 V bidirectional</field>
+        <field name="MPN">PESD5V0S1BA,115</field>
+        <field name="Footprint">Diode_SMD:D_SOD-323</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M16" part="master_D9" description=""/>
+      <property name="Rating" value="5 V bidirectional"/>
+      <property name="MPN" value="PESD5V0S1BA,115"/>
+      <property name="Sheetname" value="Voltage sense"/>
+      <property name="Sheetfile" value="master_voltage_sense.kicad_sch"/>
+      <sheetpath names="/Voltage sense/" tstamps="/c581dfb4-086c-5dbb-b245-61104bbe70e4/"/>
+      <tstamps>5fbb6003-4f2a-5f80-a1ad-85dcaa969de2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J8">
+      <value>1x3</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="Rating">2.54 mm THT</field>
+        <field name="MPN">TSW-103-07-G-S</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M16" part="master_J8" description=""/>
+      <property name="Rating" value="2.54 mm THT"/>
+      <property name="MPN" value="TSW-103-07-G-S"/>
+      <property name="Sheetname" value="Voltage sense"/>
+      <property name="Sheetfile" value="master_voltage_sense.kicad_sch"/>
+      <sheetpath names="/Voltage sense/" tstamps="/c581dfb4-086c-5dbb-b245-61104bbe70e4/"/>
+      <tstamps>57bd29a0-be45-508e-83c4-c6be3e0add94</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R15">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Rating">1% 0.1 W 0603</field>
+        <field name="MPN">RC0603FR-071KL</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M16" part="master_R15" description=""/>
+      <property name="Rating" value="1% 0.1 W 0603"/>
+      <property name="MPN" value="RC0603FR-071KL"/>
+      <property name="Sheetname" value="Voltage sense"/>
+      <property name="Sheetfile" value="master_voltage_sense.kicad_sch"/>
+      <sheetpath names="/Voltage sense/" tstamps="/c581dfb4-086c-5dbb-b245-61104bbe70e4/"/>
+      <tstamps>a29fe0f1-27fd-5d3a-a27d-68d4ef0a9b47</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R16">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Rating">1% 0.1 W 0603</field>
+        <field name="MPN">RC0603FR-071KL</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M16" part="master_R16" description=""/>
+      <property name="Rating" value="1% 0.1 W 0603"/>
+      <property name="MPN" value="RC0603FR-071KL"/>
+      <property name="Sheetname" value="Voltage sense"/>
+      <property name="Sheetfile" value="master_voltage_sense.kicad_sch"/>
+      <sheetpath names="/Voltage sense/" tstamps="/c581dfb4-086c-5dbb-b245-61104bbe70e4/"/>
+      <tstamps>bb9ae48b-147e-52ca-bb16-3658617975fb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D7">
+      <value>ESD 5V</value>
+      <footprint>Diode_SMD:D_SOD-323</footprint>
+      <fields>
+        <field name="Rating">5 V bidirectional</field>
+        <field name="MPN">PESD5V0S1BA,115</field>
+        <field name="Footprint">Diode_SMD:D_SOD-323</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M16" part="master_D7" description=""/>
+      <property name="Rating" value="5 V bidirectional"/>
+      <property name="MPN" value="PESD5V0S1BA,115"/>
+      <property name="Sheetname" value="Interlock and feedback"/>
+      <property name="Sheetfile" value="master_interlock_and_feedback.kicad_sch"/>
+      <sheetpath names="/Interlock and feedback/" tstamps="/4bcd9acd-90f6-52e0-83d5-5be3e05f16a2/"/>
+      <tstamps>0a2f4c42-aef3-54f9-b212-5c4e446d61dc</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D15">
+      <value>ESD 5V</value>
+      <footprint>Diode_SMD:D_SOD-323</footprint>
+      <fields>
+        <field name="Rating">5 V bidirectional</field>
+        <field name="MPN">PESD5V0S1BA,115</field>
+        <field name="Footprint">Diode_SMD:D_SOD-323</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M16" part="master_D15" description=""/>
+      <property name="Rating" value="5 V bidirectional"/>
+      <property name="MPN" value="PESD5V0S1BA,115"/>
+      <property name="Sheetname" value="Interlock and feedback"/>
+      <property name="Sheetfile" value="master_interlock_and_feedback.kicad_sch"/>
+      <sheetpath names="/Interlock and feedback/" tstamps="/4bcd9acd-90f6-52e0-83d5-5be3e05f16a2/"/>
+      <tstamps>254888ef-dfca-5b4d-9d9b-b90ebf90bfc8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D16">
+      <value>ESD 5V</value>
+      <footprint>Diode_SMD:D_SOD-323</footprint>
+      <fields>
+        <field name="Rating">5 V bidirectional</field>
+        <field name="MPN">PESD5V0S1BA,115</field>
+        <field name="Footprint">Diode_SMD:D_SOD-323</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M16" part="master_D16" description=""/>
+      <property name="Rating" value="5 V bidirectional"/>
+      <property name="MPN" value="PESD5V0S1BA,115"/>
+      <property name="Sheetname" value="Interlock and feedback"/>
+      <property name="Sheetfile" value="master_interlock_and_feedback.kicad_sch"/>
+      <sheetpath names="/Interlock and feedback/" tstamps="/4bcd9acd-90f6-52e0-83d5-5be3e05f16a2/"/>
+      <tstamps>c8bd5fdf-5a8f-5864-9a5f-2f3de76d3162</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D17">
+      <value>ESD 5V</value>
+      <footprint>Diode_SMD:D_SOD-323</footprint>
+      <fields>
+        <field name="Rating">5 V bidirectional</field>
+        <field name="MPN">PESD5V0S1BA,115</field>
+        <field name="Footprint">Diode_SMD:D_SOD-323</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M16" part="master_D17" description=""/>
+      <property name="Rating" value="5 V bidirectional"/>
+      <property name="MPN" value="PESD5V0S1BA,115"/>
+      <property name="Sheetname" value="Interlock and feedback"/>
+      <property name="Sheetfile" value="master_interlock_and_feedback.kicad_sch"/>
+      <sheetpath names="/Interlock and feedback/" tstamps="/4bcd9acd-90f6-52e0-83d5-5be3e05f16a2/"/>
+      <tstamps>519c8e7f-e6e5-5575-baa7-11df53397c4d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D18">
+      <value>ESD 5V</value>
+      <footprint>Diode_SMD:D_SOD-323</footprint>
+      <fields>
+        <field name="Rating">5 V bidirectional</field>
+        <field name="MPN">PESD5V0S1BA,115</field>
+        <field name="Footprint">Diode_SMD:D_SOD-323</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M16" part="master_D18" description=""/>
+      <property name="Rating" value="5 V bidirectional"/>
+      <property name="MPN" value="PESD5V0S1BA,115"/>
+      <property name="Sheetname" value="Interlock and feedback"/>
+      <property name="Sheetfile" value="master_interlock_and_feedback.kicad_sch"/>
+      <sheetpath names="/Interlock and feedback/" tstamps="/4bcd9acd-90f6-52e0-83d5-5be3e05f16a2/"/>
+      <tstamps>69ebe39f-b3a6-56de-a6eb-d5a6cd9b5e65</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J6">
+      <value>1x2</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="Rating">2.54 mm THT</field>
+        <field name="MPN">TSW-102-07-G-S</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M16" part="master_J6" description=""/>
+      <property name="Rating" value="2.54 mm THT"/>
+      <property name="MPN" value="TSW-102-07-G-S"/>
+      <property name="Sheetname" value="Interlock and feedback"/>
+      <property name="Sheetfile" value="master_interlock_and_feedback.kicad_sch"/>
+      <sheetpath names="/Interlock and feedback/" tstamps="/4bcd9acd-90f6-52e0-83d5-5be3e05f16a2/"/>
+      <tstamps>5d2ea7bc-3a78-5864-bebf-2dcfa093adc5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J9">
+      <value>1x4</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="Rating">2.54 mm THT</field>
+        <field name="MPN">TSW-104-07-G-S</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M16" part="master_J9" description=""/>
+      <property name="Rating" value="2.54 mm THT"/>
+      <property name="MPN" value="TSW-104-07-G-S"/>
+      <property name="Sheetname" value="Interlock and feedback"/>
+      <property name="Sheetfile" value="master_interlock_and_feedback.kicad_sch"/>
+      <sheetpath names="/Interlock and feedback/" tstamps="/4bcd9acd-90f6-52e0-83d5-5be3e05f16a2/"/>
+      <tstamps>042b4221-6626-5569-ae69-bb5ee8710d6f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="4"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R10">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Rating">1% 0.1 W 0603</field>
+        <field name="MPN">RC0603FR-071KL</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M16" part="master_R10" description=""/>
+      <property name="Rating" value="1% 0.1 W 0603"/>
+      <property name="MPN" value="RC0603FR-071KL"/>
+      <property name="Sheetname" value="Interlock and feedback"/>
+      <property name="Sheetfile" value="master_interlock_and_feedback.kicad_sch"/>
+      <sheetpath names="/Interlock and feedback/" tstamps="/4bcd9acd-90f6-52e0-83d5-5be3e05f16a2/"/>
+      <tstamps>eb2cd20a-f83e-5203-bb45-d331b4736b31</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R11">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Rating">1% 0.1 W 0603</field>
+        <field name="MPN">RC0603FR-0710KL</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M16" part="master_R11" description=""/>
+      <property name="Rating" value="1% 0.1 W 0603"/>
+      <property name="MPN" value="RC0603FR-0710KL"/>
+      <property name="Sheetname" value="Interlock and feedback"/>
+      <property name="Sheetfile" value="master_interlock_and_feedback.kicad_sch"/>
+      <sheetpath names="/Interlock and feedback/" tstamps="/4bcd9acd-90f6-52e0-83d5-5be3e05f16a2/"/>
+      <tstamps>bb9d625d-4d6a-5742-b90d-c18f8ff5cc39</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R17">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Rating">1% 0.1 W 0603</field>
+        <field name="MPN">RC0603FR-071KL</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M16" part="master_R17" description=""/>
+      <property name="Rating" value="1% 0.1 W 0603"/>
+      <property name="MPN" value="RC0603FR-071KL"/>
+      <property name="Sheetname" value="Interlock and feedback"/>
+      <property name="Sheetfile" value="master_interlock_and_feedback.kicad_sch"/>
+      <sheetpath names="/Interlock and feedback/" tstamps="/4bcd9acd-90f6-52e0-83d5-5be3e05f16a2/"/>
+      <tstamps>f53b1e7c-937e-58f6-a6dc-ccd285272d45</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R18">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Rating">1% 0.1 W 0603</field>
+        <field name="MPN">RC0603FR-071KL</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M16" part="master_R18" description=""/>
+      <property name="Rating" value="1% 0.1 W 0603"/>
+      <property name="MPN" value="RC0603FR-071KL"/>
+      <property name="Sheetname" value="Interlock and feedback"/>
+      <property name="Sheetfile" value="master_interlock_and_feedback.kicad_sch"/>
+      <sheetpath names="/Interlock and feedback/" tstamps="/4bcd9acd-90f6-52e0-83d5-5be3e05f16a2/"/>
+      <tstamps>32d224d8-ed8a-5257-8d0e-a427864062c1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R19">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Rating">1% 0.1 W 0603</field>
+        <field name="MPN">RC0603FR-071KL</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M16" part="master_R19" description=""/>
+      <property name="Rating" value="1% 0.1 W 0603"/>
+      <property name="MPN" value="RC0603FR-071KL"/>
+      <property name="Sheetname" value="Interlock and feedback"/>
+      <property name="Sheetfile" value="master_interlock_and_feedback.kicad_sch"/>
+      <sheetpath names="/Interlock and feedback/" tstamps="/4bcd9acd-90f6-52e0-83d5-5be3e05f16a2/"/>
+      <tstamps>c828b31d-218b-5f9d-8dee-913538cba5b8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R20">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Rating">1% 0.1 W 0603</field>
+        <field name="MPN">RC0603FR-0710KL</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M16" part="master_R20" description=""/>
+      <property name="Rating" value="1% 0.1 W 0603"/>
+      <property name="MPN" value="RC0603FR-0710KL"/>
+      <property name="Sheetname" value="Interlock and feedback"/>
+      <property name="Sheetfile" value="master_interlock_and_feedback.kicad_sch"/>
+      <sheetpath names="/Interlock and feedback/" tstamps="/4bcd9acd-90f6-52e0-83d5-5be3e05f16a2/"/>
+      <tstamps>6e9d6877-75e5-5792-aa2b-fcdda3979d69</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R21">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Rating">1% 0.1 W 0603</field>
+        <field name="MPN">RC0603FR-0710KL</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M16" part="master_R21" description=""/>
+      <property name="Rating" value="1% 0.1 W 0603"/>
+      <property name="MPN" value="RC0603FR-0710KL"/>
+      <property name="Sheetname" value="Interlock and feedback"/>
+      <property name="Sheetfile" value="master_interlock_and_feedback.kicad_sch"/>
+      <sheetpath names="/Interlock and feedback/" tstamps="/4bcd9acd-90f6-52e0-83d5-5be3e05f16a2/"/>
+      <tstamps>4228516e-4874-57fb-a8aa-04270e35c84d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R22">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Rating">1% 0.1 W 0603</field>
+        <field name="MPN">RC0603FR-0710KL</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M16" part="master_R22" description=""/>
+      <property name="Rating" value="1% 0.1 W 0603"/>
+      <property name="MPN" value="RC0603FR-0710KL"/>
+      <property name="Sheetname" value="Interlock and feedback"/>
+      <property name="Sheetfile" value="master_interlock_and_feedback.kicad_sch"/>
+      <sheetpath names="/Interlock and feedback/" tstamps="/4bcd9acd-90f6-52e0-83d5-5be3e05f16a2/"/>
+      <tstamps>a14f0e67-1772-56d1-ab6f-93be3acb5b2e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D1">
+      <value>SS34</value>
+      <footprint>Diode_SMD:D_SMB</footprint>
+      <fields>
+        <field name="Rating">40 V</field>
+        <field name="MPN">SS34-13-F</field>
+        <field name="Footprint">Diode_SMD:D_SMB</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M16" part="master_D1" description=""/>
+      <property name="Rating" value="40 V"/>
+      <property name="MPN" value="SS34-13-F"/>
+      <property name="Sheetname" value="Coil drivers"/>
+      <property name="Sheetfile" value="master_coil_drivers.kicad_sch"/>
+      <sheetpath names="/Coil drivers/" tstamps="/8b81a4ef-96a4-53d3-b336-4ce9e96a0eb6/"/>
+      <tstamps>623425a8-9c46-5e89-86d3-a0bb5f7b9b29</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D2">
+      <value>SMBJ15A</value>
+      <footprint>Diode_SMD:D_SMB</footprint>
+      <fields>
+        <field name="Rating">15 V standoff</field>
+        <field name="MPN">SMBJ15A-13-F</field>
+        <field name="Footprint">Diode_SMD:D_SMB</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M16" part="master_D2" description=""/>
+      <property name="Rating" value="15 V standoff"/>
+      <property name="MPN" value="SMBJ15A-13-F"/>
+      <property name="Sheetname" value="Coil drivers"/>
+      <property name="Sheetfile" value="master_coil_drivers.kicad_sch"/>
+      <sheetpath names="/Coil drivers/" tstamps="/8b81a4ef-96a4-53d3-b336-4ce9e96a0eb6/"/>
+      <tstamps>c45078fd-c8c4-5013-b403-d0788bdaae7a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="F1">
+      <value>1A</value>
+      <footprint>Fuse:Fuse_1206_3216Metric</footprint>
+      <fields>
+        <field name="Rating">1 A</field>
+        <field name="MPN">0467001.NR</field>
+        <field name="Footprint">Fuse:Fuse_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M16" part="master_F1" description=""/>
+      <property name="Rating" value="1 A"/>
+      <property name="MPN" value="0467001.NR"/>
+      <property name="Sheetname" value="Coil drivers"/>
+      <property name="Sheetfile" value="master_coil_drivers.kicad_sch"/>
+      <sheetpath names="/Coil drivers/" tstamps="/8b81a4ef-96a4-53d3-b336-4ce9e96a0eb6/"/>
+      <tstamps>dde645b1-2019-585b-8cd6-d5688fe38a5f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J5">
+      <value>1x4</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="Rating">2.54 mm THT</field>
+        <field name="MPN">TSW-104-07-G-S</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M16" part="master_J5" description=""/>
+      <property name="Rating" value="2.54 mm THT"/>
+      <property name="MPN" value="TSW-104-07-G-S"/>
+      <property name="Sheetname" value="Coil drivers"/>
+      <property name="Sheetfile" value="master_coil_drivers.kicad_sch"/>
+      <sheetpath names="/Coil drivers/" tstamps="/8b81a4ef-96a4-53d3-b336-4ce9e96a0eb6/"/>
+      <tstamps>598065ab-682f-5d41-95de-b42a1b3fe71b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="4"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R12">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Rating">1% 0.1 W 0603</field>
+        <field name="MPN">RC0603FR-0710KL</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M16" part="master_R12" description=""/>
+      <property name="Rating" value="1% 0.1 W 0603"/>
+      <property name="MPN" value="RC0603FR-0710KL"/>
+      <property name="Sheetname" value="Coil drivers"/>
+      <property name="Sheetfile" value="master_coil_drivers.kicad_sch"/>
+      <sheetpath names="/Coil drivers/" tstamps="/8b81a4ef-96a4-53d3-b336-4ce9e96a0eb6/"/>
+      <tstamps>db96678a-db6c-5603-9d6c-443c2b53679d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R13">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Rating">1% 0.1 W 0603</field>
+        <field name="MPN">RC0603FR-0710KL</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M16" part="master_R13" description=""/>
+      <property name="Rating" value="1% 0.1 W 0603"/>
+      <property name="MPN" value="RC0603FR-0710KL"/>
+      <property name="Sheetname" value="Coil drivers"/>
+      <property name="Sheetfile" value="master_coil_drivers.kicad_sch"/>
+      <sheetpath names="/Coil drivers/" tstamps="/8b81a4ef-96a4-53d3-b336-4ce9e96a0eb6/"/>
+      <tstamps>d0a9f60d-db37-5628-8aae-16957782fde3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R14">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Rating">1% 0.1 W 0603</field>
+        <field name="MPN">RC0603FR-0710KL</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M16" part="master_R14" description=""/>
+      <property name="Rating" value="1% 0.1 W 0603"/>
+      <property name="MPN" value="RC0603FR-0710KL"/>
+      <property name="Sheetname" value="Coil drivers"/>
+      <property name="Sheetfile" value="master_coil_drivers.kicad_sch"/>
+      <sheetpath names="/Coil drivers/" tstamps="/8b81a4ef-96a4-53d3-b336-4ce9e96a0eb6/"/>
+      <tstamps>80f31e01-d1b8-5c5d-8065-d28f9797e03e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP4">
+      <value>COIL12</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.0mm</footprint>
+      <fields>
+        <field name="Rating"/>
+        <field name="MPN"/>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M16" part="master_TP4" description=""/>
+      <property name="Rating" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="Coil drivers"/>
+      <property name="Sheetfile" value="master_coil_drivers.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/Coil drivers/" tstamps="/8b81a4ef-96a4-53d3-b336-4ce9e96a0eb6/"/>
+      <tstamps>d3046462-8707-52db-b784-f25b674cc97e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U5">
+      <value>ULN2003ADR</value>
+      <footprint>Package_SO:SOIC-16_3.9x9.9mm_P1.27mm</footprint>
+      <fields>
+        <field name="Rating">50 V outputs</field>
+        <field name="MPN">ULN2003ADR</field>
+        <field name="Footprint">Package_SO:SOIC-16_3.9x9.9mm_P1.27mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M16" part="master_U5" description=""/>
+      <property name="Rating" value="50 V outputs"/>
+      <property name="MPN" value="ULN2003ADR"/>
+      <property name="Sheetname" value="Coil drivers"/>
+      <property name="Sheetfile" value="master_coil_drivers.kicad_sch"/>
+      <sheetpath names="/Coil drivers/" tstamps="/8b81a4ef-96a4-53d3-b336-4ce9e96a0eb6/"/>
+      <tstamps>c8730b8d-ed48-5b1d-be4f-5b250fadc079</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="16"/>
+            <pin num="15"/>
+            <pin num="14"/>
+            <pin num="13"/>
+            <pin num="12"/>
+            <pin num="11"/>
+            <pin num="10"/>
+            <pin num="9"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="FID1">
+      <value>Fiducial</value>
+      <footprint>Fiducial:Fiducial_1mm_Mask2mm</footprint>
+      <fields>
+        <field name="Rating"/>
+        <field name="MPN"/>
+        <field name="Footprint">Fiducial:Fiducial_1mm_Mask2mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M16" part="master_FID1" description=""/>
+      <property name="Rating" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="Mechanical"/>
+      <property name="Sheetfile" value="master_mechanical.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/Mechanical/" tstamps="/d5a1883a-90c3-556c-ae15-2575b74966a1/"/>
+      <tstamps>a11fc533-e5a9-5859-914b-35049793b921</tstamps>
+      <units>
+        <unit name="A">
+          <pins/>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="FID2">
+      <value>Fiducial</value>
+      <footprint>Fiducial:Fiducial_1mm_Mask2mm</footprint>
+      <fields>
+        <field name="Rating"/>
+        <field name="MPN"/>
+        <field name="Footprint">Fiducial:Fiducial_1mm_Mask2mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M16" part="master_FID2" description=""/>
+      <property name="Rating" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="Mechanical"/>
+      <property name="Sheetfile" value="master_mechanical.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/Mechanical/" tstamps="/d5a1883a-90c3-556c-ae15-2575b74966a1/"/>
+      <tstamps>d0c6835d-3fb0-5bd2-95ae-766054e5f521</tstamps>
+      <units>
+        <unit name="A">
+          <pins/>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="FID3">
+      <value>Fiducial</value>
+      <footprint>Fiducial:Fiducial_1mm_Mask2mm</footprint>
+      <fields>
+        <field name="Rating"/>
+        <field name="MPN"/>
+        <field name="Footprint">Fiducial:Fiducial_1mm_Mask2mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M16" part="master_FID3" description=""/>
+      <property name="Rating" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="Mechanical"/>
+      <property name="Sheetfile" value="master_mechanical.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/Mechanical/" tstamps="/d5a1883a-90c3-556c-ae15-2575b74966a1/"/>
+      <tstamps>88b8d0fa-6846-5b59-9449-5d10af630b2f</tstamps>
+      <units>
+        <unit name="A">
+          <pins/>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="H1">
+      <value>M3</value>
+      <footprint>MountingHole:MountingHole_3.2mm_M3</footprint>
+      <fields>
+        <field name="Rating"/>
+        <field name="MPN"/>
+        <field name="Footprint">MountingHole:MountingHole_3.2mm_M3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M16" part="master_H1" description=""/>
+      <property name="Rating" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="Mechanical"/>
+      <property name="Sheetfile" value="master_mechanical.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/Mechanical/" tstamps="/d5a1883a-90c3-556c-ae15-2575b74966a1/"/>
+      <tstamps>5bbcaed8-f84b-53b0-9272-fb342c0fc500</tstamps>
+      <units>
+        <unit name="A">
+          <pins/>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="H2">
+      <value>M3</value>
+      <footprint>MountingHole:MountingHole_3.2mm_M3</footprint>
+      <fields>
+        <field name="Rating"/>
+        <field name="MPN"/>
+        <field name="Footprint">MountingHole:MountingHole_3.2mm_M3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M16" part="master_H2" description=""/>
+      <property name="Rating" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="Mechanical"/>
+      <property name="Sheetfile" value="master_mechanical.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/Mechanical/" tstamps="/d5a1883a-90c3-556c-ae15-2575b74966a1/"/>
+      <tstamps>070cddb6-18dd-54c0-b24c-83b772a91dda</tstamps>
+      <units>
+        <unit name="A">
+          <pins/>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="H3">
+      <value>M3</value>
+      <footprint>MountingHole:MountingHole_3.2mm_M3</footprint>
+      <fields>
+        <field name="Rating"/>
+        <field name="MPN"/>
+        <field name="Footprint">MountingHole:MountingHole_3.2mm_M3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M16" part="master_H3" description=""/>
+      <property name="Rating" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="Mechanical"/>
+      <property name="Sheetfile" value="master_mechanical.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/Mechanical/" tstamps="/d5a1883a-90c3-556c-ae15-2575b74966a1/"/>
+      <tstamps>d47e244c-4696-557a-83e3-5d6b484b57aa</tstamps>
+      <units>
+        <unit name="A">
+          <pins/>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="H4">
+      <value>M3</value>
+      <footprint>MountingHole:MountingHole_3.2mm_M3</footprint>
+      <fields>
+        <field name="Rating"/>
+        <field name="MPN"/>
+        <field name="Footprint">MountingHole:MountingHole_3.2mm_M3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M16" part="master_H4" description=""/>
+      <property name="Rating" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="Mechanical"/>
+      <property name="Sheetfile" value="master_mechanical.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/Mechanical/" tstamps="/d5a1883a-90c3-556c-ae15-2575b74966a1/"/>
+      <tstamps>e8d451e1-68d4-5e84-8150-944eebe14bac</tstamps>
+      <units>
+        <unit name="A">
+          <pins/>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="M16" part="master_C1">
+      <fields>
+        <field name="Reference">C1</field>
+        <field name="Value">100n</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="Rating">16 V 0603</field>
+        <field name="MPN">GRM188R71C104KA01D</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="M16" part="master_C10">
+      <fields>
+        <field name="Reference">C10</field>
+        <field name="Value">100n</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="Rating">16 V 0603</field>
+        <field name="MPN">GRM188R71C104KA01D</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="M16" part="master_C11">
+      <fields>
+        <field name="Reference">C11</field>
+        <field name="Value">100n</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="Rating">16 V 0603</field>
+        <field name="MPN">GRM188R71C104KA01D</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="M16" part="master_C12">
+      <fields>
+        <field name="Reference">C12</field>
+        <field name="Value">100n</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="Rating">16 V 0603</field>
+        <field name="MPN">GRM188R71C104KA01D</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="M16" part="master_C13">
+      <fields>
+        <field name="Reference">C13</field>
+        <field name="Value">1n</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="Rating">50 V 0603</field>
+        <field name="MPN">GRM1885C1H102JA01D</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="M16" part="master_C14">
+      <fields>
+        <field name="Reference">C14</field>
+        <field name="Value">100n</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="Rating">16 V 0603</field>
+        <field name="MPN">GRM188R71C104KA01D</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="M16" part="master_C15">
+      <fields>
+        <field name="Reference">C15</field>
+        <field name="Value">4.7u</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="Rating">10 V 0603</field>
+        <field name="MPN">GRM188R61A475KE15D</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="M16" part="master_C16">
+      <fields>
+        <field name="Reference">C16</field>
+        <field name="Value">1n</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="Rating">50 V 0603</field>
+        <field name="MPN">GRM1885C1H102JA01D</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="M16" part="master_C17">
+      <fields>
+        <field name="Reference">C17</field>
+        <field name="Value">1n</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="Rating">50 V 0603</field>
+        <field name="MPN">GRM1885C1H102JA01D</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="M16" part="master_C18">
+      <fields>
+        <field name="Reference">C18</field>
+        <field name="Value">10n</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="Rating">50 V 0603</field>
+        <field name="MPN">GRM188R71H103KA01D</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="M16" part="master_C2">
+      <fields>
+        <field name="Reference">C2</field>
+        <field name="Value">100n</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="Rating">16 V 0603</field>
+        <field name="MPN">GRM188R71C104KA01D</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="M16" part="master_C3">
+      <fields>
+        <field name="Reference">C3</field>
+        <field name="Value">100n</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="Rating">16 V 0603</field>
+        <field name="MPN">GRM188R71C104KA01D</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="M16" part="master_C4">
+      <fields>
+        <field name="Reference">C4</field>
+        <field name="Value">100n</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="Rating">16 V 0603</field>
+        <field name="MPN">GRM188R71C104KA01D</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="M16" part="master_C5">
+      <fields>
+        <field name="Reference">C5</field>
+        <field name="Value">100n</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="Rating">16 V 0603</field>
+        <field name="MPN">GRM188R71C104KA01D</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="M16" part="master_C6">
+      <fields>
+        <field name="Reference">C6</field>
+        <field name="Value">100n</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="Rating">16 V 0603</field>
+        <field name="MPN">GRM188R71C104KA01D</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="M16" part="master_C7">
+      <fields>
+        <field name="Reference">C7</field>
+        <field name="Value">100n</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="Rating">16 V 0603</field>
+        <field name="MPN">GRM188R71C104KA01D</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="M16" part="master_C8">
+      <fields>
+        <field name="Reference">C8</field>
+        <field name="Value">100n</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="Rating">16 V 0603</field>
+        <field name="MPN">GRM188R71C104KA01D</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="M16" part="master_C9">
+      <fields>
+        <field name="Reference">C9</field>
+        <field name="Value">100n</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="Rating">16 V 0603</field>
+        <field name="MPN">GRM188R71C104KA01D</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="M16" part="master_D1">
+      <fields>
+        <field name="Reference">D1</field>
+        <field name="Value">SS34</field>
+        <field name="Footprint">Diode_SMD:D_SMB</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="Rating">40 V</field>
+        <field name="MPN">SS34-13-F</field>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="M16" part="master_D10">
+      <fields>
+        <field name="Reference">D10</field>
+        <field name="Value">ESD 5V</field>
+        <field name="Footprint">Diode_SMD:D_SOD-323</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="Rating">5 V bidirectional</field>
+        <field name="MPN">PESD5V0S1BA,115</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="M16" part="master_D11">
+      <fields>
+        <field name="Reference">D11</field>
+        <field name="Value">ESD 5V</field>
+        <field name="Footprint">Diode_SMD:D_SOD-323</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="Rating">5 V bidirectional</field>
+        <field name="MPN">PESD5V0S1BA,115</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="M16" part="master_D12">
+      <fields>
+        <field name="Reference">D12</field>
+        <field name="Value">ESD 5V</field>
+        <field name="Footprint">Diode_SMD:D_SOD-323</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="Rating">5 V bidirectional</field>
+        <field name="MPN">PESD5V0S1BA,115</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="M16" part="master_D13">
+      <fields>
+        <field name="Reference">D13</field>
+        <field name="Value">ESD 5V</field>
+        <field name="Footprint">Diode_SMD:D_SOD-323</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="Rating">5 V bidirectional</field>
+        <field name="MPN">PESD5V0S1BA,115</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="M16" part="master_D14">
+      <fields>
+        <field name="Reference">D14</field>
+        <field name="Value">ESD 5V</field>
+        <field name="Footprint">Diode_SMD:D_SOD-323</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="Rating">5 V bidirectional</field>
+        <field name="MPN">PESD5V0S1BA,115</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="M16" part="master_D15">
+      <fields>
+        <field name="Reference">D15</field>
+        <field name="Value">ESD 5V</field>
+        <field name="Footprint">Diode_SMD:D_SOD-323</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="Rating">5 V bidirectional</field>
+        <field name="MPN">PESD5V0S1BA,115</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="M16" part="master_D16">
+      <fields>
+        <field name="Reference">D16</field>
+        <field name="Value">ESD 5V</field>
+        <field name="Footprint">Diode_SMD:D_SOD-323</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="Rating">5 V bidirectional</field>
+        <field name="MPN">PESD5V0S1BA,115</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="M16" part="master_D17">
+      <fields>
+        <field name="Reference">D17</field>
+        <field name="Value">ESD 5V</field>
+        <field name="Footprint">Diode_SMD:D_SOD-323</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="Rating">5 V bidirectional</field>
+        <field name="MPN">PESD5V0S1BA,115</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="M16" part="master_D18">
+      <fields>
+        <field name="Reference">D18</field>
+        <field name="Value">ESD 5V</field>
+        <field name="Footprint">Diode_SMD:D_SOD-323</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="Rating">5 V bidirectional</field>
+        <field name="MPN">PESD5V0S1BA,115</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="M16" part="master_D19">
+      <fields>
+        <field name="Reference">D19</field>
+        <field name="Value">Green</field>
+        <field name="Footprint">LED_SMD:LED_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="Rating">20 mA max</field>
+        <field name="MPN">LTST-C190KGKT</field>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="M16" part="master_D2">
+      <fields>
+        <field name="Reference">D2</field>
+        <field name="Value">SMBJ15A</field>
+        <field name="Footprint">Diode_SMD:D_SMB</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="Rating">15 V standoff</field>
+        <field name="MPN">SMBJ15A-13-F</field>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="M16" part="master_D3">
+      <fields>
+        <field name="Reference">D3</field>
+        <field name="Value">PESD1CAN</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="Rating">24 V standoff</field>
+        <field name="MPN">PESD1CAN,215</field>
+      </fields>
+      <pins>
+        <pin num="1" name="IO1" type="passive"/>
+        <pin num="2" name="IO2" type="passive"/>
+        <pin num="3" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="M16" part="master_D4">
+      <fields>
+        <field name="Reference">D4</field>
+        <field name="Value">ESD 5V</field>
+        <field name="Footprint">Diode_SMD:D_SOD-323</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="Rating">5 V bidirectional</field>
+        <field name="MPN">CDSOD323-T05LC</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="M16" part="master_D5">
+      <fields>
+        <field name="Reference">D5</field>
+        <field name="Value">ESD 5V</field>
+        <field name="Footprint">Diode_SMD:D_SOD-323</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="Rating">5 V bidirectional</field>
+        <field name="MPN">PESD5V0S1BA,115</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="M16" part="master_D6">
+      <fields>
+        <field name="Reference">D6</field>
+        <field name="Value">ESD 5V</field>
+        <field name="Footprint">Diode_SMD:D_SOD-323</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="Rating">5 V bidirectional</field>
+        <field name="MPN">PESD5V0S1BA,115</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="M16" part="master_D7">
+      <fields>
+        <field name="Reference">D7</field>
+        <field name="Value">ESD 5V</field>
+        <field name="Footprint">Diode_SMD:D_SOD-323</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="Rating">5 V bidirectional</field>
+        <field name="MPN">PESD5V0S1BA,115</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="M16" part="master_D8">
+      <fields>
+        <field name="Reference">D8</field>
+        <field name="Value">ESD 5V</field>
+        <field name="Footprint">Diode_SMD:D_SOD-323</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="Rating">5 V bidirectional</field>
+        <field name="MPN">PESD5V0S1BA,115</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="M16" part="master_D9">
+      <fields>
+        <field name="Reference">D9</field>
+        <field name="Value">ESD 5V</field>
+        <field name="Footprint">Diode_SMD:D_SOD-323</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="Rating">5 V bidirectional</field>
+        <field name="MPN">PESD5V0S1BA,115</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="M16" part="master_F1">
+      <fields>
+        <field name="Reference">F1</field>
+        <field name="Value">1A</field>
+        <field name="Footprint">Fuse:Fuse_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="Rating">1 A</field>
+        <field name="MPN">0467001.NR</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="M16" part="master_FID1">
+      <fields>
+        <field name="Reference">FID1</field>
+        <field name="Value">Fiducial</field>
+        <field name="Footprint">Fiducial:Fiducial_1mm_Mask2mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="Rating"/>
+        <field name="MPN"/>
+      </fields>
+    </libpart>
+    <libpart lib="M16" part="master_FID2">
+      <fields>
+        <field name="Reference">FID2</field>
+        <field name="Value">Fiducial</field>
+        <field name="Footprint">Fiducial:Fiducial_1mm_Mask2mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="Rating"/>
+        <field name="MPN"/>
+      </fields>
+    </libpart>
+    <libpart lib="M16" part="master_FID3">
+      <fields>
+        <field name="Reference">FID3</field>
+        <field name="Value">Fiducial</field>
+        <field name="Footprint">Fiducial:Fiducial_1mm_Mask2mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="Rating"/>
+        <field name="MPN"/>
+      </fields>
+    </libpart>
+    <libpart lib="M16" part="master_H1">
+      <fields>
+        <field name="Reference">H1</field>
+        <field name="Value">M3</field>
+        <field name="Footprint">MountingHole:MountingHole_3.2mm_M3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="Rating"/>
+        <field name="MPN"/>
+      </fields>
+    </libpart>
+    <libpart lib="M16" part="master_H2">
+      <fields>
+        <field name="Reference">H2</field>
+        <field name="Value">M3</field>
+        <field name="Footprint">MountingHole:MountingHole_3.2mm_M3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="Rating"/>
+        <field name="MPN"/>
+      </fields>
+    </libpart>
+    <libpart lib="M16" part="master_H3">
+      <fields>
+        <field name="Reference">H3</field>
+        <field name="Value">M3</field>
+        <field name="Footprint">MountingHole:MountingHole_3.2mm_M3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="Rating"/>
+        <field name="MPN"/>
+      </fields>
+    </libpart>
+    <libpart lib="M16" part="master_H4">
+      <fields>
+        <field name="Reference">H4</field>
+        <field name="Value">M3</field>
+        <field name="Footprint">MountingHole:MountingHole_3.2mm_M3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="Rating"/>
+        <field name="MPN"/>
+      </fields>
+    </libpart>
+    <libpart lib="M16" part="master_J1">
+      <fields>
+        <field name="Reference">J1</field>
+        <field name="Value">1x4</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="Rating">2.54 mm THT</field>
+        <field name="MPN">TSW-104-07-G-S</field>
+      </fields>
+      <pins>
+        <pin num="1" name="GND_MCU" type="passive"/>
+        <pin num="2" name="+3V3_MCU" type="passive"/>
+        <pin num="3" name="+5V_MCU" type="passive"/>
+        <pin num="4" name="+12V_IN" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="M16" part="master_J2">
+      <fields>
+        <field name="Reference">J2</field>
+        <field name="Value">1x3</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="Rating">2.54 mm THT</field>
+        <field name="MPN">TSW-103-07-G-S</field>
+      </fields>
+      <pins>
+        <pin num="1" name="CAN_H" type="passive"/>
+        <pin num="2" name="CAN_L" type="passive"/>
+        <pin num="3" name="GND_MCU" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="M16" part="master_J3">
+      <fields>
+        <field name="Reference">J3</field>
+        <field name="Value">1x2</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="Rating">2.54 mm THT</field>
+        <field name="MPN">TSW-102-07-G-S</field>
+      </fields>
+      <pins>
+        <pin num="1" name="J3_IP" type="passive"/>
+        <pin num="2" name="J3_IM" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="M16" part="master_J4">
+      <fields>
+        <field name="Reference">J4</field>
+        <field name="Value">1x4</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="Rating">2.54 mm THT</field>
+        <field name="MPN">TSW-104-07-G-S</field>
+      </fields>
+      <pins>
+        <pin num="1" name="+5V_ISO" type="passive"/>
+        <pin num="2" name="SHUNT_P" type="passive"/>
+        <pin num="3" name="SHUNT_N" type="passive"/>
+        <pin num="4" name="GND_ISO" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="M16" part="master_J5">
+      <fields>
+        <field name="Reference">J5</field>
+        <field name="Value">1x4</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="Rating">2.54 mm THT</field>
+        <field name="MPN">TSW-104-07-G-S</field>
+      </fields>
+      <pins>
+        <pin num="1" name="+12V_COIL" type="passive"/>
+        <pin num="2" name="NEG_LO" type="passive"/>
+        <pin num="3" name="PRE_LO" type="passive"/>
+        <pin num="4" name="POS_LO" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="M16" part="master_J6">
+      <fields>
+        <field name="Reference">J6</field>
+        <field name="Value">1x2</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="Rating">2.54 mm THT</field>
+        <field name="MPN">TSW-102-07-G-S</field>
+      </fields>
+      <pins>
+        <pin num="1" name="HVIL_OUT" type="passive"/>
+        <pin num="2" name="HVIL_RET" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="M16" part="master_J7">
+      <fields>
+        <field name="Reference">J7</field>
+        <field name="Value">1x5</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="Rating">2.54 mm THT</field>
+        <field name="MPN">TSW-105-07-G-S</field>
+      </fields>
+      <pins>
+        <pin num="1" name="+3V3_MCU" type="passive"/>
+        <pin num="2" name="SWDIO" type="passive"/>
+        <pin num="3" name="SWCLK" type="passive"/>
+        <pin num="4" name="NRST" type="passive"/>
+        <pin num="5" name="GND_MCU" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="M16" part="master_J8">
+      <fields>
+        <field name="Reference">J8</field>
+        <field name="Value">1x3</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="Rating">2.54 mm THT</field>
+        <field name="MPN">TSW-103-07-G-S</field>
+      </fields>
+      <pins>
+        <pin num="1" name="BUS_IN" type="passive"/>
+        <pin num="2" name="PACK_IN" type="passive"/>
+        <pin num="3" name="GND_MCU" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="M16" part="master_J9">
+      <fields>
+        <field name="Reference">J9</field>
+        <field name="Value">1x4</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="Rating">2.54 mm THT</field>
+        <field name="MPN">TSW-104-07-G-S</field>
+      </fields>
+      <pins>
+        <pin num="1" name="+3V3_MCU" type="passive"/>
+        <pin num="2" name="NEG_AUX" type="passive"/>
+        <pin num="3" name="PRE_AUX" type="passive"/>
+        <pin num="4" name="POS_AUX" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="M16" part="master_R1">
+      <fields>
+        <field name="Reference">R1</field>
+        <field name="Value">120</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="Rating">1% 0.1 W 0603</field>
+        <field name="MPN">RC0603FR-07120RL</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="M16" part="master_R10">
+      <fields>
+        <field name="Reference">R10</field>
+        <field name="Value">1k</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="Rating">1% 0.1 W 0603</field>
+        <field name="MPN">RC0603FR-071KL</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="M16" part="master_R11">
+      <fields>
+        <field name="Reference">R11</field>
+        <field name="Value">10k</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="Rating">1% 0.1 W 0603</field>
+        <field name="MPN">RC0603FR-0710KL</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="M16" part="master_R12">
+      <fields>
+        <field name="Reference">R12</field>
+        <field name="Value">10k</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="Rating">1% 0.1 W 0603</field>
+        <field name="MPN">RC0603FR-0710KL</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="M16" part="master_R13">
+      <fields>
+        <field name="Reference">R13</field>
+        <field name="Value">10k</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="Rating">1% 0.1 W 0603</field>
+        <field name="MPN">RC0603FR-0710KL</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="M16" part="master_R14">
+      <fields>
+        <field name="Reference">R14</field>
+        <field name="Value">10k</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="Rating">1% 0.1 W 0603</field>
+        <field name="MPN">RC0603FR-0710KL</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="M16" part="master_R15">
+      <fields>
+        <field name="Reference">R15</field>
+        <field name="Value">1k</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="Rating">1% 0.1 W 0603</field>
+        <field name="MPN">RC0603FR-071KL</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="M16" part="master_R16">
+      <fields>
+        <field name="Reference">R16</field>
+        <field name="Value">1k</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="Rating">1% 0.1 W 0603</field>
+        <field name="MPN">RC0603FR-071KL</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="M16" part="master_R17">
+      <fields>
+        <field name="Reference">R17</field>
+        <field name="Value">1k</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="Rating">1% 0.1 W 0603</field>
+        <field name="MPN">RC0603FR-071KL</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="M16" part="master_R18">
+      <fields>
+        <field name="Reference">R18</field>
+        <field name="Value">1k</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="Rating">1% 0.1 W 0603</field>
+        <field name="MPN">RC0603FR-071KL</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="M16" part="master_R19">
+      <fields>
+        <field name="Reference">R19</field>
+        <field name="Value">1k</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="Rating">1% 0.1 W 0603</field>
+        <field name="MPN">RC0603FR-071KL</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="M16" part="master_R2">
+      <fields>
+        <field name="Reference">R2</field>
+        <field name="Value">1.5k</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="Rating">1% 0.1 W 0603</field>
+        <field name="MPN">RC0603FR-071K5L</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="M16" part="master_R20">
+      <fields>
+        <field name="Reference">R20</field>
+        <field name="Value">10k</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="Rating">1% 0.1 W 0603</field>
+        <field name="MPN">RC0603FR-0710KL</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="M16" part="master_R21">
+      <fields>
+        <field name="Reference">R21</field>
+        <field name="Value">10k</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="Rating">1% 0.1 W 0603</field>
+        <field name="MPN">RC0603FR-0710KL</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="M16" part="master_R22">
+      <fields>
+        <field name="Reference">R22</field>
+        <field name="Value">10k</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="Rating">1% 0.1 W 0603</field>
+        <field name="MPN">RC0603FR-0710KL</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="M16" part="master_R23">
+      <fields>
+        <field name="Reference">R23</field>
+        <field name="Value">1k</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="Rating">1% 0.1 W 0603</field>
+        <field name="MPN">RC0603FR-071KL</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="M16" part="master_R3">
+      <fields>
+        <field name="Reference">R3</field>
+        <field name="Value">634</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="Rating">1% 0.1 W 0603</field>
+        <field name="MPN">RC0603FR-07634RL</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="M16" part="master_R4">
+      <fields>
+        <field name="Reference">R4</field>
+        <field name="Value">100</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="Rating">1% 0.1 W 0603</field>
+        <field name="MPN">RC0603FR-07100RL</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="M16" part="master_R5">
+      <fields>
+        <field name="Reference">R5</field>
+        <field name="Value">4.7k</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="Rating">1% 0.1 W 0603</field>
+        <field name="MPN">RC0603FR-074K7L</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="M16" part="master_R6">
+      <fields>
+        <field name="Reference">R6</field>
+        <field name="Value">10k</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="Rating">1% 0.1 W 0603</field>
+        <field name="MPN">RC0603FR-0710KL</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="M16" part="master_R7">
+      <fields>
+        <field name="Reference">R7</field>
+        <field name="Value">10</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="Rating">1% 0.1 W 0603</field>
+        <field name="MPN">RC0603FR-0710RL</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="M16" part="master_R8">
+      <fields>
+        <field name="Reference">R8</field>
+        <field name="Value">10</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="Rating">1% 0.1 W 0603</field>
+        <field name="MPN">RC0603FR-0710RL</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="M16" part="master_R9">
+      <fields>
+        <field name="Reference">R9</field>
+        <field name="Value">10k</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="Rating">1% 0.1 W 0603</field>
+        <field name="MPN">RC0603FR-0710KL</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="M16" part="master_T1">
+      <fields>
+        <field name="Reference">T1</field>
+        <field name="Value">SM91502ALA-E</field>
+        <field name="Footprint">Module16:SM91502AL</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="Rating">1:1</field>
+        <field name="MPN">SM91502ALA-E</field>
+      </fields>
+      <pins>
+        <pin num="1" name="IP" type="passive"/>
+        <pin num="2" name="CT1" type="passive"/>
+        <pin num="3" name="IM" type="passive"/>
+        <pin num="4" name="LM" type="passive"/>
+        <pin num="5" name="CT2" type="passive"/>
+        <pin num="6" name="LP" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="M16" part="master_TP1">
+      <fields>
+        <field name="Reference">TP1</field>
+        <field name="Value">GND</field>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="Rating"/>
+        <field name="MPN"/>
+      </fields>
+      <pins>
+        <pin num="1" name="GND_MCU" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="M16" part="master_TP2">
+      <fields>
+        <field name="Reference">TP2</field>
+        <field name="Value">3V3</field>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="Rating"/>
+        <field name="MPN"/>
+      </fields>
+      <pins>
+        <pin num="1" name="+3V3_MCU" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="M16" part="master_TP3">
+      <fields>
+        <field name="Reference">TP3</field>
+        <field name="Value">5V</field>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="Rating"/>
+        <field name="MPN"/>
+      </fields>
+      <pins>
+        <pin num="1" name="+5V_MCU" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="M16" part="master_TP4">
+      <fields>
+        <field name="Reference">TP4</field>
+        <field name="Value">COIL12</field>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="Rating"/>
+        <field name="MPN"/>
+      </fields>
+      <pins>
+        <pin num="1" name="+12V_COIL" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="M16" part="master_TP5">
+      <fields>
+        <field name="Reference">TP5</field>
+        <field name="Value">ADC_P</field>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="Rating"/>
+        <field name="MPN"/>
+      </fields>
+      <pins>
+        <pin num="1" name="ADC_P" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="M16" part="master_TP6">
+      <fields>
+        <field name="Reference">TP6</field>
+        <field name="Value">ADC_N</field>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="Rating"/>
+        <field name="MPN"/>
+      </fields>
+      <pins>
+        <pin num="1" name="ADC_N" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="M16" part="master_U1">
+      <fields>
+        <field name="Reference">U1</field>
+        <field name="Value">STM32G474RET6</field>
+        <field name="Footprint">Package_QFP:LQFP-64_10x10mm_P0.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="Rating">3.3 V</field>
+        <field name="MPN">STM32G474RET6</field>
+      </fields>
+      <pins>
+        <pin num="1" name="VBAT" type="passive"/>
+        <pin num="2" name="PC13" type="passive"/>
+        <pin num="3" name="PC14" type="passive"/>
+        <pin num="4" name="PC15" type="passive"/>
+        <pin num="5" name="PF0" type="passive"/>
+        <pin num="6" name="PF1" type="passive"/>
+        <pin num="7" name="NRST" type="passive"/>
+        <pin num="8" name="PC0" type="passive"/>
+        <pin num="9" name="PC1" type="passive"/>
+        <pin num="10" name="PC2" type="passive"/>
+        <pin num="11" name="PC3" type="passive"/>
+        <pin num="12" name="PA0" type="passive"/>
+        <pin num="13" name="PA1" type="passive"/>
+        <pin num="14" name="PA2" type="passive"/>
+        <pin num="15" name="VSS" type="passive"/>
+        <pin num="16" name="VDD" type="passive"/>
+        <pin num="17" name="PA3" type="passive"/>
+        <pin num="18" name="PA4" type="passive"/>
+        <pin num="19" name="PA5" type="passive"/>
+        <pin num="20" name="PA6" type="passive"/>
+        <pin num="21" name="PA7" type="passive"/>
+        <pin num="22" name="PC4" type="passive"/>
+        <pin num="23" name="PC5" type="passive"/>
+        <pin num="24" name="PB0" type="passive"/>
+        <pin num="25" name="PB1" type="passive"/>
+        <pin num="26" name="PB2" type="passive"/>
+        <pin num="27" name="VSSA" type="passive"/>
+        <pin num="28" name="VREF+" type="passive"/>
+        <pin num="29" name="VDDA" type="passive"/>
+        <pin num="30" name="PB10" type="passive"/>
+        <pin num="31" name="VSS" type="passive"/>
+        <pin num="32" name="VDD" type="passive"/>
+        <pin num="33" name="PB11" type="passive"/>
+        <pin num="34" name="PB12" type="passive"/>
+        <pin num="35" name="PB13" type="passive"/>
+        <pin num="36" name="PB14" type="passive"/>
+        <pin num="37" name="PB15" type="passive"/>
+        <pin num="38" name="PC6" type="passive"/>
+        <pin num="39" name="PC7" type="passive"/>
+        <pin num="40" name="PC8" type="passive"/>
+        <pin num="41" name="PC9" type="passive"/>
+        <pin num="42" name="PA8" type="passive"/>
+        <pin num="43" name="PA9" type="passive"/>
+        <pin num="44" name="PA10" type="passive"/>
+        <pin num="45" name="PA11" type="passive"/>
+        <pin num="46" name="PA12" type="passive"/>
+        <pin num="47" name="VSS" type="passive"/>
+        <pin num="48" name="VDD" type="passive"/>
+        <pin num="49" name="PA13" type="passive"/>
+        <pin num="50" name="PA14" type="passive"/>
+        <pin num="51" name="PA15" type="passive"/>
+        <pin num="52" name="PC10" type="passive"/>
+        <pin num="53" name="PC11" type="passive"/>
+        <pin num="54" name="PC12" type="passive"/>
+        <pin num="55" name="PD2" type="passive"/>
+        <pin num="56" name="PB3" type="passive"/>
+        <pin num="57" name="PB4" type="passive"/>
+        <pin num="58" name="PB5" type="passive"/>
+        <pin num="59" name="PB6" type="passive"/>
+        <pin num="60" name="PB7" type="passive"/>
+        <pin num="61" name="PB8" type="passive"/>
+        <pin num="62" name="PB9" type="passive"/>
+        <pin num="63" name="VSS" type="passive"/>
+        <pin num="64" name="VDD" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="M16" part="master_U2">
+      <fields>
+        <field name="Reference">U2</field>
+        <field name="Value">TCAN1042HGVDRQ1</field>
+        <field name="Footprint">Package_SO:SOIC-8_3.9x4.9mm_P1.27mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="Rating">5 V / 3.3 V</field>
+        <field name="MPN">TCAN1042HGVDRQ1</field>
+      </fields>
+      <pins>
+        <pin num="1" name="TXD" type="input"/>
+        <pin num="2" name="GND" type="passive"/>
+        <pin num="3" name="VCC" type="passive"/>
+        <pin num="4" name="RXD" type="output"/>
+        <pin num="5" name="VIO" type="passive"/>
+        <pin num="6" name="CANL" type="bidirectional"/>
+        <pin num="7" name="CANH" type="bidirectional"/>
+        <pin num="8" name="STB" type="input"/>
+      </pins>
+    </libpart>
+    <libpart lib="M16" part="master_U3">
+      <fields>
+        <field name="Reference">U3</field>
+        <field name="Value">LTC6820IMS#PBF</field>
+        <field name="Footprint">Package_SO:MSOP-16_3x4.039mm_P0.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="Rating">5 V / 3.3 V</field>
+        <field name="MPN">LTC6820IMS#PBF</field>
+      </fields>
+      <pins>
+        <pin num="1" name="EN" type="input"/>
+        <pin num="2" name="MOSI" type="bidirectional"/>
+        <pin num="3" name="MISO" type="bidirectional"/>
+        <pin num="4" name="SCK" type="bidirectional"/>
+        <pin num="5" name="CS" type="input"/>
+        <pin num="6" name="VDDS" type="passive"/>
+        <pin num="7" name="POL" type="input"/>
+        <pin num="8" name="PHA" type="input"/>
+        <pin num="9" name="VDD" type="passive"/>
+        <pin num="10" name="IM" type="bidirectional"/>
+        <pin num="11" name="IP" type="bidirectional"/>
+        <pin num="12" name="MSTR" type="input"/>
+        <pin num="13" name="SLOW" type="input"/>
+        <pin num="14" name="GND" type="passive"/>
+        <pin num="15" name="ICMP" type="passive"/>
+        <pin num="16" name="IBIAS" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="M16" part="master_U4">
+      <fields>
+        <field name="Reference">U4</field>
+        <field name="Value">AMC1300BDWVR</field>
+        <field name="Footprint">Package_SO:SOIC-8_7.5x5.85mm_P1.27mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="Rating">+/-250 mV</field>
+        <field name="MPN">AMC1300BDWVR</field>
+      </fields>
+      <pins>
+        <pin num="1" name="VDD1" type="passive"/>
+        <pin num="2" name="VINP" type="input"/>
+        <pin num="3" name="VINN" type="input"/>
+        <pin num="4" name="GND1" type="passive"/>
+        <pin num="5" name="GND2" type="passive"/>
+        <pin num="6" name="VOUTN" type="output"/>
+        <pin num="7" name="VOUTP" type="output"/>
+        <pin num="8" name="VDD2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="M16" part="master_U5">
+      <fields>
+        <field name="Reference">U5</field>
+        <field name="Value">ULN2003ADR</field>
+        <field name="Footprint">Package_SO:SOIC-16_3.9x9.9mm_P1.27mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="Rating">50 V outputs</field>
+        <field name="MPN">ULN2003ADR</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1B" type="passive"/>
+        <pin num="2" name="2B" type="passive"/>
+        <pin num="3" name="3B" type="passive"/>
+        <pin num="4" name="4B" type="passive"/>
+        <pin num="5" name="5B" type="passive"/>
+        <pin num="6" name="6B" type="passive"/>
+        <pin num="7" name="7B" type="passive"/>
+        <pin num="8" name="E" type="passive"/>
+        <pin num="9" name="COM" type="passive"/>
+        <pin num="10" name="7C" type="passive"/>
+        <pin num="11" name="6C" type="passive"/>
+        <pin num="12" name="5C" type="passive"/>
+        <pin num="13" name="4C" type="passive"/>
+        <pin num="14" name="3C" type="passive"/>
+        <pin num="15" name="2C" type="passive"/>
+        <pin num="16" name="1C" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="M16">
+      <uri>${KIPRJMOD}/M16.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="+3V3_MCU" class="Default">
+      <node ref="C1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C12" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C15" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C2" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C3" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C4" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C5" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C6" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C8" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C9" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="D5" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J1" pin="2" pinfunction="+3V3_MCU_2" pintype="passive"/>
+      <node ref="J7" pin="1" pinfunction="+3V3_MCU_1" pintype="passive"/>
+      <node ref="J9" pin="1" pinfunction="+3V3_MCU_1" pintype="passive"/>
+      <node ref="R10" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R23" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R5" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R6" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="TP2" pin="1" pinfunction="+3V3_MCU_1" pintype="passive"/>
+      <node ref="U1" pin="1" pinfunction="VBAT_1" pintype="passive"/>
+      <node ref="U1" pin="16" pinfunction="VDD_16" pintype="passive"/>
+      <node ref="U1" pin="28" pinfunction="VREF+_28" pintype="passive"/>
+      <node ref="U1" pin="29" pinfunction="VDDA_29" pintype="passive"/>
+      <node ref="U1" pin="32" pinfunction="VDD_32" pintype="passive"/>
+      <node ref="U1" pin="48" pinfunction="VDD_48" pintype="passive"/>
+      <node ref="U1" pin="64" pinfunction="VDD_64" pintype="passive"/>
+      <node ref="U2" pin="5" pinfunction="VIO_5" pintype="passive"/>
+      <node ref="U3" pin="6" pinfunction="VDDS_6" pintype="passive"/>
+      <node ref="U4" pin="8" pinfunction="VDD2_8" pintype="passive"/>
+    </net>
+    <net code="2" name="+5V_ISO" class="Default">
+      <node ref="C11" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="D11" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J4" pin="1" pinfunction="+5V_ISO_1" pintype="passive"/>
+      <node ref="U4" pin="1" pinfunction="VDD1_1" pintype="passive"/>
+    </net>
+    <net code="3" name="+5V_MCU" class="Default">
+      <node ref="C10" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C7" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="D6" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J1" pin="3" pinfunction="+5V_MCU_3" pintype="passive"/>
+      <node ref="TP3" pin="1" pinfunction="+5V_MCU_1" pintype="passive"/>
+      <node ref="U2" pin="3" pinfunction="VCC_3" pintype="passive"/>
+      <node ref="U3" pin="12" pinfunction="MSTR_12" pintype="input"/>
+      <node ref="U3" pin="9" pinfunction="VDD_9" pintype="passive"/>
+    </net>
+    <net code="4" name="+12V_COIL" class="Default">
+      <node ref="D1" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D2" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="J5" pin="1" pinfunction="+12V_COIL_1" pintype="passive"/>
+      <node ref="TP4" pin="1" pinfunction="+12V_COIL_1" pintype="passive"/>
+      <node ref="U5" pin="9" pinfunction="COM_9" pintype="passive"/>
+    </net>
+    <net code="5" name="+12V_IN" class="Default">
+      <node ref="F1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J1" pin="4" pinfunction="+12V_IN_4" pintype="passive"/>
+    </net>
+    <net code="6" name="ADC_N" class="Default">
+      <node ref="TP6" pin="1" pinfunction="ADC_N_1" pintype="passive"/>
+      <node ref="U1" pin="13" pinfunction="PA1_13" pintype="passive"/>
+      <node ref="U4" pin="6" pinfunction="VOUTN_6" pintype="output"/>
+    </net>
+    <net code="7" name="ADC_P" class="Default">
+      <node ref="TP5" pin="1" pinfunction="ADC_P_1" pintype="passive"/>
+      <node ref="U1" pin="12" pinfunction="PA0_12" pintype="passive"/>
+      <node ref="U4" pin="7" pinfunction="VOUTP_7" pintype="output"/>
+    </net>
+    <net code="8" name="BOOT" class="Default">
+      <node ref="R9" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="61" pinfunction="PB8_61" pintype="passive"/>
+    </net>
+    <net code="9" name="BUS_ADC" class="Default">
+      <node ref="C16" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R15" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U1" pin="14" pinfunction="PA2_14" pintype="passive"/>
+    </net>
+    <net code="10" name="BUS_IN" class="Default">
+      <node ref="D8" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J8" pin="1" pinfunction="BUS_IN_1" pintype="passive"/>
+      <node ref="R15" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="11" name="CAN_H" class="Default">
+      <node ref="D3" pin="1" pinfunction="IO1_1" pintype="passive"/>
+      <node ref="J2" pin="1" pinfunction="CAN_H_1" pintype="passive"/>
+      <node ref="R1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U2" pin="7" pinfunction="CANH_7" pintype="bidirectional"/>
+    </net>
+    <net code="12" name="CAN_L" class="Default">
+      <node ref="D3" pin="2" pinfunction="IO2_2" pintype="passive"/>
+      <node ref="J2" pin="2" pinfunction="CAN_L_2" pintype="passive"/>
+      <node ref="R1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U2" pin="6" pinfunction="CANL_6" pintype="bidirectional"/>
+    </net>
+    <net code="13" name="CAN_RX" class="Default">
+      <node ref="U1" pin="45" pinfunction="PA11_45" pintype="passive"/>
+      <node ref="U2" pin="4" pinfunction="RXD_4" pintype="output"/>
+    </net>
+    <net code="14" name="CAN_TX" class="Default">
+      <node ref="U1" pin="46" pinfunction="PA12_46" pintype="passive"/>
+      <node ref="U2" pin="1" pinfunction="TXD_1" pintype="input"/>
+    </net>
+    <net code="15" name="CONTACTOR_NEG_EN" class="Default">
+      <node ref="R12" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="8" pinfunction="PC0_8" pintype="passive"/>
+      <node ref="U5" pin="1" pinfunction="1B_1" pintype="passive"/>
+    </net>
+    <net code="16" name="CONTACTOR_POS_EN" class="Default">
+      <node ref="R13" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="10" pinfunction="PC2_10" pintype="passive"/>
+      <node ref="U5" pin="3" pinfunction="3B_3" pintype="passive"/>
+    </net>
+    <net code="17" name="CS" class="Default">
+      <node ref="R6" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="18" pinfunction="PA4_18" pintype="passive"/>
+      <node ref="U3" pin="5" pinfunction="CS_5" pintype="input"/>
+    </net>
+    <net code="18" name="CT_LOCAL" class="Default">
+      <node ref="C18" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="T1" pin="2" pinfunction="CT1_2" pintype="passive"/>
+    </net>
+    <net code="19" name="FUSED12" class="Default">
+      <node ref="D1" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="F1" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="20" name="GND_ISO" class="Default">
+      <node ref="C11" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="D11" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="J4" pin="4" pinfunction="GND_ISO_4" pintype="passive"/>
+      <node ref="U4" pin="4" pinfunction="GND1_4" pintype="passive"/>
+    </net>
+    <net code="21" name="GND_MCU" class="Default">
+      <node ref="C1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C10" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C12" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C14" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C15" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C16" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C17" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C18" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C2" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C3" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C4" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C5" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C6" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C7" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C8" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C9" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="D12" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="D13" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="D14" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="D15" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="D16" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="D17" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="D18" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="D19" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D2" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D3" pin="3" pinfunction="GND_3" pintype="passive"/>
+      <node ref="D5" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="D6" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="D7" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="D8" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="D9" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="J1" pin="1" pinfunction="GND_MCU_1" pintype="passive"/>
+      <node ref="J2" pin="3" pinfunction="GND_MCU_3" pintype="passive"/>
+      <node ref="J7" pin="5" pinfunction="GND_MCU_5" pintype="passive"/>
+      <node ref="J8" pin="3" pinfunction="GND_MCU_3" pintype="passive"/>
+      <node ref="R11" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R12" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R13" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R14" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R20" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R21" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R22" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R3" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R9" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="TP1" pin="1" pinfunction="GND_MCU_1" pintype="passive"/>
+      <node ref="U1" pin="15" pinfunction="VSS_15" pintype="passive"/>
+      <node ref="U1" pin="27" pinfunction="VSSA_27" pintype="passive"/>
+      <node ref="U1" pin="31" pinfunction="VSS_31" pintype="passive"/>
+      <node ref="U1" pin="47" pinfunction="VSS_47" pintype="passive"/>
+      <node ref="U1" pin="63" pinfunction="VSS_63" pintype="passive"/>
+      <node ref="U2" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="U2" pin="8" pinfunction="STB_8" pintype="input"/>
+      <node ref="U3" pin="1" pinfunction="EN_1" pintype="input"/>
+      <node ref="U3" pin="13" pinfunction="SLOW_13" pintype="input"/>
+      <node ref="U3" pin="14" pinfunction="GND_14" pintype="passive"/>
+      <node ref="U3" pin="7" pinfunction="POL_7" pintype="input"/>
+      <node ref="U3" pin="8" pinfunction="PHA_8" pintype="input"/>
+      <node ref="U4" pin="5" pinfunction="GND2_5" pintype="passive"/>
+      <node ref="U5" pin="4" pinfunction="4B_4" pintype="passive"/>
+      <node ref="U5" pin="5" pinfunction="5B_5" pintype="passive"/>
+      <node ref="U5" pin="6" pinfunction="6B_6" pintype="passive"/>
+      <node ref="U5" pin="7" pinfunction="7B_7" pintype="passive"/>
+      <node ref="U5" pin="8" pinfunction="E_8" pintype="passive"/>
+    </net>
+    <net code="22" name="HVIL_OUT" class="Default">
+      <node ref="D18" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J6" pin="1" pinfunction="HVIL_OUT_1" pintype="passive"/>
+      <node ref="R10" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="23" name="HVIL_RET" class="Default">
+      <node ref="D7" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J6" pin="2" pinfunction="HVIL_RET_2" pintype="passive"/>
+      <node ref="R11" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="11" pinfunction="PC3_11" pintype="passive"/>
+    </net>
+    <net code="24" name="IBIAS" class="Default">
+      <node ref="R2" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U3" pin="16" pinfunction="IBIAS_16" pintype="passive"/>
+    </net>
+    <net code="25" name="ICMP" class="Default">
+      <node ref="R2" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R3" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U3" pin="15" pinfunction="ICMP_15" pintype="passive"/>
+    </net>
+    <net code="26" name="IN_N" class="Default">
+      <node ref="C13" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R8" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U4" pin="3" pinfunction="VINN_3" pintype="input"/>
+    </net>
+    <net code="27" name="IN_P" class="Default">
+      <node ref="C13" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R7" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U4" pin="2" pinfunction="VINP_2" pintype="input"/>
+    </net>
+    <net code="28" name="ISOSPI_A_N" class="Differential,Default">
+      <node ref="R4" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="T1" pin="3" pinfunction="IM_3" pintype="passive"/>
+      <node ref="U3" pin="10" pinfunction="IM_10" pintype="bidirectional"/>
+    </net>
+    <net code="29" name="ISOSPI_A_P" class="Differential,Default">
+      <node ref="R4" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="T1" pin="1" pinfunction="IP_1" pintype="passive"/>
+      <node ref="U3" pin="11" pinfunction="IP_11" pintype="bidirectional"/>
+    </net>
+    <net code="30" name="J3_IM" class="Default">
+      <node ref="D4" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="J3" pin="2" pinfunction="J3_IM_2" pintype="passive"/>
+      <node ref="T1" pin="4" pinfunction="LM_4" pintype="passive"/>
+    </net>
+    <net code="31" name="J3_IP" class="Default">
+      <node ref="D4" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J3" pin="1" pinfunction="J3_IP_1" pintype="passive"/>
+      <node ref="T1" pin="6" pinfunction="LP_6" pintype="passive"/>
+    </net>
+    <net code="32" name="MISO" class="Default">
+      <node ref="R5" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="20" pinfunction="PA6_20" pintype="passive"/>
+      <node ref="U3" pin="3" pinfunction="MISO_3" pintype="bidirectional"/>
+    </net>
+    <net code="33" name="MOSI" class="Default">
+      <node ref="U1" pin="21" pinfunction="PA7_21" pintype="passive"/>
+      <node ref="U3" pin="2" pinfunction="MOSI_2" pintype="bidirectional"/>
+    </net>
+    <net code="34" name="NEG_AUX" class="Default">
+      <node ref="D15" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J9" pin="2" pinfunction="NEG_AUX_2" pintype="passive"/>
+      <node ref="R17" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="35" name="NEG_FB" class="Default">
+      <node ref="R17" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R20" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="30" pinfunction="PB10_30" pintype="passive"/>
+    </net>
+    <net code="36" name="NEG_LO" class="Default">
+      <node ref="J5" pin="2" pinfunction="NEG_LO_2" pintype="passive"/>
+      <node ref="U5" pin="16" pinfunction="1C_16" pintype="passive"/>
+    </net>
+    <net code="37" name="NRST" class="Default">
+      <node ref="C14" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="D14" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J7" pin="4" pinfunction="NRST_4" pintype="passive"/>
+      <node ref="U1" pin="7" pinfunction="NRST_7" pintype="passive"/>
+    </net>
+    <net code="38" name="PACK_ADC" class="Default">
+      <node ref="C17" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R16" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U1" pin="17" pinfunction="PA3_17" pintype="passive"/>
+    </net>
+    <net code="39" name="PACK_IN" class="Default">
+      <node ref="D9" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J8" pin="2" pinfunction="PACK_IN_2" pintype="passive"/>
+      <node ref="R16" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="40" name="POS_AUX" class="Default">
+      <node ref="D17" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J9" pin="4" pinfunction="POS_AUX_4" pintype="passive"/>
+      <node ref="R19" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="41" name="POS_FB" class="Default">
+      <node ref="R19" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R22" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="34" pinfunction="PB12_34" pintype="passive"/>
+    </net>
+    <net code="42" name="POS_LO" class="Default">
+      <node ref="J5" pin="4" pinfunction="POS_LO_4" pintype="passive"/>
+      <node ref="U5" pin="14" pinfunction="3C_14" pintype="passive"/>
+    </net>
+    <net code="43" name="PRECHARGE_EN" class="Default">
+      <node ref="R14" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="9" pinfunction="PC1_9" pintype="passive"/>
+      <node ref="U5" pin="2" pinfunction="2B_2" pintype="passive"/>
+    </net>
+    <net code="44" name="PRE_AUX" class="Default">
+      <node ref="D16" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J9" pin="3" pinfunction="PRE_AUX_3" pintype="passive"/>
+      <node ref="R18" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="45" name="PRE_FB" class="Default">
+      <node ref="R18" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R21" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="33" pinfunction="PB11_33" pintype="passive"/>
+    </net>
+    <net code="46" name="PRE_LO" class="Default">
+      <node ref="J5" pin="3" pinfunction="PRE_LO_3" pintype="passive"/>
+      <node ref="U5" pin="15" pinfunction="2C_15" pintype="passive"/>
+    </net>
+    <net code="47" name="PWR_LED" class="Default">
+      <node ref="D19" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="R23" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="48" name="SCK" class="Default">
+      <node ref="U1" pin="19" pinfunction="PA5_19" pintype="passive"/>
+      <node ref="U3" pin="4" pinfunction="SCK_4" pintype="bidirectional"/>
+    </net>
+    <net code="49" name="SHUNT_N" class="Default">
+      <node ref="D10" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="J4" pin="3" pinfunction="SHUNT_N_3" pintype="passive"/>
+      <node ref="R8" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="50" name="SHUNT_P" class="Default">
+      <node ref="D10" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J4" pin="2" pinfunction="SHUNT_P_2" pintype="passive"/>
+      <node ref="R7" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="51" name="SWCLK" class="Default">
+      <node ref="D13" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J7" pin="3" pinfunction="SWCLK_3" pintype="passive"/>
+      <node ref="U1" pin="50" pinfunction="PA14_50" pintype="passive"/>
+    </net>
+    <net code="52" name="SWDIO" class="Default">
+      <node ref="D12" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J7" pin="2" pinfunction="SWDIO_2" pintype="passive"/>
+      <node ref="U1" pin="49" pinfunction="PA13_49" pintype="passive"/>
+    </net>
+    <net code="53" name="unconnected-(T1-CT2-Pad5)" class="Default">
+      <node ref="T1" pin="5" pinfunction="CT2_5" pintype="passive+no_connect"/>
+    </net>
+    <net code="54" name="unconnected-(U1-PA8-Pad42)" class="Default">
+      <node ref="U1" pin="42" pinfunction="PA8_42" pintype="passive+no_connect"/>
+    </net>
+    <net code="55" name="unconnected-(U1-PA9-Pad43)" class="Default">
+      <node ref="U1" pin="43" pinfunction="PA9_43" pintype="passive+no_connect"/>
+    </net>
+    <net code="56" name="unconnected-(U1-PA10-Pad44)" class="Default">
+      <node ref="U1" pin="44" pinfunction="PA10_44" pintype="passive+no_connect"/>
+    </net>
+    <net code="57" name="unconnected-(U1-PA15-Pad51)" class="Default">
+      <node ref="U1" pin="51" pinfunction="PA15_51" pintype="passive+no_connect"/>
+    </net>
+    <net code="58" name="unconnected-(U1-PB0-Pad24)" class="Default">
+      <node ref="U1" pin="24" pinfunction="PB0_24" pintype="passive+no_connect"/>
+    </net>
+    <net code="59" name="unconnected-(U1-PB1-Pad25)" class="Default">
+      <node ref="U1" pin="25" pinfunction="PB1_25" pintype="passive+no_connect"/>
+    </net>
+    <net code="60" name="unconnected-(U1-PB2-Pad26)" class="Default">
+      <node ref="U1" pin="26" pinfunction="PB2_26" pintype="passive+no_connect"/>
+    </net>
+    <net code="61" name="unconnected-(U1-PB3-Pad56)" class="Default">
+      <node ref="U1" pin="56" pinfunction="PB3_56" pintype="passive+no_connect"/>
+    </net>
+    <net code="62" name="unconnected-(U1-PB4-Pad57)" class="Default">
+      <node ref="U1" pin="57" pinfunction="PB4_57" pintype="passive+no_connect"/>
+    </net>
+    <net code="63" name="unconnected-(U1-PB5-Pad58)" class="Default">
+      <node ref="U1" pin="58" pinfunction="PB5_58" pintype="passive+no_connect"/>
+    </net>
+    <net code="64" name="unconnected-(U1-PB6-Pad59)" class="Default">
+      <node ref="U1" pin="59" pinfunction="PB6_59" pintype="passive+no_connect"/>
+    </net>
+    <net code="65" name="unconnected-(U1-PB7-Pad60)" class="Default">
+      <node ref="U1" pin="60" pinfunction="PB7_60" pintype="passive+no_connect"/>
+    </net>
+    <net code="66" name="unconnected-(U1-PB9-Pad62)" class="Default">
+      <node ref="U1" pin="62" pinfunction="PB9_62" pintype="passive+no_connect"/>
+    </net>
+    <net code="67" name="unconnected-(U1-PB13-Pad35)" class="Default">
+      <node ref="U1" pin="35" pinfunction="PB13_35" pintype="passive+no_connect"/>
+    </net>
+    <net code="68" name="unconnected-(U1-PB14-Pad36)" class="Default">
+      <node ref="U1" pin="36" pinfunction="PB14_36" pintype="passive+no_connect"/>
+    </net>
+    <net code="69" name="unconnected-(U1-PB15-Pad37)" class="Default">
+      <node ref="U1" pin="37" pinfunction="PB15_37" pintype="passive+no_connect"/>
+    </net>
+    <net code="70" name="unconnected-(U1-PC4-Pad22)" class="Default">
+      <node ref="U1" pin="22" pinfunction="PC4_22" pintype="passive+no_connect"/>
+    </net>
+    <net code="71" name="unconnected-(U1-PC5-Pad23)" class="Default">
+      <node ref="U1" pin="23" pinfunction="PC5_23" pintype="passive+no_connect"/>
+    </net>
+    <net code="72" name="unconnected-(U1-PC6-Pad38)" class="Default">
+      <node ref="U1" pin="38" pinfunction="PC6_38" pintype="passive+no_connect"/>
+    </net>
+    <net code="73" name="unconnected-(U1-PC7-Pad39)" class="Default">
+      <node ref="U1" pin="39" pinfunction="PC7_39" pintype="passive+no_connect"/>
+    </net>
+    <net code="74" name="unconnected-(U1-PC8-Pad40)" class="Default">
+      <node ref="U1" pin="40" pinfunction="PC8_40" pintype="passive+no_connect"/>
+    </net>
+    <net code="75" name="unconnected-(U1-PC9-Pad41)" class="Default">
+      <node ref="U1" pin="41" pinfunction="PC9_41" pintype="passive+no_connect"/>
+    </net>
+    <net code="76" name="unconnected-(U1-PC10-Pad52)" class="Default">
+      <node ref="U1" pin="52" pinfunction="PC10_52" pintype="passive+no_connect"/>
+    </net>
+    <net code="77" name="unconnected-(U1-PC11-Pad53)" class="Default">
+      <node ref="U1" pin="53" pinfunction="PC11_53" pintype="passive+no_connect"/>
+    </net>
+    <net code="78" name="unconnected-(U1-PC12-Pad54)" class="Default">
+      <node ref="U1" pin="54" pinfunction="PC12_54" pintype="passive+no_connect"/>
+    </net>
+    <net code="79" name="unconnected-(U1-PC13-Pad2)" class="Default">
+      <node ref="U1" pin="2" pinfunction="PC13_2" pintype="passive+no_connect"/>
+    </net>
+    <net code="80" name="unconnected-(U1-PC14-Pad3)" class="Default">
+      <node ref="U1" pin="3" pinfunction="PC14_3" pintype="passive+no_connect"/>
+    </net>
+    <net code="81" name="unconnected-(U1-PC15-Pad4)" class="Default">
+      <node ref="U1" pin="4" pinfunction="PC15_4" pintype="passive+no_connect"/>
+    </net>
+    <net code="82" name="unconnected-(U1-PD2-Pad55)" class="Default">
+      <node ref="U1" pin="55" pinfunction="PD2_55" pintype="passive+no_connect"/>
+    </net>
+    <net code="83" name="unconnected-(U1-PF0-Pad5)" class="Default">
+      <node ref="U1" pin="5" pinfunction="PF0_5" pintype="passive+no_connect"/>
+    </net>
+    <net code="84" name="unconnected-(U1-PF1-Pad6)" class="Default">
+      <node ref="U1" pin="6" pinfunction="PF1_6" pintype="passive+no_connect"/>
+    </net>
+    <net code="85" name="unconnected-(U5-4C-Pad13)" class="Default">
+      <node ref="U5" pin="13" pinfunction="4C_13" pintype="passive+no_connect"/>
+    </net>
+    <net code="86" name="unconnected-(U5-5C-Pad12)" class="Default">
+      <node ref="U5" pin="12" pinfunction="5C_12" pintype="passive+no_connect"/>
+    </net>
+    <net code="87" name="unconnected-(U5-6C-Pad11)" class="Default">
+      <node ref="U5" pin="11" pinfunction="6C_11" pintype="passive+no_connect"/>
+    </net>
+    <net code="88" name="unconnected-(U5-7C-Pad10)" class="Default">
+      <node ref="U5" pin="10" pinfunction="7C_10" pintype="passive+no_connect"/>
+    </net>
+  </nets>
+</export>

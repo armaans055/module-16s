@@ -1,0 +1,3 @@
+target 500 kHz nominal, 18 frame and chip select cases passed with matched machine code
+hil 500 kHz nominal, 18 frame and chip select cases passed with matched machine code
+range 1000 kHz nominal, 18 frame and chip select cases passed with matched machine code

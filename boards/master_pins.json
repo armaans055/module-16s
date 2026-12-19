@@ -1,0 +1,1074 @@
+{
+  "H1": {
+    "group": "Mechanical",
+    "pins": [],
+    "rating": "",
+    "mpn": "",
+    "exclude_from_bom": true,
+    "footprint": "MountingHole:MountingHole_3.2mm_M3"
+  },
+  "H2": {
+    "group": "Mechanical",
+    "pins": [],
+    "rating": "",
+    "mpn": "",
+    "exclude_from_bom": true,
+    "footprint": "MountingHole:MountingHole_3.2mm_M3"
+  },
+  "H3": {
+    "group": "Mechanical",
+    "pins": [],
+    "rating": "",
+    "mpn": "",
+    "exclude_from_bom": true,
+    "footprint": "MountingHole:MountingHole_3.2mm_M3"
+  },
+  "H4": {
+    "group": "Mechanical",
+    "pins": [],
+    "rating": "",
+    "mpn": "",
+    "exclude_from_bom": true,
+    "footprint": "MountingHole:MountingHole_3.2mm_M3"
+  },
+  "U1": {
+    "group": "Control",
+    "pins": [
+      "VBAT",
+      "PC13",
+      "PC14",
+      "PC15",
+      "PF0",
+      "PF1",
+      "NRST",
+      "PC0",
+      "PC1",
+      "PC2",
+      "PC3",
+      "PA0",
+      "PA1",
+      "PA2",
+      "VSS",
+      "VDD",
+      "PA3",
+      "PA4",
+      "PA5",
+      "PA6",
+      "PA7",
+      "PC4",
+      "PC5",
+      "PB0",
+      "PB1",
+      "PB2",
+      "VSSA",
+      "VREF+",
+      "VDDA",
+      "PB10",
+      "VSS",
+      "VDD",
+      "PB11",
+      "PB12",
+      "PB13",
+      "PB14",
+      "PB15",
+      "PC6",
+      "PC7",
+      "PC8",
+      "PC9",
+      "PA8",
+      "PA9",
+      "PA10",
+      "PA11",
+      "PA12",
+      "VSS",
+      "VDD",
+      "PA13",
+      "PA14",
+      "PA15",
+      "PC10",
+      "PC11",
+      "PC12",
+      "PD2",
+      "PB3",
+      "PB4",
+      "PB5",
+      "PB6",
+      "PB7",
+      "PB8",
+      "PB9",
+      "VSS",
+      "VDD"
+    ],
+    "rating": "3.3 V",
+    "mpn": "STM32G474RET6",
+    "exclude_from_bom": false,
+    "footprint": "Package_QFP:LQFP-64_10x10mm_P0.5mm"
+  },
+  "U2": {
+    "group": "CAN FD",
+    "pins": [
+      "TXD",
+      "GND",
+      "VCC",
+      "RXD",
+      "VIO",
+      "CANL",
+      "CANH",
+      "STB"
+    ],
+    "rating": "5 V / 3.3 V",
+    "mpn": "TCAN1042HGVDRQ1",
+    "exclude_from_bom": false,
+    "footprint": "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+  },
+  "U3": {
+    "group": "isoSPI",
+    "pins": [
+      "EN",
+      "MOSI",
+      "MISO",
+      "SCK",
+      "CS",
+      "VDDS",
+      "POL",
+      "PHA",
+      "VDD",
+      "IM",
+      "IP",
+      "MSTR",
+      "SLOW",
+      "GND",
+      "ICMP",
+      "IBIAS"
+    ],
+    "rating": "5 V / 3.3 V",
+    "mpn": "LTC6820IMS#PBF",
+    "exclude_from_bom": false,
+    "footprint": "Package_SO:MSOP-16_3x4.039mm_P0.5mm"
+  },
+  "U4": {
+    "group": "Current sense",
+    "pins": [
+      "VDD1",
+      "VINP",
+      "VINN",
+      "GND1",
+      "GND2",
+      "VOUTN",
+      "VOUTP",
+      "VDD2"
+    ],
+    "rating": "+/-250 mV",
+    "mpn": "AMC1300BDWVR",
+    "exclude_from_bom": false,
+    "footprint": "Package_SO:SOIC-8_7.5x5.85mm_P1.27mm"
+  },
+  "U5": {
+    "group": "Coil drivers",
+    "pins": [
+      "1B",
+      "2B",
+      "3B",
+      "4B",
+      "5B",
+      "6B",
+      "7B",
+      "E",
+      "COM",
+      "7C",
+      "6C",
+      "5C",
+      "4C",
+      "3C",
+      "2C",
+      "1C"
+    ],
+    "rating": "50 V outputs",
+    "mpn": "ULN2003ADR",
+    "exclude_from_bom": false,
+    "footprint": "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm"
+  },
+  "J1": {
+    "group": "Power",
+    "pins": [
+      "GND_MCU",
+      "+3V3_MCU",
+      "+5V_MCU",
+      "+12V_IN"
+    ],
+    "rating": "",
+    "mpn": "TSW-104-07-G-S",
+    "exclude_from_bom": false,
+    "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"
+  },
+  "J2": {
+    "group": "CAN FD",
+    "pins": [
+      "CAN_H",
+      "CAN_L",
+      "GND_MCU"
+    ],
+    "rating": "",
+    "mpn": "TSW-103-07-G-S",
+    "exclude_from_bom": false,
+    "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
+  },
+  "J3": {
+    "group": "isoSPI",
+    "pins": [
+      "J3_IP",
+      "J3_IM"
+    ],
+    "rating": "",
+    "mpn": "TSW-102-07-G-S",
+    "exclude_from_bom": false,
+    "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
+  },
+  "J4": {
+    "group": "Current sense",
+    "pins": [
+      "+5V_ISO",
+      "SHUNT_P",
+      "SHUNT_N",
+      "GND_ISO"
+    ],
+    "rating": "",
+    "mpn": "TSW-104-07-G-S",
+    "exclude_from_bom": false,
+    "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"
+  },
+  "J5": {
+    "group": "Coil drivers",
+    "pins": [
+      "+12V_COIL",
+      "NEG_LO",
+      "PRE_LO",
+      "POS_LO"
+    ],
+    "rating": "",
+    "mpn": "TSW-104-07-G-S",
+    "exclude_from_bom": false,
+    "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"
+  },
+  "J6": {
+    "group": "Interlock and feedback",
+    "pins": [
+      "HVIL_OUT",
+      "HVIL_RET"
+    ],
+    "rating": "",
+    "mpn": "TSW-102-07-G-S",
+    "exclude_from_bom": false,
+    "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
+  },
+  "J7": {
+    "group": "Control",
+    "pins": [
+      "+3V3_MCU",
+      "SWDIO",
+      "SWCLK",
+      "NRST",
+      "GND_MCU"
+    ],
+    "rating": "",
+    "mpn": "TSW-105-07-G-S",
+    "exclude_from_bom": false,
+    "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical"
+  },
+  "J8": {
+    "group": "Voltage sense",
+    "pins": [
+      "BUS_IN",
+      "PACK_IN",
+      "GND_MCU"
+    ],
+    "rating": "",
+    "mpn": "TSW-103-07-G-S",
+    "exclude_from_bom": false,
+    "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
+  },
+  "J9": {
+    "group": "Interlock and feedback",
+    "pins": [
+      "+3V3_MCU",
+      "NEG_AUX",
+      "PRE_AUX",
+      "POS_AUX"
+    ],
+    "rating": "",
+    "mpn": "TSW-104-07-G-S",
+    "exclude_from_bom": false,
+    "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"
+  },
+  "R1": {
+    "group": "CAN FD",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "rating": "1% 0.1 W",
+    "mpn": "RC0603FR-07120RL",
+    "exclude_from_bom": false,
+    "footprint": "Resistor_SMD:R_0603_1608Metric"
+  },
+  "R2": {
+    "group": "isoSPI",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "rating": "1% 0.1 W",
+    "mpn": "RC0603FR-071K5L",
+    "exclude_from_bom": false,
+    "footprint": "Resistor_SMD:R_0603_1608Metric"
+  },
+  "R3": {
+    "group": "isoSPI",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "rating": "1% 0.1 W",
+    "mpn": "RC0603FR-07634RL",
+    "exclude_from_bom": false,
+    "footprint": "Resistor_SMD:R_0603_1608Metric"
+  },
+  "R4": {
+    "group": "isoSPI",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "rating": "1% 0.1 W",
+    "mpn": "RC0603FR-07100RL",
+    "exclude_from_bom": false,
+    "footprint": "Resistor_SMD:R_0603_1608Metric"
+  },
+  "R5": {
+    "group": "isoSPI",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "rating": "1% 0.1 W",
+    "mpn": "RC0603FR-074K7L",
+    "exclude_from_bom": false,
+    "footprint": "Resistor_SMD:R_0603_1608Metric"
+  },
+  "R6": {
+    "group": "isoSPI",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "rating": "1% 0.1 W",
+    "mpn": "RC0603FR-0710KL",
+    "exclude_from_bom": false,
+    "footprint": "Resistor_SMD:R_0603_1608Metric"
+  },
+  "R7": {
+    "group": "Current sense",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "rating": "1% 0.1 W",
+    "mpn": "RC0603FR-0710RL",
+    "exclude_from_bom": false,
+    "footprint": "Resistor_SMD:R_0603_1608Metric"
+  },
+  "R8": {
+    "group": "Current sense",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "rating": "1% 0.1 W",
+    "mpn": "RC0603FR-0710RL",
+    "exclude_from_bom": false,
+    "footprint": "Resistor_SMD:R_0603_1608Metric"
+  },
+  "R9": {
+    "group": "Control",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "rating": "1% 0.1 W",
+    "mpn": "RC0603FR-0710KL",
+    "exclude_from_bom": false,
+    "footprint": "Resistor_SMD:R_0603_1608Metric"
+  },
+  "R10": {
+    "group": "Interlock and feedback",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "rating": "1% 0.1 W",
+    "mpn": "RC0603FR-071KL",
+    "exclude_from_bom": false,
+    "footprint": "Resistor_SMD:R_0603_1608Metric"
+  },
+  "R11": {
+    "group": "Interlock and feedback",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "rating": "1% 0.1 W",
+    "mpn": "RC0603FR-0710KL",
+    "exclude_from_bom": false,
+    "footprint": "Resistor_SMD:R_0603_1608Metric"
+  },
+  "R12": {
+    "group": "Coil drivers",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "rating": "1% 0.1 W",
+    "mpn": "RC0603FR-0710KL",
+    "exclude_from_bom": false,
+    "footprint": "Resistor_SMD:R_0603_1608Metric"
+  },
+  "R13": {
+    "group": "Coil drivers",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "rating": "1% 0.1 W",
+    "mpn": "RC0603FR-0710KL",
+    "exclude_from_bom": false,
+    "footprint": "Resistor_SMD:R_0603_1608Metric"
+  },
+  "R14": {
+    "group": "Coil drivers",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "rating": "1% 0.1 W",
+    "mpn": "RC0603FR-0710KL",
+    "exclude_from_bom": false,
+    "footprint": "Resistor_SMD:R_0603_1608Metric"
+  },
+  "R15": {
+    "group": "Voltage sense",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "rating": "1% 0.1 W",
+    "mpn": "RC0603FR-071KL",
+    "exclude_from_bom": false,
+    "footprint": "Resistor_SMD:R_0603_1608Metric"
+  },
+  "R16": {
+    "group": "Voltage sense",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "rating": "1% 0.1 W",
+    "mpn": "RC0603FR-071KL",
+    "exclude_from_bom": false,
+    "footprint": "Resistor_SMD:R_0603_1608Metric"
+  },
+  "R17": {
+    "group": "Interlock and feedback",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "rating": "1% 0.1 W",
+    "mpn": "RC0603FR-071KL",
+    "exclude_from_bom": false,
+    "footprint": "Resistor_SMD:R_0603_1608Metric"
+  },
+  "R18": {
+    "group": "Interlock and feedback",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "rating": "1% 0.1 W",
+    "mpn": "RC0603FR-071KL",
+    "exclude_from_bom": false,
+    "footprint": "Resistor_SMD:R_0603_1608Metric"
+  },
+  "R19": {
+    "group": "Interlock and feedback",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "rating": "1% 0.1 W",
+    "mpn": "RC0603FR-071KL",
+    "exclude_from_bom": false,
+    "footprint": "Resistor_SMD:R_0603_1608Metric"
+  },
+  "R20": {
+    "group": "Interlock and feedback",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "rating": "1% 0.1 W",
+    "mpn": "RC0603FR-0710KL",
+    "exclude_from_bom": false,
+    "footprint": "Resistor_SMD:R_0603_1608Metric"
+  },
+  "R21": {
+    "group": "Interlock and feedback",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "rating": "1% 0.1 W",
+    "mpn": "RC0603FR-0710KL",
+    "exclude_from_bom": false,
+    "footprint": "Resistor_SMD:R_0603_1608Metric"
+  },
+  "R22": {
+    "group": "Interlock and feedback",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "rating": "1% 0.1 W",
+    "mpn": "RC0603FR-0710KL",
+    "exclude_from_bom": false,
+    "footprint": "Resistor_SMD:R_0603_1608Metric"
+  },
+  "C1": {
+    "group": "Control",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "rating": "16 V",
+    "mpn": "GRM188R71C104KA01D",
+    "exclude_from_bom": false,
+    "footprint": "Capacitor_SMD:C_0603_1608Metric"
+  },
+  "C2": {
+    "group": "Control",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "rating": "16 V",
+    "mpn": "GRM188R71C104KA01D",
+    "exclude_from_bom": false,
+    "footprint": "Capacitor_SMD:C_0603_1608Metric"
+  },
+  "C3": {
+    "group": "Control",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "rating": "16 V",
+    "mpn": "GRM188R71C104KA01D",
+    "exclude_from_bom": false,
+    "footprint": "Capacitor_SMD:C_0603_1608Metric"
+  },
+  "C4": {
+    "group": "Control",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "rating": "16 V",
+    "mpn": "GRM188R71C104KA01D",
+    "exclude_from_bom": false,
+    "footprint": "Capacitor_SMD:C_0603_1608Metric"
+  },
+  "C5": {
+    "group": "Control",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "rating": "16 V",
+    "mpn": "GRM188R71C104KA01D",
+    "exclude_from_bom": false,
+    "footprint": "Capacitor_SMD:C_0603_1608Metric"
+  },
+  "C6": {
+    "group": "Control",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "rating": "16 V",
+    "mpn": "GRM188R71C104KA01D",
+    "exclude_from_bom": false,
+    "footprint": "Capacitor_SMD:C_0603_1608Metric"
+  },
+  "C7": {
+    "group": "CAN FD",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "rating": "16 V",
+    "mpn": "GRM188R71C104KA01D",
+    "exclude_from_bom": false,
+    "footprint": "Capacitor_SMD:C_0603_1608Metric"
+  },
+  "C8": {
+    "group": "CAN FD",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "rating": "16 V",
+    "mpn": "GRM188R71C104KA01D",
+    "exclude_from_bom": false,
+    "footprint": "Capacitor_SMD:C_0603_1608Metric"
+  },
+  "C9": {
+    "group": "isoSPI",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "rating": "16 V",
+    "mpn": "GRM188R71C104KA01D",
+    "exclude_from_bom": false,
+    "footprint": "Capacitor_SMD:C_0603_1608Metric"
+  },
+  "C10": {
+    "group": "isoSPI",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "rating": "16 V",
+    "mpn": "GRM188R71C104KA01D",
+    "exclude_from_bom": false,
+    "footprint": "Capacitor_SMD:C_0603_1608Metric"
+  },
+  "C11": {
+    "group": "Current sense",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "rating": "16 V",
+    "mpn": "GRM188R71C104KA01D",
+    "exclude_from_bom": false,
+    "footprint": "Capacitor_SMD:C_0603_1608Metric"
+  },
+  "C12": {
+    "group": "Current sense",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "rating": "16 V",
+    "mpn": "GRM188R71C104KA01D",
+    "exclude_from_bom": false,
+    "footprint": "Capacitor_SMD:C_0603_1608Metric"
+  },
+  "C13": {
+    "group": "Current sense",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "rating": "50 V",
+    "mpn": "GRM1885C1H102JA01D",
+    "exclude_from_bom": false,
+    "footprint": "Capacitor_SMD:C_0603_1608Metric"
+  },
+  "C14": {
+    "group": "Control",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "rating": "16 V",
+    "mpn": "GRM188R71C104KA01D",
+    "exclude_from_bom": false,
+    "footprint": "Capacitor_SMD:C_0603_1608Metric"
+  },
+  "C15": {
+    "group": "Power",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "rating": "10 V",
+    "mpn": "GRM188R61A475KE15D",
+    "exclude_from_bom": false,
+    "footprint": "Capacitor_SMD:C_0603_1608Metric"
+  },
+  "C16": {
+    "group": "Voltage sense",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "rating": "50 V",
+    "mpn": "GRM1885C1H102JA01D",
+    "exclude_from_bom": false,
+    "footprint": "Capacitor_SMD:C_0603_1608Metric"
+  },
+  "C17": {
+    "group": "Voltage sense",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "rating": "50 V",
+    "mpn": "GRM1885C1H102JA01D",
+    "exclude_from_bom": false,
+    "footprint": "Capacitor_SMD:C_0603_1608Metric"
+  },
+  "C18": {
+    "group": "isoSPI",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "rating": "50 V",
+    "mpn": "GRM188R71H103KA01D",
+    "exclude_from_bom": false,
+    "footprint": "Capacitor_SMD:C_0603_1608Metric"
+  },
+  "T1": {
+    "group": "isoSPI",
+    "pins": [
+      "IP",
+      "CT1",
+      "IM",
+      "LM",
+      "CT2",
+      "LP"
+    ],
+    "rating": "1:1",
+    "mpn": "SM91502ALA-E",
+    "exclude_from_bom": false,
+    "footprint": "Module16:SM91502AL"
+  },
+  "F1": {
+    "group": "Coil drivers",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "rating": "1 A",
+    "mpn": "0467001.NR",
+    "exclude_from_bom": false,
+    "footprint": "Fuse:Fuse_1206_3216Metric"
+  },
+  "D1": {
+    "group": "Coil drivers",
+    "pins": [
+      "K",
+      "A"
+    ],
+    "rating": "40 V",
+    "mpn": "SS34-13-F",
+    "exclude_from_bom": false,
+    "footprint": "Diode_SMD:D_SMB"
+  },
+  "D2": {
+    "group": "Coil drivers",
+    "pins": [
+      "K",
+      "A"
+    ],
+    "rating": "15 V standoff",
+    "mpn": "SMBJ15A-13-F",
+    "exclude_from_bom": false,
+    "footprint": "Diode_SMD:D_SMB"
+  },
+  "D3": {
+    "group": "CAN FD",
+    "pins": [
+      "IO1",
+      "IO2",
+      "GND"
+    ],
+    "rating": "24 V standoff",
+    "mpn": "PESD1CAN,215",
+    "exclude_from_bom": false,
+    "footprint": "Package_TO_SOT_SMD:SOT-23"
+  },
+  "D4": {
+    "group": "isoSPI",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "rating": "5 V bidirectional",
+    "mpn": "CDSOD323-T05LC",
+    "exclude_from_bom": false,
+    "footprint": "Diode_SMD:D_SOD-323"
+  },
+  "D5": {
+    "group": "Power",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "rating": "5 V bidirectional",
+    "mpn": "PESD5V0S1BA,115",
+    "exclude_from_bom": false,
+    "footprint": "Diode_SMD:D_SOD-323"
+  },
+  "D6": {
+    "group": "Power",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "rating": "5 V bidirectional",
+    "mpn": "PESD5V0S1BA,115",
+    "exclude_from_bom": false,
+    "footprint": "Diode_SMD:D_SOD-323"
+  },
+  "D7": {
+    "group": "Interlock and feedback",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "rating": "5 V bidirectional",
+    "mpn": "PESD5V0S1BA,115",
+    "exclude_from_bom": false,
+    "footprint": "Diode_SMD:D_SOD-323"
+  },
+  "D8": {
+    "group": "Voltage sense",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "rating": "5 V bidirectional",
+    "mpn": "PESD5V0S1BA,115",
+    "exclude_from_bom": false,
+    "footprint": "Diode_SMD:D_SOD-323"
+  },
+  "D9": {
+    "group": "Voltage sense",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "rating": "5 V bidirectional",
+    "mpn": "PESD5V0S1BA,115",
+    "exclude_from_bom": false,
+    "footprint": "Diode_SMD:D_SOD-323"
+  },
+  "D10": {
+    "group": "Current sense",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "rating": "5 V bidirectional",
+    "mpn": "PESD5V0S1BA,115",
+    "exclude_from_bom": false,
+    "footprint": "Diode_SMD:D_SOD-323"
+  },
+  "D11": {
+    "group": "Current sense",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "rating": "5 V bidirectional",
+    "mpn": "PESD5V0S1BA,115",
+    "exclude_from_bom": false,
+    "footprint": "Diode_SMD:D_SOD-323"
+  },
+  "D12": {
+    "group": "Control",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "rating": "5 V bidirectional",
+    "mpn": "PESD5V0S1BA,115",
+    "exclude_from_bom": false,
+    "footprint": "Diode_SMD:D_SOD-323"
+  },
+  "D13": {
+    "group": "Control",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "rating": "5 V bidirectional",
+    "mpn": "PESD5V0S1BA,115",
+    "exclude_from_bom": false,
+    "footprint": "Diode_SMD:D_SOD-323"
+  },
+  "D14": {
+    "group": "Control",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "rating": "5 V bidirectional",
+    "mpn": "PESD5V0S1BA,115",
+    "exclude_from_bom": false,
+    "footprint": "Diode_SMD:D_SOD-323"
+  },
+  "D15": {
+    "group": "Interlock and feedback",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "rating": "5 V bidirectional",
+    "mpn": "PESD5V0S1BA,115",
+    "exclude_from_bom": false,
+    "footprint": "Diode_SMD:D_SOD-323"
+  },
+  "D16": {
+    "group": "Interlock and feedback",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "rating": "5 V bidirectional",
+    "mpn": "PESD5V0S1BA,115",
+    "exclude_from_bom": false,
+    "footprint": "Diode_SMD:D_SOD-323"
+  },
+  "D17": {
+    "group": "Interlock and feedback",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "rating": "5 V bidirectional",
+    "mpn": "PESD5V0S1BA,115",
+    "exclude_from_bom": false,
+    "footprint": "Diode_SMD:D_SOD-323"
+  },
+  "D18": {
+    "group": "Interlock and feedback",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "rating": "5 V bidirectional",
+    "mpn": "PESD5V0S1BA,115",
+    "exclude_from_bom": false,
+    "footprint": "Diode_SMD:D_SOD-323"
+  },
+  "R23": {
+    "group": "Power",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "rating": "1% 0.1 W",
+    "mpn": "RC0603FR-071KL",
+    "exclude_from_bom": false,
+    "footprint": "Resistor_SMD:R_0603_1608Metric"
+  },
+  "D19": {
+    "group": "Power",
+    "pins": [
+      "K",
+      "A"
+    ],
+    "rating": "20 mA max",
+    "mpn": "LTST-C190KGKT",
+    "exclude_from_bom": false,
+    "footprint": "LED_SMD:LED_0603_1608Metric"
+  },
+  "FID1": {
+    "group": "Mechanical",
+    "pins": [],
+    "rating": "",
+    "mpn": "",
+    "exclude_from_bom": true,
+    "footprint": "Fiducial:Fiducial_1mm_Mask2mm"
+  },
+  "FID2": {
+    "group": "Mechanical",
+    "pins": [],
+    "rating": "",
+    "mpn": "",
+    "exclude_from_bom": true,
+    "footprint": "Fiducial:Fiducial_1mm_Mask2mm"
+  },
+  "FID3": {
+    "group": "Mechanical",
+    "pins": [],
+    "rating": "",
+    "mpn": "",
+    "exclude_from_bom": true,
+    "footprint": "Fiducial:Fiducial_1mm_Mask2mm"
+  },
+  "TP1": {
+    "group": "Power",
+    "pins": [
+      "GND_MCU"
+    ],
+    "rating": "",
+    "mpn": "",
+    "exclude_from_bom": true,
+    "footprint": "TestPoint:TestPoint_Pad_D1.0mm"
+  },
+  "TP2": {
+    "group": "Power",
+    "pins": [
+      "+3V3_MCU"
+    ],
+    "rating": "",
+    "mpn": "",
+    "exclude_from_bom": true,
+    "footprint": "TestPoint:TestPoint_Pad_D1.0mm"
+  },
+  "TP3": {
+    "group": "Power",
+    "pins": [
+      "+5V_MCU"
+    ],
+    "rating": "",
+    "mpn": "",
+    "exclude_from_bom": true,
+    "footprint": "TestPoint:TestPoint_Pad_D1.0mm"
+  },
+  "TP4": {
+    "group": "Coil drivers",
+    "pins": [
+      "+12V_COIL"
+    ],
+    "rating": "",
+    "mpn": "",
+    "exclude_from_bom": true,
+    "footprint": "TestPoint:TestPoint_Pad_D1.0mm"
+  },
+  "TP5": {
+    "group": "Current sense",
+    "pins": [
+      "ADC_P"
+    ],
+    "rating": "",
+    "mpn": "",
+    "exclude_from_bom": true,
+    "footprint": "TestPoint:TestPoint_Pad_D1.0mm"
+  },
+  "TP6": {
+    "group": "Current sense",
+    "pins": [
+      "ADC_N"
+    ],
+    "rating": "",
+    "mpn": "",
+    "exclude_from_bom": true,
+    "footprint": "TestPoint:TestPoint_Pad_D1.0mm"
+  }
+}

@@ -1,0 +1,26 @@
+test,ms,outcome,status
+normal,1490,idle,pass
+welded,0,stuck closed,pass
+live start,10,live bus,pass
+broken resistor,1020,charge timeout,pass
+no pickup,110,feedback timeout,pass
+early closure,30,early positive,pass
+stuck opening,1000,failed open,pass
+disconnect,600,interlock,pass
+bad pec,600,packet,pass
+old sample,600,sensor age,pass
+lost command,600,can age,pass
+high current,600,current,pass
+missing value,600,cell,pass
+hot,600,temperature,pass
+undervoltage,600,cell,pass
+overvoltage,600,cell,pass
+invalid soc,600,estimate,pass
+bus sag,600,bus collapse,pass
+aux lost,600,positive dropped,pass
+rest,0,donor 1,pass
+balanced,0,donor None,pass
+warm,0,donor None,pass
+load,0,donor None,pass
+startup enable,0,donor None,pass
+stale balance,0,donor None,pass

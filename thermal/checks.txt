@@ -1,0 +1,36 @@
+max electrical refinement difference (%) 8.211
+master mesh difference K 0.4
+monitor mesh difference K 2.382
+5 0.0 highest current mA below 65 and 85 degrees 14 23
+5 0.1 highest current mA below 65 and 85 degrees 14 23
+5 1.0 highest current mA below 65 and 85 degrees nan nan
+6 0.0 highest current mA below 65 and 85 degrees 15 25
+6 0.1 highest current mA below 65 and 85 degrees 15 25
+6 1.0 highest current mA below 65 and 85 degrees nan nan
+7 0.0 highest current mA below 65 and 85 degrees 16 26
+7 0.1 highest current mA below 65 and 85 degrees 16 26
+7 1.0 highest current mA below 65 and 85 degrees nan nan
+8 0.0 highest current mA below 65 and 85 degrees 16 28
+8 0.1 highest current mA below 65 and 85 degrees 16 28
+8 1.0 highest current mA below 65 and 85 degrees nan 28
+15 0.0 highest current mA below 65 and 85 degrees 21 38
+15 0.1 highest current mA below 65 and 85 degrees 21 38
+15 1.0 highest current mA below 65 and 85 degrees nan 38
+pass coupled lid sweep and contact-loss checks
+max coil drop across grids and temperatures mV 18.27158
+lost  worst over twelve paths, sixteen donor positions and seven grids 77.05578
+stress lost  worst over twelve paths, sixteen donor positions and seven grids 81.19685
+paired loss maximum K above screen 13.280850000000001
+h=5 stress maxima mesh_mm  scenario
+0.25     combined    77.59448
+         nominal     76.87822
+0.50     combined    77.31491
+         nominal     76.57463
+Name: peak_C, dtype: float64
+5 maximum over donor positions without posts, nominal, combined 113.7721 76.57463 77.31491
+6 maximum over donor positions without posts, nominal, combined 108.0789 73.33673 73.82779
+7 maximum over donor positions without posts, nominal, combined 103.5122 70.78193 71.12338
+8 maximum over donor positions without posts, nominal, combined 99.72517 68.69484 68.94087
+15 maximum over donor positions without posts, nominal, combined 83.81021 60.24014 60.28378
+largest corrected coil feed drop mV 14.35663
+refined peak reduction from seven-post flat control K 5.957

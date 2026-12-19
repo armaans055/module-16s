@@ -1,0 +1,29 @@
+Board,Layer,Subset,First,Second,Gap_mm,X1_mm,Y1_mm,X2_mm,Y2_mm,Screen_V,Threshold_mm,Status,Surface_path
+master,B.Cu,copper,logic,shunt,14.04941,70.075,112.7264,56.05,111.8986,100,0.64,above,direct
+master,B.Cu,copper,cable,logic,15.11163,56.6629,54.0047,63.7178,67.3684,100,0.64,above,direct
+master,B.Cu,copper,cable,shunt,50.41194,52.88,54.1,46.85,104.15,100,0.64,above,direct
+master,B.Cu,lands,cable,logic,22.10862,57.12,53.2871,79.15,55.15,100,0.5,above,
+master,B.Cu,lands,logic,shunt,32.60728,79.15,117.15,46.8435,112.7311,100,0.5,above,
+master,B.Cu,lands,cable,shunt,50.41194,52.88,54.1,46.85,104.15,100,0.5,above,
+master,F.Cu,copper,cable,logic,6.86025,57.92,62.445,64.775,62.7134,100,0.64,above,direct
+master,F.Cu,copper,logic,shunt,8.475,69.425,107.935,60.95,107.935,100,0.64,above,direct
+master,F.Cu,copper,cable,shunt,35.33,52.08,62.445,52.08,97.775,100,0.64,above,direct
+master,F.Cu,lands,cable,logic,6.86025,57.92,62.445,64.775,62.7134,100,0.5,above,
+master,F.Cu,lands,logic,shunt,8.85,69.425,107.935,60.575,107.935,100,0.5,above,
+master,F.Cu,lands,cable,shunt,35.33,52.08,62.445,52.08,97.775,100,0.5,above,
+master,In1.Cu,copper,cable,logic,6.88,57.12,53.2871,64.0,53.2871,100,0.1,above,
+master,In1.Cu,copper,logic,shunt,12.95,69.0,111.8986,56.05,111.8986,100,0.1,above,
+master,In1.Cu,copper,cable,shunt,50.41194,52.88,54.1,46.85,104.15,100,0.1,above,
+master,In2.Cu,copper,cable,logic,6.88,57.12,53.2871,64.0,53.2871,100,0.1,above,
+master,In2.Cu,copper,logic,shunt,12.95,69.0,111.8986,56.05,111.8986,100,0.1,above,
+master,In2.Cu,copper,cable,shunt,50.41194,52.88,54.1,46.85,104.15,100,0.1,above,
+master,XY projection,all layers,cable,logic,6.08,57.92,62.445,64.0,62.445,100,0.64,above,
+master,XY projection,all layers,logic,shunt,8.05,69.0,107.7599,60.95,107.7599,100,0.64,above,
+master,XY projection,all layers,cable,shunt,35.33,52.08,62.445,52.08,97.775,100,0.64,above,
+monitor,B.Cu,copper,cable,module,20.58677,5.825,120.2321,21.94,107.4211,100,0.64,above,direct
+monitor,B.Cu,lands,cable,module,23.69,5.1518,119.9,5.1518,96.21,100,0.5,above,
+monitor,F.Cu,copper,cable,module,7.11,16.445,119.84,23.555,119.84,100,0.64,above,direct
+monitor,F.Cu,lands,cable,module,7.11,16.445,119.08,23.555,119.08,100,0.5,above,
+monitor,In1.Cu,copper,cable,module,14.9,4.8129,119.9,4.8129,105.0,100,0.1,above,
+monitor,In2.Cu,copper,cable,module,14.9,4.8129,119.9,4.8129,105.0,100,0.1,above,
+monitor,XY projection,all layers,cable,module,5.555,16.445,119.84,22.0,119.84,100,0.64,above,

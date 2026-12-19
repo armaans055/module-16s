@@ -1,0 +1,167 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-19T15:20:26",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.9",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/78ba5ede-0ba4-5353-9f87-c2c22cc5c7ad",
+            "violations": []
+        },
+        {
+            "path": "/Stack return/",
+            "uuid_path": "/78ba5ede-0ba4-5353-9f87-c2c22cc5c7ad/d5862cd8-2baf-58d6-8b2f-f468b0a257c0",
+            "violations": []
+        },
+        {
+            "path": "/Monitor supply/",
+            "uuid_path": "/78ba5ede-0ba4-5353-9f87-c2c22cc5c7ad/64478df0-f975-5b18-9270-64094b4d25a7",
+            "violations": []
+        },
+        {
+            "path": "/Cell monitor/",
+            "uuid_path": "/78ba5ede-0ba4-5353-9f87-c2c22cc5c7ad/4ac3c3c5-8c41-5710-8265-7f7c9e6ea6db",
+            "violations": []
+        },
+        {
+            "path": "/Sense bank 1/",
+            "uuid_path": "/78ba5ede-0ba4-5353-9f87-c2c22cc5c7ad/27f44559-b6a2-5634-b7d9-ee86507261b6",
+            "violations": []
+        },
+        {
+            "path": "/Sense bank 2/",
+            "uuid_path": "/78ba5ede-0ba4-5353-9f87-c2c22cc5c7ad/45cf9eab-968b-564f-9a88-c83026c0e4fa",
+            "violations": []
+        },
+        {
+            "path": "/Monitor isoSPI/",
+            "uuid_path": "/78ba5ede-0ba4-5353-9f87-c2c22cc5c7ad/77e158f5-c07a-5b59-be59-3dc1b5ebc6bc",
+            "violations": []
+        },
+        {
+            "path": "/Monitor diagnostics/",
+            "uuid_path": "/78ba5ede-0ba4-5353-9f87-c2c22cc5c7ad/d1b3b49d-6d08-5293-93c4-c8d26b5ba98d",
+            "violations": []
+        },
+        {
+            "path": "/Monitor sensing/",
+            "uuid_path": "/78ba5ede-0ba4-5353-9f87-c2c22cc5c7ad/acfbafe6-0876-5091-818b-73d546dd5bd3",
+            "violations": []
+        },
+        {
+            "path": "/Converter 01/",
+            "uuid_path": "/78ba5ede-0ba4-5353-9f87-c2c22cc5c7ad/e83279b1-d91e-5c2a-922a-a53ed68a3337",
+            "violations": []
+        },
+        {
+            "path": "/Converter 02/",
+            "uuid_path": "/78ba5ede-0ba4-5353-9f87-c2c22cc5c7ad/9ec95c6a-98f7-5b00-a278-ca749d12775d",
+            "violations": []
+        },
+        {
+            "path": "/Converter 03/",
+            "uuid_path": "/78ba5ede-0ba4-5353-9f87-c2c22cc5c7ad/d306bd89-811b-5906-a57d-ab95e0955b91",
+            "violations": []
+        },
+        {
+            "path": "/Converter 04/",
+            "uuid_path": "/78ba5ede-0ba4-5353-9f87-c2c22cc5c7ad/0d9f9d9c-d81d-5f3b-a885-f92685337b2d",
+            "violations": []
+        },
+        {
+            "path": "/Converter 05/",
+            "uuid_path": "/78ba5ede-0ba4-5353-9f87-c2c22cc5c7ad/f00fd699-b1ed-501d-801c-f444d12ad0e7",
+            "violations": []
+        },
+        {
+            "path": "/Converter 06/",
+            "uuid_path": "/78ba5ede-0ba4-5353-9f87-c2c22cc5c7ad/029ed9e1-a8dc-5d36-ab7e-99e5b3b956d1",
+            "violations": []
+        },
+        {
+            "path": "/Converter 07/",
+            "uuid_path": "/78ba5ede-0ba4-5353-9f87-c2c22cc5c7ad/9f5fa20f-f2ef-5ed8-bcf3-c8a482678d32",
+            "violations": []
+        },
+        {
+            "path": "/Converter 08/",
+            "uuid_path": "/78ba5ede-0ba4-5353-9f87-c2c22cc5c7ad/ad7b2533-a5f2-571e-86a3-0abbf23ed6b1",
+            "violations": []
+        },
+        {
+            "path": "/Converter 09/",
+            "uuid_path": "/78ba5ede-0ba4-5353-9f87-c2c22cc5c7ad/520f6796-02cc-5f0a-a1f6-b5f922a19d9c",
+            "violations": []
+        },
+        {
+            "path": "/Converter 10/",
+            "uuid_path": "/78ba5ede-0ba4-5353-9f87-c2c22cc5c7ad/5250ebd0-6e68-584f-af86-59cea82f6913",
+            "violations": []
+        },
+        {
+            "path": "/Converter 11/",
+            "uuid_path": "/78ba5ede-0ba4-5353-9f87-c2c22cc5c7ad/d5842681-b3ad-5b51-a8f4-38d6c859148c",
+            "violations": []
+        },
+        {
+            "path": "/Converter 12/",
+            "uuid_path": "/78ba5ede-0ba4-5353-9f87-c2c22cc5c7ad/d03e32e4-d890-5528-8e7f-c3ae1a576b2d",
+            "violations": []
+        },
+        {
+            "path": "/Converter 13/",
+            "uuid_path": "/78ba5ede-0ba4-5353-9f87-c2c22cc5c7ad/4f94f279-5ae8-52a7-9e03-bbf78aa6e6d1",
+            "violations": []
+        },
+        {
+            "path": "/Converter 14/",
+            "uuid_path": "/78ba5ede-0ba4-5353-9f87-c2c22cc5c7ad/3e141c59-a50f-57fe-9336-aae5bd10605d",
+            "violations": []
+        },
+        {
+            "path": "/Converter 15/",
+            "uuid_path": "/78ba5ede-0ba4-5353-9f87-c2c22cc5c7ad/5562cc4d-ad16-5217-b76c-be6cd3db2308",
+            "violations": []
+        },
+        {
+            "path": "/Converter 16/",
+            "uuid_path": "/78ba5ede-0ba4-5353-9f87-c2c22cc5c7ad/9874f024-89ee-54a8-bb86-0d9cdc62cdef",
+            "violations": []
+        },
+        {
+            "path": "/Remote probes/",
+            "uuid_path": "/78ba5ede-0ba4-5353-9f87-c2c22cc5c7ad/77598174-b1f6-5047-a49f-da021ac55076",
+            "violations": []
+        },
+        {
+            "path": "/Mechanical/",
+            "uuid_path": "/78ba5ede-0ba4-5353-9f87-c2c22cc5c7ad/41a7e80b-3012-5f80-854f-d6c1efa7f8e3",
+            "violations": []
+        }
+    ],
+    "source": "monitor.kicad_sch"
+}

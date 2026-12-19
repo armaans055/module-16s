@@ -1,0 +1,64 @@
+ERC report (2026-12-19T15:02:18, Encoding UTF8)
+Report includes: Errors, Warnings
+
+***** Sheet /
+
+***** Sheet /Stack return/
+
+***** Sheet /Monitor supply/
+
+***** Sheet /Cell monitor/
+
+***** Sheet /Sense bank 1/
+
+***** Sheet /Sense bank 2/
+
+***** Sheet /Monitor isoSPI/
+
+***** Sheet /Monitor diagnostics/
+
+***** Sheet /Monitor sensing/
+
+***** Sheet /Converter 01/
+
+***** Sheet /Converter 02/
+
+***** Sheet /Converter 03/
+
+***** Sheet /Converter 04/
+
+***** Sheet /Converter 05/
+
+***** Sheet /Converter 06/
+
+***** Sheet /Converter 07/
+
+***** Sheet /Converter 08/
+
+***** Sheet /Converter 09/
+
+***** Sheet /Converter 10/
+
+***** Sheet /Converter 11/
+
+***** Sheet /Converter 12/
+
+***** Sheet /Converter 13/
+
+***** Sheet /Converter 14/
+
+***** Sheet /Converter 15/
+
+***** Sheet /Converter 16/
+
+***** Sheet /Remote probes/
+
+***** Sheet /Mechanical/
+
+ ** ERC messages: 0  Errors 0  Warnings 0
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters

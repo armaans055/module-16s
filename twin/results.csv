@@ -1,0 +1,4 @@
+mode,Ah,Wh,balancer_loss_Wh,convergence_min,soc_rmse_pp,gain_Ah
+off,2.99167,175.129,0,,0.0145227,0
+passive,2.99167,174.875,2.40453,,0.0145087,0
+active,3.25833,189.304,4.72848,348.917,0.0143255,0.266667

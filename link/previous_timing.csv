@@ -1,0 +1,5 @@
+Cable_m,Clock_kHz,Period_ns,Cable_roundtrip_ns,Modeled_roundtrip_ns,ADI_cable_margin_ns,Path_screen_margin_ns,Return_budget_margin_ns,MISO_halfcycle_margin_ns,Screen
+2,500,2000.0,21.504,43.8254,1000.0,1000.0,1258.2931,777.1185,within
+2,1000,1000.0,21.504,43.8254,0.0,0.0,258.2931,277.1185,within
+10,500,2000.0,107.52,131.2192,992.48,968.7808,1170.8993,777.1185,within
+10,1000,1000.0,107.52,131.2192,-7.52,-31.2192,170.8993,277.1185,derate

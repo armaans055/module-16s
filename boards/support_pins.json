@@ -1,0 +1,562 @@
+{
+  "R101": {
+    "group": "Monitor supply",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "RC0603FR-07100RL",
+    "rating": "1% 0.1 W",
+    "intent": "100"
+  },
+  "C101": {
+    "group": "Monitor supply",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "CL10E104KC8VPNC",
+    "rating": "100 V X8L",
+    "intent": "100n HV"
+  },
+  "R102": {
+    "group": "Monitor supply",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "RC2010FK-07220RL",
+    "rating": "1% 0.75 W",
+    "intent": "220"
+  },
+  "R103": {
+    "group": "Monitor supply",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "RC2010FK-07220RL",
+    "rating": "1% 0.75 W",
+    "intent": "220"
+  },
+  "R104": {
+    "group": "Monitor supply",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "RC2010FK-07220RL",
+    "rating": "1% 0.75 W",
+    "intent": "220"
+  },
+  "R105": {
+    "group": "Monitor supply",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "RC2010FK-07220RL",
+    "rating": "1% 0.75 W",
+    "intent": "220"
+  },
+  "Q101": {
+    "group": "Monitor supply",
+    "pins": [
+      "B",
+      "C",
+      "E"
+    ],
+    "mpn": "FZT653TA",
+    "rating": "100 V NPN",
+    "intent": "FZT653"
+  },
+  "C102": {
+    "group": "Monitor supply",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "CL10E104KC8VPNC",
+    "rating": "100 V X8L",
+    "intent": "100n HV"
+  },
+  "C103": {
+    "group": "Monitor supply",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C0603C105K4RACTU",
+    "rating": "16 V X7R",
+    "intent": "1u"
+  },
+  "C104": {
+    "group": "Monitor supply",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C0603C105K4RACTU",
+    "rating": "16 V X7R",
+    "intent": "1u"
+  },
+  "C105": {
+    "group": "Monitor supply",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C0603C105K4RACTU",
+    "rating": "16 V X7R",
+    "intent": "1u"
+  },
+  "R106": {
+    "group": "Monitor diagnostics",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "RC0603FR-071ML",
+    "rating": "1% 0.1 W",
+    "intent": "1M"
+  },
+  "TP101": {
+    "group": "Monitor diagnostics",
+    "pins": [
+      "PROBE"
+    ],
+    "mpn": "PCB",
+    "rating": "1 mm copper pad",
+    "intent": "B0"
+  },
+  "TP102": {
+    "group": "Monitor diagnostics",
+    "pins": [
+      "PROBE"
+    ],
+    "mpn": "PCB",
+    "rating": "1 mm copper pad",
+    "intent": "VREG"
+  },
+  "TP103": {
+    "group": "Monitor diagnostics",
+    "pins": [
+      "PROBE"
+    ],
+    "mpn": "PCB",
+    "rating": "1 mm copper pad",
+    "intent": "WDT"
+  },
+  "TP104": {
+    "group": "Monitor diagnostics",
+    "pins": [
+      "PROBE"
+    ],
+    "mpn": "PCB",
+    "rating": "1 mm copper pad",
+    "intent": "VREF2"
+  },
+  "TP105": {
+    "group": "Monitor diagnostics",
+    "pins": [
+      "PROBE"
+    ],
+    "mpn": "PCB",
+    "rating": "1 mm copper pad",
+    "intent": "DRIVE"
+  },
+  "R107": {
+    "group": "Monitor isoSPI",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "RC0603FR-071K5L",
+    "rating": "1% 0.1 W",
+    "intent": "1k5"
+  },
+  "R108": {
+    "group": "Monitor isoSPI",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "RC0603FR-07634RL",
+    "rating": "1% 0.1 W",
+    "intent": "634"
+  },
+  "R109": {
+    "group": "Monitor isoSPI",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "RC0603FR-07100RL",
+    "rating": "1% 0.1 W",
+    "intent": "100"
+  },
+  "R110": {
+    "group": "Monitor isoSPI",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "RC0603FR-07100RL",
+    "rating": "1% 0.1 W",
+    "intent": "100"
+  },
+  "TR101": {
+    "group": "Monitor isoSPI",
+    "pins": [
+      "IP",
+      "CT",
+      "IM",
+      "CABLE_M",
+      "NC_CT",
+      "CABLE_P"
+    ],
+    "mpn": "SM91502ALA-E",
+    "rating": "1:1 CT with choke",
+    "intent": "SM91502ALA-E"
+  },
+  "C106": {
+    "group": "Monitor isoSPI",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C0603C103K5RACTU",
+    "rating": "50 V X7R",
+    "intent": "10n"
+  },
+  "J101": {
+    "group": "Monitor isoSPI",
+    "pins": [
+      "IP",
+      "IM"
+    ],
+    "mpn": "B2B-XH-A",
+    "rating": "2.50 mm XH",
+    "intent": "isoSPI A"
+  },
+  "D101": {
+    "group": "Monitor isoSPI",
+    "pins": [
+      "P",
+      "M"
+    ],
+    "mpn": "CDSOD323-T05LC",
+    "rating": "5 V bidirectional",
+    "intent": "CDSOD323-T05LC"
+  },
+  "R111": {
+    "group": "Monitor sensing",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "RC0603FR-0710KL",
+    "rating": "1% 0.1 W",
+    "intent": "10k"
+  },
+  "C107": {
+    "group": "Monitor sensing",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C0603C104K5RACTU",
+    "rating": "50 V X7R",
+    "intent": "100n"
+  },
+  "RT101": {
+    "group": "Monitor sensing",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "NCP18XH103F03RB",
+    "rating": "3380 K 1%",
+    "intent": "10k NTC"
+  },
+  "R112": {
+    "group": "Monitor sensing",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "RC0603FR-0710KL",
+    "rating": "1% 0.1 W",
+    "intent": "10k"
+  },
+  "C108": {
+    "group": "Monitor sensing",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C0603C104K5RACTU",
+    "rating": "50 V X7R",
+    "intent": "100n"
+  },
+  "RT102": {
+    "group": "Monitor sensing",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "NCP18XH103F03RB",
+    "rating": "3380 K 1%",
+    "intent": "10k NTC"
+  },
+  "R113": {
+    "group": "Monitor sensing",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "RC0603FR-0710KL",
+    "rating": "1% 0.1 W",
+    "intent": "10k"
+  },
+  "C109": {
+    "group": "Monitor sensing",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C0603C104K5RACTU",
+    "rating": "50 V X7R",
+    "intent": "100n"
+  },
+  "RT103": {
+    "group": "Monitor sensing",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "NCP18XH103F03RB",
+    "rating": "3380 K 1%",
+    "intent": "10k NTC"
+  },
+  "R114": {
+    "group": "Monitor sensing",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "RC0603FR-0710KL",
+    "rating": "1% 0.1 W",
+    "intent": "10k"
+  },
+  "C110": {
+    "group": "Monitor sensing",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C0603C104K5RACTU",
+    "rating": "50 V X7R",
+    "intent": "100n"
+  },
+  "RT104": {
+    "group": "Monitor sensing",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "NCP18XH103F03RB",
+    "rating": "3380 K 1%",
+    "intent": "10k NTC"
+  },
+  "R115": {
+    "group": "Monitor sensing",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "RC0603FR-0710KL",
+    "rating": "1% 0.1 W",
+    "intent": "10k"
+  },
+  "C111": {
+    "group": "Monitor sensing",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C0603C104K5RACTU",
+    "rating": "50 V X7R",
+    "intent": "100n"
+  },
+  "D102": {
+    "group": "Monitor sensing",
+    "pins": [
+      "A",
+      "B"
+    ],
+    "mpn": "PESD5V0S1BA,115",
+    "rating": "5 V bidirectional",
+    "intent": "ESD 5V"
+  },
+  "J102": {
+    "group": "Monitor sensing",
+    "pins": [
+      "NTC",
+      "RETURN"
+    ],
+    "mpn": "B2B-XH-A",
+    "rating": "2.50 mm XH",
+    "intent": "Remote NTC 1"
+  },
+  "R116": {
+    "group": "Monitor sensing",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "RC0603FR-0710KL",
+    "rating": "1% 0.1 W",
+    "intent": "10k"
+  },
+  "C112": {
+    "group": "Monitor sensing",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C0603C104K5RACTU",
+    "rating": "50 V X7R",
+    "intent": "100n"
+  },
+  "D103": {
+    "group": "Monitor sensing",
+    "pins": [
+      "A",
+      "B"
+    ],
+    "mpn": "PESD5V0S1BA,115",
+    "rating": "5 V bidirectional",
+    "intent": "ESD 5V"
+  },
+  "J103": {
+    "group": "Monitor sensing",
+    "pins": [
+      "NTC",
+      "RETURN"
+    ],
+    "mpn": "B2B-XH-A",
+    "rating": "2.50 mm XH",
+    "intent": "Remote NTC 2"
+  },
+  "R117": {
+    "group": "Monitor sensing",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "RC0603FR-0710KL",
+    "rating": "1% 0.1 W",
+    "intent": "10k"
+  },
+  "C113": {
+    "group": "Monitor sensing",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C0603C104K5RACTU",
+    "rating": "50 V X7R",
+    "intent": "100n"
+  },
+  "D104": {
+    "group": "Monitor sensing",
+    "pins": [
+      "A",
+      "B"
+    ],
+    "mpn": "PESD5V0S1BA,115",
+    "rating": "5 V bidirectional",
+    "intent": "ESD 5V"
+  },
+  "J104": {
+    "group": "Monitor sensing",
+    "pins": [
+      "NTC",
+      "RETURN"
+    ],
+    "mpn": "B2B-XH-A",
+    "rating": "2.50 mm XH",
+    "intent": "Remote NTC 3"
+  },
+  "R118": {
+    "group": "Monitor sensing",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "RC0603FR-0710KL",
+    "rating": "1% 0.1 W",
+    "intent": "10k"
+  },
+  "C114": {
+    "group": "Monitor sensing",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C0603C104K5RACTU",
+    "rating": "50 V X7R",
+    "intent": "100n"
+  },
+  "D105": {
+    "group": "Monitor sensing",
+    "pins": [
+      "A",
+      "B"
+    ],
+    "mpn": "PESD5V0S1BA,115",
+    "rating": "5 V bidirectional",
+    "intent": "ESD 5V"
+  },
+  "J105": {
+    "group": "Monitor sensing",
+    "pins": [
+      "NTC",
+      "RETURN"
+    ],
+    "mpn": "B2B-XH-A",
+    "rating": "2.50 mm XH",
+    "intent": "Remote NTC 4"
+  },
+  "R119": {
+    "group": "Monitor sensing",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "RC0603FR-0710KL",
+    "rating": "1% 0.1 W",
+    "intent": "10k"
+  },
+  "R120": {
+    "group": "Monitor sensing",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "RC0603FR-0710KL",
+    "rating": "1% 0.1 W",
+    "intent": "10k"
+  },
+  "C115": {
+    "group": "Monitor sensing",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C0603C104K5RACTU",
+    "rating": "50 V X7R",
+    "intent": "100n"
+  }
+}

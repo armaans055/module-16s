@@ -1,0 +1,3623 @@
+{
+  "R101": {
+    "group": "Monitor supply",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "RC0603FR-07100RL",
+    "rating": "1% 0.1 W",
+    "intent": "100"
+  },
+  "C101": {
+    "group": "Monitor supply",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "CL10E104KC8VPNC",
+    "rating": "100 V X8L",
+    "intent": "100n HV"
+  },
+  "R102": {
+    "group": "Monitor supply",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "RC2010FK-07220RL",
+    "rating": "1% 0.75 W",
+    "intent": "220"
+  },
+  "R103": {
+    "group": "Monitor supply",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "RC2010FK-07220RL",
+    "rating": "1% 0.75 W",
+    "intent": "220"
+  },
+  "R104": {
+    "group": "Monitor supply",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "RC2010FK-07220RL",
+    "rating": "1% 0.75 W",
+    "intent": "220"
+  },
+  "R105": {
+    "group": "Monitor supply",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "RC2010FK-07220RL",
+    "rating": "1% 0.75 W",
+    "intent": "220"
+  },
+  "Q101": {
+    "group": "Monitor supply",
+    "pins": [
+      "B",
+      "C",
+      "E"
+    ],
+    "mpn": "FZT653TA",
+    "rating": "100 V NPN",
+    "intent": "FZT653"
+  },
+  "C102": {
+    "group": "Monitor supply",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "CL10E104KC8VPNC",
+    "rating": "100 V X8L",
+    "intent": "100n HV"
+  },
+  "C103": {
+    "group": "Monitor supply",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C0603C105K4RACTU",
+    "rating": "16 V X7R",
+    "intent": "1u"
+  },
+  "C104": {
+    "group": "Monitor supply",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C0603C105K4RACTU",
+    "rating": "16 V X7R",
+    "intent": "1u"
+  },
+  "C105": {
+    "group": "Monitor supply",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C0603C105K4RACTU",
+    "rating": "16 V X7R",
+    "intent": "1u"
+  },
+  "R106": {
+    "group": "Monitor diagnostics",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "RC0603FR-071ML",
+    "rating": "1% 0.1 W",
+    "intent": "1M"
+  },
+  "TP101": {
+    "group": "Monitor diagnostics",
+    "pins": [
+      "PROBE"
+    ],
+    "mpn": "PCB",
+    "rating": "1 mm copper pad",
+    "intent": "B0"
+  },
+  "TP102": {
+    "group": "Monitor diagnostics",
+    "pins": [
+      "PROBE"
+    ],
+    "mpn": "PCB",
+    "rating": "1 mm copper pad",
+    "intent": "VREG"
+  },
+  "TP103": {
+    "group": "Monitor diagnostics",
+    "pins": [
+      "PROBE"
+    ],
+    "mpn": "PCB",
+    "rating": "1 mm copper pad",
+    "intent": "WDT"
+  },
+  "TP104": {
+    "group": "Monitor diagnostics",
+    "pins": [
+      "PROBE"
+    ],
+    "mpn": "PCB",
+    "rating": "1 mm copper pad",
+    "intent": "VREF2"
+  },
+  "TP105": {
+    "group": "Monitor diagnostics",
+    "pins": [
+      "PROBE"
+    ],
+    "mpn": "PCB",
+    "rating": "1 mm copper pad",
+    "intent": "DRIVE"
+  },
+  "R107": {
+    "group": "Monitor isoSPI",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "RC0603FR-071K5L",
+    "rating": "1% 0.1 W",
+    "intent": "1k5"
+  },
+  "R108": {
+    "group": "Monitor isoSPI",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "RC0603FR-07634RL",
+    "rating": "1% 0.1 W",
+    "intent": "634"
+  },
+  "R109": {
+    "group": "Monitor isoSPI",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "RC0603FR-07100RL",
+    "rating": "1% 0.1 W",
+    "intent": "100"
+  },
+  "R110": {
+    "group": "Monitor isoSPI",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "RC0603FR-07100RL",
+    "rating": "1% 0.1 W",
+    "intent": "100"
+  },
+  "TR101": {
+    "group": "Monitor isoSPI",
+    "pins": [
+      "IP",
+      "CT",
+      "IM",
+      "CABLE_M",
+      "NC_CT",
+      "CABLE_P"
+    ],
+    "mpn": "SM91502ALA-E",
+    "rating": "1:1 CT with choke",
+    "intent": "SM91502ALA-E"
+  },
+  "C106": {
+    "group": "Monitor isoSPI",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C0603C103K5RACTU",
+    "rating": "50 V X7R",
+    "intent": "10n"
+  },
+  "J101": {
+    "group": "Monitor isoSPI",
+    "pins": [
+      "IP",
+      "IM"
+    ],
+    "mpn": "B2B-XH-A",
+    "rating": "2.50 mm XH",
+    "intent": "isoSPI A"
+  },
+  "D101": {
+    "group": "Monitor isoSPI",
+    "pins": [
+      "P",
+      "M"
+    ],
+    "mpn": "CDSOD323-T05LC",
+    "rating": "5 V bidirectional",
+    "intent": "CDSOD323-T05LC"
+  },
+  "R111": {
+    "group": "Monitor sensing",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "RC0603FR-0710KL",
+    "rating": "1% 0.1 W",
+    "intent": "10k"
+  },
+  "C107": {
+    "group": "Monitor sensing",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C0603C104K5RACTU",
+    "rating": "50 V X7R",
+    "intent": "100n"
+  },
+  "RT101": {
+    "group": "Monitor sensing",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "NCP18XH103F03RB",
+    "rating": "3380 K 1%",
+    "intent": "10k NTC"
+  },
+  "R112": {
+    "group": "Monitor sensing",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "RC0603FR-0710KL",
+    "rating": "1% 0.1 W",
+    "intent": "10k"
+  },
+  "C108": {
+    "group": "Monitor sensing",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C0603C104K5RACTU",
+    "rating": "50 V X7R",
+    "intent": "100n"
+  },
+  "RT102": {
+    "group": "Monitor sensing",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "NCP18XH103F03RB",
+    "rating": "3380 K 1%",
+    "intent": "10k NTC"
+  },
+  "R113": {
+    "group": "Monitor sensing",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "RC0603FR-0710KL",
+    "rating": "1% 0.1 W",
+    "intent": "10k"
+  },
+  "C109": {
+    "group": "Monitor sensing",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C0603C104K5RACTU",
+    "rating": "50 V X7R",
+    "intent": "100n"
+  },
+  "RT103": {
+    "group": "Monitor sensing",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "NCP18XH103F03RB",
+    "rating": "3380 K 1%",
+    "intent": "10k NTC"
+  },
+  "R114": {
+    "group": "Monitor sensing",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "RC0603FR-0710KL",
+    "rating": "1% 0.1 W",
+    "intent": "10k"
+  },
+  "C110": {
+    "group": "Monitor sensing",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C0603C104K5RACTU",
+    "rating": "50 V X7R",
+    "intent": "100n"
+  },
+  "RT104": {
+    "group": "Monitor sensing",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "NCP18XH103F03RB",
+    "rating": "3380 K 1%",
+    "intent": "10k NTC"
+  },
+  "R115": {
+    "group": "Monitor sensing",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "RC0603FR-0710KL",
+    "rating": "1% 0.1 W",
+    "intent": "10k"
+  },
+  "C111": {
+    "group": "Monitor sensing",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C0603C104K5RACTU",
+    "rating": "50 V X7R",
+    "intent": "100n"
+  },
+  "J102": {
+    "group": "Monitor sensing",
+    "pins": [
+      "NTC",
+      "RETURN"
+    ],
+    "mpn": "B2B-XH-A",
+    "rating": "2.50 mm XH",
+    "intent": "Remote NTC 1"
+  },
+  "R116": {
+    "group": "Monitor sensing",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "RC0603FR-0710KL",
+    "rating": "1% 0.1 W",
+    "intent": "10k"
+  },
+  "C112": {
+    "group": "Monitor sensing",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C0603C104K5RACTU",
+    "rating": "50 V X7R",
+    "intent": "100n"
+  },
+  "J103": {
+    "group": "Monitor sensing",
+    "pins": [
+      "NTC",
+      "RETURN"
+    ],
+    "mpn": "B2B-XH-A",
+    "rating": "2.50 mm XH",
+    "intent": "Remote NTC 2"
+  },
+  "R117": {
+    "group": "Monitor sensing",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "RC0603FR-0710KL",
+    "rating": "1% 0.1 W",
+    "intent": "10k"
+  },
+  "C113": {
+    "group": "Monitor sensing",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C0603C104K5RACTU",
+    "rating": "50 V X7R",
+    "intent": "100n"
+  },
+  "J104": {
+    "group": "Monitor sensing",
+    "pins": [
+      "NTC",
+      "RETURN"
+    ],
+    "mpn": "B2B-XH-A",
+    "rating": "2.50 mm XH",
+    "intent": "Remote NTC 3"
+  },
+  "R118": {
+    "group": "Monitor sensing",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "RC0603FR-0710KL",
+    "rating": "1% 0.1 W",
+    "intent": "10k"
+  },
+  "C114": {
+    "group": "Monitor sensing",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C0603C104K5RACTU",
+    "rating": "50 V X7R",
+    "intent": "100n"
+  },
+  "J105": {
+    "group": "Monitor sensing",
+    "pins": [
+      "NTC",
+      "RETURN"
+    ],
+    "mpn": "B2B-XH-A",
+    "rating": "2.50 mm XH",
+    "intent": "Remote NTC 4"
+  },
+  "R119": {
+    "group": "Monitor sensing",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "RC0603FR-0710KL",
+    "rating": "1% 0.1 W",
+    "intent": "10k"
+  },
+  "R120": {
+    "group": "Monitor sensing",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "RC0603FR-0710KL",
+    "rating": "1% 0.1 W",
+    "intent": "10k"
+  },
+  "C115": {
+    "group": "Monitor sensing",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C0603C104K5RACTU",
+    "rating": "50 V X7R",
+    "intent": "100n"
+  },
+  "U1": {
+    "group": "Converter 01",
+    "pins": [
+      "GND",
+      "GND",
+      "GND",
+      "GND",
+      "MODE",
+      "RTMR",
+      "DIN",
+      "OUT",
+      "VIN",
+      "VCELL",
+      "VSNS",
+      "DCHRG",
+      "SW",
+      "SW",
+      "SW",
+      "SW",
+      "EP_GND"
+    ],
+    "mpn": "LT8584IFE#PBF",
+    "rating": "flyback IC",
+    "intent": "Active-low flyback"
+  },
+  "C1": {
+    "group": "Converter 01",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C1210C107M8PACTU",
+    "rating": "100 uF 10 V 1210",
+    "intent": "Input reservoir"
+  },
+  "C21": {
+    "group": "Converter 01",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C0603C473K1RACTU",
+    "rating": "47 nF 100 V 0603",
+    "intent": "OUT compensation"
+  },
+  "T1": {
+    "group": "Converter 01",
+    "pins": [
+      "P1_DOT",
+      "P2_DOT",
+      "P1",
+      "P2",
+      "SEC",
+      "NC",
+      "NC",
+      "SEC_DOT"
+    ],
+    "mpn": "NA5743-ALD",
+    "rating": "4 uH 1 to 4",
+    "intent": "Parallel primaries"
+  },
+  "D1": {
+    "group": "Converter 01",
+    "pins": [
+      "K",
+      "A"
+    ],
+    "mpn": "ES1G",
+    "rating": "400 V SMA output rectifier",
+    "intent": "Stack rectifier"
+  },
+  "C41": {
+    "group": "Converter 01",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C4532X7T2E105K250KE",
+    "rating": "1 uF 250 V X7T 1812",
+    "intent": "Output reservoir"
+  },
+  "C301": {
+    "group": "Converter 01",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C4532X7T2E105K250KE",
+    "rating": "1 uF 250 V X7T 1812",
+    "intent": "Output reservoir"
+  },
+  "D21": {
+    "group": "Converter 01",
+    "pins": [
+      "K",
+      "A"
+    ],
+    "mpn": "ES1D-E3/61T",
+    "rating": "SMA 200 V candidate only",
+    "intent": "Clamp rectifier"
+  },
+  "R31": {
+    "group": "Converter 01",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "CRGH2512J680R",
+    "rating": "680 ohm 2 W 2512",
+    "intent": "RCD dissipation"
+  },
+  "C81": {
+    "group": "Converter 01",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "CL10E104KC8VPNC",
+    "rating": "100 nF 100 V 0603",
+    "intent": "Clamp capacitor"
+  },
+  "J11": {
+    "group": "Converter 01",
+    "pins": [
+      "NEG",
+      "POS"
+    ],
+    "mpn": "B2P-VH",
+    "rating": "2 ways 3.96 mm",
+    "intent": "Donor input"
+  },
+  "D41": {
+    "group": "Converter 01",
+    "pins": [
+      "K",
+      "A"
+    ],
+    "mpn": "SMAJ5.0A",
+    "rating": "5 V 400 W transient",
+    "intent": "Input transient clamp"
+  },
+  "TP1": {
+    "group": "Converter 01",
+    "pins": [
+      "DIN"
+    ],
+    "mpn": "PCB",
+    "rating": "Bare board feature",
+    "intent": "DIN"
+  },
+  "U2": {
+    "group": "Converter 02",
+    "pins": [
+      "GND",
+      "GND",
+      "GND",
+      "GND",
+      "MODE",
+      "RTMR",
+      "DIN",
+      "OUT",
+      "VIN",
+      "VCELL",
+      "VSNS",
+      "DCHRG",
+      "SW",
+      "SW",
+      "SW",
+      "SW",
+      "EP_GND"
+    ],
+    "mpn": "LT8584IFE#PBF",
+    "rating": "flyback IC",
+    "intent": "Active-low flyback"
+  },
+  "C2": {
+    "group": "Converter 02",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C1210C107M8PACTU",
+    "rating": "100 uF 10 V 1210",
+    "intent": "Input reservoir"
+  },
+  "C22": {
+    "group": "Converter 02",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C0603C473K1RACTU",
+    "rating": "47 nF 100 V 0603",
+    "intent": "OUT compensation"
+  },
+  "T2": {
+    "group": "Converter 02",
+    "pins": [
+      "P1_DOT",
+      "P2_DOT",
+      "P1",
+      "P2",
+      "SEC",
+      "NC",
+      "NC",
+      "SEC_DOT"
+    ],
+    "mpn": "NA5743-ALD",
+    "rating": "4 uH 1 to 4",
+    "intent": "Parallel primaries"
+  },
+  "D2": {
+    "group": "Converter 02",
+    "pins": [
+      "K",
+      "A"
+    ],
+    "mpn": "ES1G",
+    "rating": "400 V SMA output rectifier",
+    "intent": "Stack rectifier"
+  },
+  "C42": {
+    "group": "Converter 02",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C4532X7T2E105K250KE",
+    "rating": "1 uF 250 V X7T 1812",
+    "intent": "Output reservoir"
+  },
+  "C302": {
+    "group": "Converter 02",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C4532X7T2E105K250KE",
+    "rating": "1 uF 250 V X7T 1812",
+    "intent": "Output reservoir"
+  },
+  "D22": {
+    "group": "Converter 02",
+    "pins": [
+      "K",
+      "A"
+    ],
+    "mpn": "ES1D-E3/61T",
+    "rating": "SMA 200 V candidate only",
+    "intent": "Clamp rectifier"
+  },
+  "R32": {
+    "group": "Converter 02",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "CRGH2512J680R",
+    "rating": "680 ohm 2 W 2512",
+    "intent": "RCD dissipation"
+  },
+  "C82": {
+    "group": "Converter 02",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "CL10E104KC8VPNC",
+    "rating": "100 nF 100 V 0603",
+    "intent": "Clamp capacitor"
+  },
+  "J12": {
+    "group": "Converter 02",
+    "pins": [
+      "NEG",
+      "POS"
+    ],
+    "mpn": "B2P-VH",
+    "rating": "2 ways 3.96 mm",
+    "intent": "Donor input"
+  },
+  "D42": {
+    "group": "Converter 02",
+    "pins": [
+      "K",
+      "A"
+    ],
+    "mpn": "SMAJ5.0A",
+    "rating": "5 V 400 W transient",
+    "intent": "Input transient clamp"
+  },
+  "TP2": {
+    "group": "Converter 02",
+    "pins": [
+      "DIN"
+    ],
+    "mpn": "PCB",
+    "rating": "Bare board feature",
+    "intent": "DIN"
+  },
+  "U3": {
+    "group": "Converter 03",
+    "pins": [
+      "GND",
+      "GND",
+      "GND",
+      "GND",
+      "MODE",
+      "RTMR",
+      "DIN",
+      "OUT",
+      "VIN",
+      "VCELL",
+      "VSNS",
+      "DCHRG",
+      "SW",
+      "SW",
+      "SW",
+      "SW",
+      "EP_GND"
+    ],
+    "mpn": "LT8584IFE#PBF",
+    "rating": "flyback IC",
+    "intent": "Active-low flyback"
+  },
+  "C3": {
+    "group": "Converter 03",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C1210C107M8PACTU",
+    "rating": "100 uF 10 V 1210",
+    "intent": "Input reservoir"
+  },
+  "C23": {
+    "group": "Converter 03",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C0603C473K1RACTU",
+    "rating": "47 nF 100 V 0603",
+    "intent": "OUT compensation"
+  },
+  "T3": {
+    "group": "Converter 03",
+    "pins": [
+      "P1_DOT",
+      "P2_DOT",
+      "P1",
+      "P2",
+      "SEC",
+      "NC",
+      "NC",
+      "SEC_DOT"
+    ],
+    "mpn": "NA5743-ALD",
+    "rating": "4 uH 1 to 4",
+    "intent": "Parallel primaries"
+  },
+  "D3": {
+    "group": "Converter 03",
+    "pins": [
+      "K",
+      "A"
+    ],
+    "mpn": "ES1G",
+    "rating": "400 V SMA output rectifier",
+    "intent": "Stack rectifier"
+  },
+  "C43": {
+    "group": "Converter 03",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C4532X7T2E105K250KE",
+    "rating": "1 uF 250 V X7T 1812",
+    "intent": "Output reservoir"
+  },
+  "C303": {
+    "group": "Converter 03",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C4532X7T2E105K250KE",
+    "rating": "1 uF 250 V X7T 1812",
+    "intent": "Output reservoir"
+  },
+  "D23": {
+    "group": "Converter 03",
+    "pins": [
+      "K",
+      "A"
+    ],
+    "mpn": "ES1D-E3/61T",
+    "rating": "SMA 200 V candidate only",
+    "intent": "Clamp rectifier"
+  },
+  "R33": {
+    "group": "Converter 03",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "CRGH2512J680R",
+    "rating": "680 ohm 2 W 2512",
+    "intent": "RCD dissipation"
+  },
+  "C83": {
+    "group": "Converter 03",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "CL10E104KC8VPNC",
+    "rating": "100 nF 100 V 0603",
+    "intent": "Clamp capacitor"
+  },
+  "J13": {
+    "group": "Converter 03",
+    "pins": [
+      "NEG",
+      "POS"
+    ],
+    "mpn": "B2P-VH",
+    "rating": "2 ways 3.96 mm",
+    "intent": "Donor input"
+  },
+  "D43": {
+    "group": "Converter 03",
+    "pins": [
+      "K",
+      "A"
+    ],
+    "mpn": "SMAJ5.0A",
+    "rating": "5 V 400 W transient",
+    "intent": "Input transient clamp"
+  },
+  "TP3": {
+    "group": "Converter 03",
+    "pins": [
+      "DIN"
+    ],
+    "mpn": "PCB",
+    "rating": "Bare board feature",
+    "intent": "DIN"
+  },
+  "U4": {
+    "group": "Converter 04",
+    "pins": [
+      "GND",
+      "GND",
+      "GND",
+      "GND",
+      "MODE",
+      "RTMR",
+      "DIN",
+      "OUT",
+      "VIN",
+      "VCELL",
+      "VSNS",
+      "DCHRG",
+      "SW",
+      "SW",
+      "SW",
+      "SW",
+      "EP_GND"
+    ],
+    "mpn": "LT8584IFE#PBF",
+    "rating": "flyback IC",
+    "intent": "Active-low flyback"
+  },
+  "C4": {
+    "group": "Converter 04",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C1210C107M8PACTU",
+    "rating": "100 uF 10 V 1210",
+    "intent": "Input reservoir"
+  },
+  "C24": {
+    "group": "Converter 04",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C0603C473K1RACTU",
+    "rating": "47 nF 100 V 0603",
+    "intent": "OUT compensation"
+  },
+  "T4": {
+    "group": "Converter 04",
+    "pins": [
+      "P1_DOT",
+      "P2_DOT",
+      "P1",
+      "P2",
+      "SEC",
+      "NC",
+      "NC",
+      "SEC_DOT"
+    ],
+    "mpn": "NA5743-ALD",
+    "rating": "4 uH 1 to 4",
+    "intent": "Parallel primaries"
+  },
+  "D4": {
+    "group": "Converter 04",
+    "pins": [
+      "K",
+      "A"
+    ],
+    "mpn": "ES1G",
+    "rating": "400 V SMA output rectifier",
+    "intent": "Stack rectifier"
+  },
+  "C44": {
+    "group": "Converter 04",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C4532X7T2E105K250KE",
+    "rating": "1 uF 250 V X7T 1812",
+    "intent": "Output reservoir"
+  },
+  "C304": {
+    "group": "Converter 04",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C4532X7T2E105K250KE",
+    "rating": "1 uF 250 V X7T 1812",
+    "intent": "Output reservoir"
+  },
+  "D24": {
+    "group": "Converter 04",
+    "pins": [
+      "K",
+      "A"
+    ],
+    "mpn": "ES1D-E3/61T",
+    "rating": "SMA 200 V candidate only",
+    "intent": "Clamp rectifier"
+  },
+  "R34": {
+    "group": "Converter 04",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "CRGH2512J680R",
+    "rating": "680 ohm 2 W 2512",
+    "intent": "RCD dissipation"
+  },
+  "C84": {
+    "group": "Converter 04",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "CL10E104KC8VPNC",
+    "rating": "100 nF 100 V 0603",
+    "intent": "Clamp capacitor"
+  },
+  "J14": {
+    "group": "Converter 04",
+    "pins": [
+      "NEG",
+      "POS"
+    ],
+    "mpn": "B2P-VH",
+    "rating": "2 ways 3.96 mm",
+    "intent": "Donor input"
+  },
+  "D44": {
+    "group": "Converter 04",
+    "pins": [
+      "K",
+      "A"
+    ],
+    "mpn": "SMAJ5.0A",
+    "rating": "5 V 400 W transient",
+    "intent": "Input transient clamp"
+  },
+  "TP4": {
+    "group": "Converter 04",
+    "pins": [
+      "DIN"
+    ],
+    "mpn": "PCB",
+    "rating": "Bare board feature",
+    "intent": "DIN"
+  },
+  "U5": {
+    "group": "Converter 05",
+    "pins": [
+      "GND",
+      "GND",
+      "GND",
+      "GND",
+      "MODE",
+      "RTMR",
+      "DIN",
+      "OUT",
+      "VIN",
+      "VCELL",
+      "VSNS",
+      "DCHRG",
+      "SW",
+      "SW",
+      "SW",
+      "SW",
+      "EP_GND"
+    ],
+    "mpn": "LT8584IFE#PBF",
+    "rating": "flyback IC",
+    "intent": "Active-low flyback"
+  },
+  "C5": {
+    "group": "Converter 05",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C1210C107M8PACTU",
+    "rating": "100 uF 10 V 1210",
+    "intent": "Input reservoir"
+  },
+  "C25": {
+    "group": "Converter 05",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C0603C473K1RACTU",
+    "rating": "47 nF 100 V 0603",
+    "intent": "OUT compensation"
+  },
+  "T5": {
+    "group": "Converter 05",
+    "pins": [
+      "P1_DOT",
+      "P2_DOT",
+      "P1",
+      "P2",
+      "SEC",
+      "NC",
+      "NC",
+      "SEC_DOT"
+    ],
+    "mpn": "NA5743-ALD",
+    "rating": "4 uH 1 to 4",
+    "intent": "Parallel primaries"
+  },
+  "D5": {
+    "group": "Converter 05",
+    "pins": [
+      "K",
+      "A"
+    ],
+    "mpn": "ES1G",
+    "rating": "400 V SMA output rectifier",
+    "intent": "Stack rectifier"
+  },
+  "C45": {
+    "group": "Converter 05",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C4532X7T2E105K250KE",
+    "rating": "1 uF 250 V X7T 1812",
+    "intent": "Output reservoir"
+  },
+  "C305": {
+    "group": "Converter 05",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C4532X7T2E105K250KE",
+    "rating": "1 uF 250 V X7T 1812",
+    "intent": "Output reservoir"
+  },
+  "D25": {
+    "group": "Converter 05",
+    "pins": [
+      "K",
+      "A"
+    ],
+    "mpn": "ES1D-E3/61T",
+    "rating": "SMA 200 V candidate only",
+    "intent": "Clamp rectifier"
+  },
+  "R35": {
+    "group": "Converter 05",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "CRGH2512J680R",
+    "rating": "680 ohm 2 W 2512",
+    "intent": "RCD dissipation"
+  },
+  "C85": {
+    "group": "Converter 05",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "CL10E104KC8VPNC",
+    "rating": "100 nF 100 V 0603",
+    "intent": "Clamp capacitor"
+  },
+  "J15": {
+    "group": "Converter 05",
+    "pins": [
+      "NEG",
+      "POS"
+    ],
+    "mpn": "B2P-VH",
+    "rating": "2 ways 3.96 mm",
+    "intent": "Donor input"
+  },
+  "D45": {
+    "group": "Converter 05",
+    "pins": [
+      "K",
+      "A"
+    ],
+    "mpn": "SMAJ5.0A",
+    "rating": "5 V 400 W transient",
+    "intent": "Input transient clamp"
+  },
+  "TP5": {
+    "group": "Converter 05",
+    "pins": [
+      "DIN"
+    ],
+    "mpn": "PCB",
+    "rating": "Bare board feature",
+    "intent": "DIN"
+  },
+  "U6": {
+    "group": "Converter 06",
+    "pins": [
+      "GND",
+      "GND",
+      "GND",
+      "GND",
+      "MODE",
+      "RTMR",
+      "DIN",
+      "OUT",
+      "VIN",
+      "VCELL",
+      "VSNS",
+      "DCHRG",
+      "SW",
+      "SW",
+      "SW",
+      "SW",
+      "EP_GND"
+    ],
+    "mpn": "LT8584IFE#PBF",
+    "rating": "flyback IC",
+    "intent": "Active-low flyback"
+  },
+  "C6": {
+    "group": "Converter 06",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C1210C107M8PACTU",
+    "rating": "100 uF 10 V 1210",
+    "intent": "Input reservoir"
+  },
+  "C26": {
+    "group": "Converter 06",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C0603C473K1RACTU",
+    "rating": "47 nF 100 V 0603",
+    "intent": "OUT compensation"
+  },
+  "T6": {
+    "group": "Converter 06",
+    "pins": [
+      "P1_DOT",
+      "P2_DOT",
+      "P1",
+      "P2",
+      "SEC",
+      "NC",
+      "NC",
+      "SEC_DOT"
+    ],
+    "mpn": "NA5743-ALD",
+    "rating": "4 uH 1 to 4",
+    "intent": "Parallel primaries"
+  },
+  "D6": {
+    "group": "Converter 06",
+    "pins": [
+      "K",
+      "A"
+    ],
+    "mpn": "ES1G",
+    "rating": "400 V SMA output rectifier",
+    "intent": "Stack rectifier"
+  },
+  "C46": {
+    "group": "Converter 06",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C4532X7T2E105K250KE",
+    "rating": "1 uF 250 V X7T 1812",
+    "intent": "Output reservoir"
+  },
+  "C306": {
+    "group": "Converter 06",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C4532X7T2E105K250KE",
+    "rating": "1 uF 250 V X7T 1812",
+    "intent": "Output reservoir"
+  },
+  "D26": {
+    "group": "Converter 06",
+    "pins": [
+      "K",
+      "A"
+    ],
+    "mpn": "ES1D-E3/61T",
+    "rating": "SMA 200 V candidate only",
+    "intent": "Clamp rectifier"
+  },
+  "R36": {
+    "group": "Converter 06",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "CRGH2512J680R",
+    "rating": "680 ohm 2 W 2512",
+    "intent": "RCD dissipation"
+  },
+  "C86": {
+    "group": "Converter 06",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "CL10E104KC8VPNC",
+    "rating": "100 nF 100 V 0603",
+    "intent": "Clamp capacitor"
+  },
+  "J16": {
+    "group": "Converter 06",
+    "pins": [
+      "NEG",
+      "POS"
+    ],
+    "mpn": "B2P-VH",
+    "rating": "2 ways 3.96 mm",
+    "intent": "Donor input"
+  },
+  "D46": {
+    "group": "Converter 06",
+    "pins": [
+      "K",
+      "A"
+    ],
+    "mpn": "SMAJ5.0A",
+    "rating": "5 V 400 W transient",
+    "intent": "Input transient clamp"
+  },
+  "TP6": {
+    "group": "Converter 06",
+    "pins": [
+      "DIN"
+    ],
+    "mpn": "PCB",
+    "rating": "Bare board feature",
+    "intent": "DIN"
+  },
+  "U7": {
+    "group": "Converter 07",
+    "pins": [
+      "GND",
+      "GND",
+      "GND",
+      "GND",
+      "MODE",
+      "RTMR",
+      "DIN",
+      "OUT",
+      "VIN",
+      "VCELL",
+      "VSNS",
+      "DCHRG",
+      "SW",
+      "SW",
+      "SW",
+      "SW",
+      "EP_GND"
+    ],
+    "mpn": "LT8584IFE#PBF",
+    "rating": "flyback IC",
+    "intent": "Active-low flyback"
+  },
+  "C7": {
+    "group": "Converter 07",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C1210C107M8PACTU",
+    "rating": "100 uF 10 V 1210",
+    "intent": "Input reservoir"
+  },
+  "C27": {
+    "group": "Converter 07",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C0603C473K1RACTU",
+    "rating": "47 nF 100 V 0603",
+    "intent": "OUT compensation"
+  },
+  "T7": {
+    "group": "Converter 07",
+    "pins": [
+      "P1_DOT",
+      "P2_DOT",
+      "P1",
+      "P2",
+      "SEC",
+      "NC",
+      "NC",
+      "SEC_DOT"
+    ],
+    "mpn": "NA5743-ALD",
+    "rating": "4 uH 1 to 4",
+    "intent": "Parallel primaries"
+  },
+  "D7": {
+    "group": "Converter 07",
+    "pins": [
+      "K",
+      "A"
+    ],
+    "mpn": "ES1G",
+    "rating": "400 V SMA output rectifier",
+    "intent": "Stack rectifier"
+  },
+  "C47": {
+    "group": "Converter 07",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C4532X7T2E105K250KE",
+    "rating": "1 uF 250 V X7T 1812",
+    "intent": "Output reservoir"
+  },
+  "C307": {
+    "group": "Converter 07",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C4532X7T2E105K250KE",
+    "rating": "1 uF 250 V X7T 1812",
+    "intent": "Output reservoir"
+  },
+  "D27": {
+    "group": "Converter 07",
+    "pins": [
+      "K",
+      "A"
+    ],
+    "mpn": "ES1D-E3/61T",
+    "rating": "SMA 200 V candidate only",
+    "intent": "Clamp rectifier"
+  },
+  "R37": {
+    "group": "Converter 07",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "CRGH2512J680R",
+    "rating": "680 ohm 2 W 2512",
+    "intent": "RCD dissipation"
+  },
+  "C87": {
+    "group": "Converter 07",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "CL10E104KC8VPNC",
+    "rating": "100 nF 100 V 0603",
+    "intent": "Clamp capacitor"
+  },
+  "J17": {
+    "group": "Converter 07",
+    "pins": [
+      "NEG",
+      "POS"
+    ],
+    "mpn": "B2P-VH",
+    "rating": "2 ways 3.96 mm",
+    "intent": "Donor input"
+  },
+  "D47": {
+    "group": "Converter 07",
+    "pins": [
+      "K",
+      "A"
+    ],
+    "mpn": "SMAJ5.0A",
+    "rating": "5 V 400 W transient",
+    "intent": "Input transient clamp"
+  },
+  "TP7": {
+    "group": "Converter 07",
+    "pins": [
+      "DIN"
+    ],
+    "mpn": "PCB",
+    "rating": "Bare board feature",
+    "intent": "DIN"
+  },
+  "U8": {
+    "group": "Converter 08",
+    "pins": [
+      "GND",
+      "GND",
+      "GND",
+      "GND",
+      "MODE",
+      "RTMR",
+      "DIN",
+      "OUT",
+      "VIN",
+      "VCELL",
+      "VSNS",
+      "DCHRG",
+      "SW",
+      "SW",
+      "SW",
+      "SW",
+      "EP_GND"
+    ],
+    "mpn": "LT8584IFE#PBF",
+    "rating": "flyback IC",
+    "intent": "Active-low flyback"
+  },
+  "C8": {
+    "group": "Converter 08",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C1210C107M8PACTU",
+    "rating": "100 uF 10 V 1210",
+    "intent": "Input reservoir"
+  },
+  "C28": {
+    "group": "Converter 08",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C0603C473K1RACTU",
+    "rating": "47 nF 100 V 0603",
+    "intent": "OUT compensation"
+  },
+  "T8": {
+    "group": "Converter 08",
+    "pins": [
+      "P1_DOT",
+      "P2_DOT",
+      "P1",
+      "P2",
+      "SEC",
+      "NC",
+      "NC",
+      "SEC_DOT"
+    ],
+    "mpn": "NA5743-ALD",
+    "rating": "4 uH 1 to 4",
+    "intent": "Parallel primaries"
+  },
+  "D8": {
+    "group": "Converter 08",
+    "pins": [
+      "K",
+      "A"
+    ],
+    "mpn": "ES1G",
+    "rating": "400 V SMA output rectifier",
+    "intent": "Stack rectifier"
+  },
+  "C48": {
+    "group": "Converter 08",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C4532X7T2E105K250KE",
+    "rating": "1 uF 250 V X7T 1812",
+    "intent": "Output reservoir"
+  },
+  "C308": {
+    "group": "Converter 08",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C4532X7T2E105K250KE",
+    "rating": "1 uF 250 V X7T 1812",
+    "intent": "Output reservoir"
+  },
+  "D28": {
+    "group": "Converter 08",
+    "pins": [
+      "K",
+      "A"
+    ],
+    "mpn": "ES1D-E3/61T",
+    "rating": "SMA 200 V candidate only",
+    "intent": "Clamp rectifier"
+  },
+  "R38": {
+    "group": "Converter 08",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "CRGH2512J680R",
+    "rating": "680 ohm 2 W 2512",
+    "intent": "RCD dissipation"
+  },
+  "C88": {
+    "group": "Converter 08",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "CL10E104KC8VPNC",
+    "rating": "100 nF 100 V 0603",
+    "intent": "Clamp capacitor"
+  },
+  "J18": {
+    "group": "Converter 08",
+    "pins": [
+      "NEG",
+      "POS"
+    ],
+    "mpn": "B2P-VH",
+    "rating": "2 ways 3.96 mm",
+    "intent": "Donor input"
+  },
+  "D48": {
+    "group": "Converter 08",
+    "pins": [
+      "K",
+      "A"
+    ],
+    "mpn": "SMAJ5.0A",
+    "rating": "5 V 400 W transient",
+    "intent": "Input transient clamp"
+  },
+  "TP8": {
+    "group": "Converter 08",
+    "pins": [
+      "DIN"
+    ],
+    "mpn": "PCB",
+    "rating": "Bare board feature",
+    "intent": "DIN"
+  },
+  "U9": {
+    "group": "Converter 09",
+    "pins": [
+      "GND",
+      "GND",
+      "GND",
+      "GND",
+      "MODE",
+      "RTMR",
+      "DIN",
+      "OUT",
+      "VIN",
+      "VCELL",
+      "VSNS",
+      "DCHRG",
+      "SW",
+      "SW",
+      "SW",
+      "SW",
+      "EP_GND"
+    ],
+    "mpn": "LT8584IFE#PBF",
+    "rating": "flyback IC",
+    "intent": "Active-low flyback"
+  },
+  "C9": {
+    "group": "Converter 09",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C1210C107M8PACTU",
+    "rating": "100 uF 10 V 1210",
+    "intent": "Input reservoir"
+  },
+  "C29": {
+    "group": "Converter 09",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C0603C473K1RACTU",
+    "rating": "47 nF 100 V 0603",
+    "intent": "OUT compensation"
+  },
+  "T9": {
+    "group": "Converter 09",
+    "pins": [
+      "P1_DOT",
+      "P2_DOT",
+      "P1",
+      "P2",
+      "SEC",
+      "NC",
+      "NC",
+      "SEC_DOT"
+    ],
+    "mpn": "NA5743-ALD",
+    "rating": "4 uH 1 to 4",
+    "intent": "Parallel primaries"
+  },
+  "D9": {
+    "group": "Converter 09",
+    "pins": [
+      "K",
+      "A"
+    ],
+    "mpn": "ES1G",
+    "rating": "400 V SMA output rectifier",
+    "intent": "Stack rectifier"
+  },
+  "C49": {
+    "group": "Converter 09",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C4532X7T2E105K250KE",
+    "rating": "1 uF 250 V X7T 1812",
+    "intent": "Output reservoir"
+  },
+  "C309": {
+    "group": "Converter 09",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C4532X7T2E105K250KE",
+    "rating": "1 uF 250 V X7T 1812",
+    "intent": "Output reservoir"
+  },
+  "D29": {
+    "group": "Converter 09",
+    "pins": [
+      "K",
+      "A"
+    ],
+    "mpn": "ES1D-E3/61T",
+    "rating": "SMA 200 V candidate only",
+    "intent": "Clamp rectifier"
+  },
+  "R39": {
+    "group": "Converter 09",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "CRGH2512J680R",
+    "rating": "680 ohm 2 W 2512",
+    "intent": "RCD dissipation"
+  },
+  "C89": {
+    "group": "Converter 09",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "CL10E104KC8VPNC",
+    "rating": "100 nF 100 V 0603",
+    "intent": "Clamp capacitor"
+  },
+  "J19": {
+    "group": "Converter 09",
+    "pins": [
+      "NEG",
+      "POS"
+    ],
+    "mpn": "B2P-VH",
+    "rating": "2 ways 3.96 mm",
+    "intent": "Donor input"
+  },
+  "D49": {
+    "group": "Converter 09",
+    "pins": [
+      "K",
+      "A"
+    ],
+    "mpn": "SMAJ5.0A",
+    "rating": "5 V 400 W transient",
+    "intent": "Input transient clamp"
+  },
+  "TP9": {
+    "group": "Converter 09",
+    "pins": [
+      "DIN"
+    ],
+    "mpn": "PCB",
+    "rating": "Bare board feature",
+    "intent": "DIN"
+  },
+  "U10": {
+    "group": "Converter 10",
+    "pins": [
+      "GND",
+      "GND",
+      "GND",
+      "GND",
+      "MODE",
+      "RTMR",
+      "DIN",
+      "OUT",
+      "VIN",
+      "VCELL",
+      "VSNS",
+      "DCHRG",
+      "SW",
+      "SW",
+      "SW",
+      "SW",
+      "EP_GND"
+    ],
+    "mpn": "LT8584IFE#PBF",
+    "rating": "flyback IC",
+    "intent": "Active-low flyback"
+  },
+  "C10": {
+    "group": "Converter 10",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C1210C107M8PACTU",
+    "rating": "100 uF 10 V 1210",
+    "intent": "Input reservoir"
+  },
+  "C30": {
+    "group": "Converter 10",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C0603C473K1RACTU",
+    "rating": "47 nF 100 V 0603",
+    "intent": "OUT compensation"
+  },
+  "T10": {
+    "group": "Converter 10",
+    "pins": [
+      "P1_DOT",
+      "P2_DOT",
+      "P1",
+      "P2",
+      "SEC",
+      "NC",
+      "NC",
+      "SEC_DOT"
+    ],
+    "mpn": "NA5743-ALD",
+    "rating": "4 uH 1 to 4",
+    "intent": "Parallel primaries"
+  },
+  "D10": {
+    "group": "Converter 10",
+    "pins": [
+      "K",
+      "A"
+    ],
+    "mpn": "ES1G",
+    "rating": "400 V SMA output rectifier",
+    "intent": "Stack rectifier"
+  },
+  "C50": {
+    "group": "Converter 10",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C4532X7T2E105K250KE",
+    "rating": "1 uF 250 V X7T 1812",
+    "intent": "Output reservoir"
+  },
+  "C310": {
+    "group": "Converter 10",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C4532X7T2E105K250KE",
+    "rating": "1 uF 250 V X7T 1812",
+    "intent": "Output reservoir"
+  },
+  "D30": {
+    "group": "Converter 10",
+    "pins": [
+      "K",
+      "A"
+    ],
+    "mpn": "ES1D-E3/61T",
+    "rating": "SMA 200 V candidate only",
+    "intent": "Clamp rectifier"
+  },
+  "R40": {
+    "group": "Converter 10",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "CRGH2512J680R",
+    "rating": "680 ohm 2 W 2512",
+    "intent": "RCD dissipation"
+  },
+  "C90": {
+    "group": "Converter 10",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "CL10E104KC8VPNC",
+    "rating": "100 nF 100 V 0603",
+    "intent": "Clamp capacitor"
+  },
+  "J20": {
+    "group": "Converter 10",
+    "pins": [
+      "NEG",
+      "POS"
+    ],
+    "mpn": "B2P-VH",
+    "rating": "2 ways 3.96 mm",
+    "intent": "Donor input"
+  },
+  "D50": {
+    "group": "Converter 10",
+    "pins": [
+      "K",
+      "A"
+    ],
+    "mpn": "SMAJ5.0A",
+    "rating": "5 V 400 W transient",
+    "intent": "Input transient clamp"
+  },
+  "TP10": {
+    "group": "Converter 10",
+    "pins": [
+      "DIN"
+    ],
+    "mpn": "PCB",
+    "rating": "Bare board feature",
+    "intent": "DIN"
+  },
+  "U11": {
+    "group": "Converter 11",
+    "pins": [
+      "GND",
+      "GND",
+      "GND",
+      "GND",
+      "MODE",
+      "RTMR",
+      "DIN",
+      "OUT",
+      "VIN",
+      "VCELL",
+      "VSNS",
+      "DCHRG",
+      "SW",
+      "SW",
+      "SW",
+      "SW",
+      "EP_GND"
+    ],
+    "mpn": "LT8584IFE#PBF",
+    "rating": "flyback IC",
+    "intent": "Active-low flyback"
+  },
+  "C11": {
+    "group": "Converter 11",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C1210C107M8PACTU",
+    "rating": "100 uF 10 V 1210",
+    "intent": "Input reservoir"
+  },
+  "C31": {
+    "group": "Converter 11",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C0603C473K1RACTU",
+    "rating": "47 nF 100 V 0603",
+    "intent": "OUT compensation"
+  },
+  "T11": {
+    "group": "Converter 11",
+    "pins": [
+      "P1_DOT",
+      "P2_DOT",
+      "P1",
+      "P2",
+      "SEC",
+      "NC",
+      "NC",
+      "SEC_DOT"
+    ],
+    "mpn": "NA5743-ALD",
+    "rating": "4 uH 1 to 4",
+    "intent": "Parallel primaries"
+  },
+  "D11": {
+    "group": "Converter 11",
+    "pins": [
+      "K",
+      "A"
+    ],
+    "mpn": "ES1G",
+    "rating": "400 V SMA output rectifier",
+    "intent": "Stack rectifier"
+  },
+  "C51": {
+    "group": "Converter 11",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C4532X7T2E105K250KE",
+    "rating": "1 uF 250 V X7T 1812",
+    "intent": "Output reservoir"
+  },
+  "C311": {
+    "group": "Converter 11",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C4532X7T2E105K250KE",
+    "rating": "1 uF 250 V X7T 1812",
+    "intent": "Output reservoir"
+  },
+  "D31": {
+    "group": "Converter 11",
+    "pins": [
+      "K",
+      "A"
+    ],
+    "mpn": "ES1D-E3/61T",
+    "rating": "SMA 200 V candidate only",
+    "intent": "Clamp rectifier"
+  },
+  "R41": {
+    "group": "Converter 11",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "CRGH2512J680R",
+    "rating": "680 ohm 2 W 2512",
+    "intent": "RCD dissipation"
+  },
+  "C91": {
+    "group": "Converter 11",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "CL10E104KC8VPNC",
+    "rating": "100 nF 100 V 0603",
+    "intent": "Clamp capacitor"
+  },
+  "J21": {
+    "group": "Converter 11",
+    "pins": [
+      "NEG",
+      "POS"
+    ],
+    "mpn": "B2P-VH",
+    "rating": "2 ways 3.96 mm",
+    "intent": "Donor input"
+  },
+  "D51": {
+    "group": "Converter 11",
+    "pins": [
+      "K",
+      "A"
+    ],
+    "mpn": "SMAJ5.0A",
+    "rating": "5 V 400 W transient",
+    "intent": "Input transient clamp"
+  },
+  "TP11": {
+    "group": "Converter 11",
+    "pins": [
+      "DIN"
+    ],
+    "mpn": "PCB",
+    "rating": "Bare board feature",
+    "intent": "DIN"
+  },
+  "U12": {
+    "group": "Converter 12",
+    "pins": [
+      "GND",
+      "GND",
+      "GND",
+      "GND",
+      "MODE",
+      "RTMR",
+      "DIN",
+      "OUT",
+      "VIN",
+      "VCELL",
+      "VSNS",
+      "DCHRG",
+      "SW",
+      "SW",
+      "SW",
+      "SW",
+      "EP_GND"
+    ],
+    "mpn": "LT8584IFE#PBF",
+    "rating": "flyback IC",
+    "intent": "Active-low flyback"
+  },
+  "C12": {
+    "group": "Converter 12",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C1210C107M8PACTU",
+    "rating": "100 uF 10 V 1210",
+    "intent": "Input reservoir"
+  },
+  "C32": {
+    "group": "Converter 12",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C0603C473K1RACTU",
+    "rating": "47 nF 100 V 0603",
+    "intent": "OUT compensation"
+  },
+  "T12": {
+    "group": "Converter 12",
+    "pins": [
+      "P1_DOT",
+      "P2_DOT",
+      "P1",
+      "P2",
+      "SEC",
+      "NC",
+      "NC",
+      "SEC_DOT"
+    ],
+    "mpn": "NA5743-ALD",
+    "rating": "4 uH 1 to 4",
+    "intent": "Parallel primaries"
+  },
+  "D12": {
+    "group": "Converter 12",
+    "pins": [
+      "K",
+      "A"
+    ],
+    "mpn": "ES1G",
+    "rating": "400 V SMA output rectifier",
+    "intent": "Stack rectifier"
+  },
+  "C52": {
+    "group": "Converter 12",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C4532X7T2E105K250KE",
+    "rating": "1 uF 250 V X7T 1812",
+    "intent": "Output reservoir"
+  },
+  "C312": {
+    "group": "Converter 12",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C4532X7T2E105K250KE",
+    "rating": "1 uF 250 V X7T 1812",
+    "intent": "Output reservoir"
+  },
+  "D32": {
+    "group": "Converter 12",
+    "pins": [
+      "K",
+      "A"
+    ],
+    "mpn": "ES1D-E3/61T",
+    "rating": "SMA 200 V candidate only",
+    "intent": "Clamp rectifier"
+  },
+  "R42": {
+    "group": "Converter 12",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "CRGH2512J680R",
+    "rating": "680 ohm 2 W 2512",
+    "intent": "RCD dissipation"
+  },
+  "C92": {
+    "group": "Converter 12",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "CL10E104KC8VPNC",
+    "rating": "100 nF 100 V 0603",
+    "intent": "Clamp capacitor"
+  },
+  "J22": {
+    "group": "Converter 12",
+    "pins": [
+      "NEG",
+      "POS"
+    ],
+    "mpn": "B2P-VH",
+    "rating": "2 ways 3.96 mm",
+    "intent": "Donor input"
+  },
+  "D52": {
+    "group": "Converter 12",
+    "pins": [
+      "K",
+      "A"
+    ],
+    "mpn": "SMAJ5.0A",
+    "rating": "5 V 400 W transient",
+    "intent": "Input transient clamp"
+  },
+  "TP12": {
+    "group": "Converter 12",
+    "pins": [
+      "DIN"
+    ],
+    "mpn": "PCB",
+    "rating": "Bare board feature",
+    "intent": "DIN"
+  },
+  "U13": {
+    "group": "Converter 13",
+    "pins": [
+      "GND",
+      "GND",
+      "GND",
+      "GND",
+      "MODE",
+      "RTMR",
+      "DIN",
+      "OUT",
+      "VIN",
+      "VCELL",
+      "VSNS",
+      "DCHRG",
+      "SW",
+      "SW",
+      "SW",
+      "SW",
+      "EP_GND"
+    ],
+    "mpn": "LT8584IFE#PBF",
+    "rating": "flyback IC",
+    "intent": "Active-low flyback"
+  },
+  "C13": {
+    "group": "Converter 13",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C1210C107M8PACTU",
+    "rating": "100 uF 10 V 1210",
+    "intent": "Input reservoir"
+  },
+  "C33": {
+    "group": "Converter 13",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C0603C473K1RACTU",
+    "rating": "47 nF 100 V 0603",
+    "intent": "OUT compensation"
+  },
+  "T13": {
+    "group": "Converter 13",
+    "pins": [
+      "P1_DOT",
+      "P2_DOT",
+      "P1",
+      "P2",
+      "SEC",
+      "NC",
+      "NC",
+      "SEC_DOT"
+    ],
+    "mpn": "NA5743-ALD",
+    "rating": "4 uH 1 to 4",
+    "intent": "Parallel primaries"
+  },
+  "D13": {
+    "group": "Converter 13",
+    "pins": [
+      "K",
+      "A"
+    ],
+    "mpn": "ES1G",
+    "rating": "400 V SMA output rectifier",
+    "intent": "Stack rectifier"
+  },
+  "C53": {
+    "group": "Converter 13",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C4532X7T2E105K250KE",
+    "rating": "1 uF 250 V X7T 1812",
+    "intent": "Output reservoir"
+  },
+  "C313": {
+    "group": "Converter 13",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C4532X7T2E105K250KE",
+    "rating": "1 uF 250 V X7T 1812",
+    "intent": "Output reservoir"
+  },
+  "D33": {
+    "group": "Converter 13",
+    "pins": [
+      "K",
+      "A"
+    ],
+    "mpn": "ES1D-E3/61T",
+    "rating": "SMA 200 V candidate only",
+    "intent": "Clamp rectifier"
+  },
+  "R43": {
+    "group": "Converter 13",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "CRGH2512J680R",
+    "rating": "680 ohm 2 W 2512",
+    "intent": "RCD dissipation"
+  },
+  "C93": {
+    "group": "Converter 13",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "CL10E104KC8VPNC",
+    "rating": "100 nF 100 V 0603",
+    "intent": "Clamp capacitor"
+  },
+  "J23": {
+    "group": "Converter 13",
+    "pins": [
+      "NEG",
+      "POS"
+    ],
+    "mpn": "B2P-VH",
+    "rating": "2 ways 3.96 mm",
+    "intent": "Donor input"
+  },
+  "D53": {
+    "group": "Converter 13",
+    "pins": [
+      "K",
+      "A"
+    ],
+    "mpn": "SMAJ5.0A",
+    "rating": "5 V 400 W transient",
+    "intent": "Input transient clamp"
+  },
+  "TP13": {
+    "group": "Converter 13",
+    "pins": [
+      "DIN"
+    ],
+    "mpn": "PCB",
+    "rating": "Bare board feature",
+    "intent": "DIN"
+  },
+  "U14": {
+    "group": "Converter 14",
+    "pins": [
+      "GND",
+      "GND",
+      "GND",
+      "GND",
+      "MODE",
+      "RTMR",
+      "DIN",
+      "OUT",
+      "VIN",
+      "VCELL",
+      "VSNS",
+      "DCHRG",
+      "SW",
+      "SW",
+      "SW",
+      "SW",
+      "EP_GND"
+    ],
+    "mpn": "LT8584IFE#PBF",
+    "rating": "flyback IC",
+    "intent": "Active-low flyback"
+  },
+  "C14": {
+    "group": "Converter 14",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C1210C107M8PACTU",
+    "rating": "100 uF 10 V 1210",
+    "intent": "Input reservoir"
+  },
+  "C34": {
+    "group": "Converter 14",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C0603C473K1RACTU",
+    "rating": "47 nF 100 V 0603",
+    "intent": "OUT compensation"
+  },
+  "T14": {
+    "group": "Converter 14",
+    "pins": [
+      "P1_DOT",
+      "P2_DOT",
+      "P1",
+      "P2",
+      "SEC",
+      "NC",
+      "NC",
+      "SEC_DOT"
+    ],
+    "mpn": "NA5743-ALD",
+    "rating": "4 uH 1 to 4",
+    "intent": "Parallel primaries"
+  },
+  "D14": {
+    "group": "Converter 14",
+    "pins": [
+      "K",
+      "A"
+    ],
+    "mpn": "ES1G",
+    "rating": "400 V SMA output rectifier",
+    "intent": "Stack rectifier"
+  },
+  "C54": {
+    "group": "Converter 14",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C4532X7T2E105K250KE",
+    "rating": "1 uF 250 V X7T 1812",
+    "intent": "Output reservoir"
+  },
+  "C314": {
+    "group": "Converter 14",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C4532X7T2E105K250KE",
+    "rating": "1 uF 250 V X7T 1812",
+    "intent": "Output reservoir"
+  },
+  "D34": {
+    "group": "Converter 14",
+    "pins": [
+      "K",
+      "A"
+    ],
+    "mpn": "ES1D-E3/61T",
+    "rating": "SMA 200 V candidate only",
+    "intent": "Clamp rectifier"
+  },
+  "R44": {
+    "group": "Converter 14",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "CRGH2512J680R",
+    "rating": "680 ohm 2 W 2512",
+    "intent": "RCD dissipation"
+  },
+  "C94": {
+    "group": "Converter 14",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "CL10E104KC8VPNC",
+    "rating": "100 nF 100 V 0603",
+    "intent": "Clamp capacitor"
+  },
+  "J24": {
+    "group": "Converter 14",
+    "pins": [
+      "NEG",
+      "POS"
+    ],
+    "mpn": "B2P-VH",
+    "rating": "2 ways 3.96 mm",
+    "intent": "Donor input"
+  },
+  "D54": {
+    "group": "Converter 14",
+    "pins": [
+      "K",
+      "A"
+    ],
+    "mpn": "SMAJ5.0A",
+    "rating": "5 V 400 W transient",
+    "intent": "Input transient clamp"
+  },
+  "TP14": {
+    "group": "Converter 14",
+    "pins": [
+      "DIN"
+    ],
+    "mpn": "PCB",
+    "rating": "Bare board feature",
+    "intent": "DIN"
+  },
+  "U15": {
+    "group": "Converter 15",
+    "pins": [
+      "GND",
+      "GND",
+      "GND",
+      "GND",
+      "MODE",
+      "RTMR",
+      "DIN",
+      "OUT",
+      "VIN",
+      "VCELL",
+      "VSNS",
+      "DCHRG",
+      "SW",
+      "SW",
+      "SW",
+      "SW",
+      "EP_GND"
+    ],
+    "mpn": "LT8584IFE#PBF",
+    "rating": "flyback IC",
+    "intent": "Active-low flyback"
+  },
+  "C15": {
+    "group": "Converter 15",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C1210C107M8PACTU",
+    "rating": "100 uF 10 V 1210",
+    "intent": "Input reservoir"
+  },
+  "C35": {
+    "group": "Converter 15",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C0603C473K1RACTU",
+    "rating": "47 nF 100 V 0603",
+    "intent": "OUT compensation"
+  },
+  "T15": {
+    "group": "Converter 15",
+    "pins": [
+      "P1_DOT",
+      "P2_DOT",
+      "P1",
+      "P2",
+      "SEC",
+      "NC",
+      "NC",
+      "SEC_DOT"
+    ],
+    "mpn": "NA5743-ALD",
+    "rating": "4 uH 1 to 4",
+    "intent": "Parallel primaries"
+  },
+  "D15": {
+    "group": "Converter 15",
+    "pins": [
+      "K",
+      "A"
+    ],
+    "mpn": "ES1G",
+    "rating": "400 V SMA output rectifier",
+    "intent": "Stack rectifier"
+  },
+  "C55": {
+    "group": "Converter 15",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C4532X7T2E105K250KE",
+    "rating": "1 uF 250 V X7T 1812",
+    "intent": "Output reservoir"
+  },
+  "C315": {
+    "group": "Converter 15",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C4532X7T2E105K250KE",
+    "rating": "1 uF 250 V X7T 1812",
+    "intent": "Output reservoir"
+  },
+  "D35": {
+    "group": "Converter 15",
+    "pins": [
+      "K",
+      "A"
+    ],
+    "mpn": "ES1D-E3/61T",
+    "rating": "SMA 200 V candidate only",
+    "intent": "Clamp rectifier"
+  },
+  "R45": {
+    "group": "Converter 15",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "CRGH2512J680R",
+    "rating": "680 ohm 2 W 2512",
+    "intent": "RCD dissipation"
+  },
+  "C95": {
+    "group": "Converter 15",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "CL10E104KC8VPNC",
+    "rating": "100 nF 100 V 0603",
+    "intent": "Clamp capacitor"
+  },
+  "J25": {
+    "group": "Converter 15",
+    "pins": [
+      "NEG",
+      "POS"
+    ],
+    "mpn": "B2P-VH",
+    "rating": "2 ways 3.96 mm",
+    "intent": "Donor input"
+  },
+  "D55": {
+    "group": "Converter 15",
+    "pins": [
+      "K",
+      "A"
+    ],
+    "mpn": "SMAJ5.0A",
+    "rating": "5 V 400 W transient",
+    "intent": "Input transient clamp"
+  },
+  "TP15": {
+    "group": "Converter 15",
+    "pins": [
+      "DIN"
+    ],
+    "mpn": "PCB",
+    "rating": "Bare board feature",
+    "intent": "DIN"
+  },
+  "U16": {
+    "group": "Converter 16",
+    "pins": [
+      "GND",
+      "GND",
+      "GND",
+      "GND",
+      "MODE",
+      "RTMR",
+      "DIN",
+      "OUT",
+      "VIN",
+      "VCELL",
+      "VSNS",
+      "DCHRG",
+      "SW",
+      "SW",
+      "SW",
+      "SW",
+      "EP_GND"
+    ],
+    "mpn": "LT8584IFE#PBF",
+    "rating": "flyback IC",
+    "intent": "Active-low flyback"
+  },
+  "C16": {
+    "group": "Converter 16",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C1210C107M8PACTU",
+    "rating": "100 uF 10 V 1210",
+    "intent": "Input reservoir"
+  },
+  "C36": {
+    "group": "Converter 16",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C0603C473K1RACTU",
+    "rating": "47 nF 100 V 0603",
+    "intent": "OUT compensation"
+  },
+  "T16": {
+    "group": "Converter 16",
+    "pins": [
+      "P1_DOT",
+      "P2_DOT",
+      "P1",
+      "P2",
+      "SEC",
+      "NC",
+      "NC",
+      "SEC_DOT"
+    ],
+    "mpn": "NA5743-ALD",
+    "rating": "4 uH 1 to 4",
+    "intent": "Parallel primaries"
+  },
+  "D16": {
+    "group": "Converter 16",
+    "pins": [
+      "K",
+      "A"
+    ],
+    "mpn": "ES1G",
+    "rating": "400 V SMA output rectifier",
+    "intent": "Stack rectifier"
+  },
+  "C56": {
+    "group": "Converter 16",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C4532X7T2E105K250KE",
+    "rating": "1 uF 250 V X7T 1812",
+    "intent": "Output reservoir"
+  },
+  "C316": {
+    "group": "Converter 16",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C4532X7T2E105K250KE",
+    "rating": "1 uF 250 V X7T 1812",
+    "intent": "Output reservoir"
+  },
+  "D36": {
+    "group": "Converter 16",
+    "pins": [
+      "K",
+      "A"
+    ],
+    "mpn": "ES1D-E3/61T",
+    "rating": "SMA 200 V candidate only",
+    "intent": "Clamp rectifier"
+  },
+  "R46": {
+    "group": "Converter 16",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "CRGH2512J680R",
+    "rating": "680 ohm 2 W 2512",
+    "intent": "RCD dissipation"
+  },
+  "C96": {
+    "group": "Converter 16",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "CL10E104KC8VPNC",
+    "rating": "100 nF 100 V 0603",
+    "intent": "Clamp capacitor"
+  },
+  "J26": {
+    "group": "Converter 16",
+    "pins": [
+      "NEG",
+      "POS"
+    ],
+    "mpn": "B2P-VH",
+    "rating": "2 ways 3.96 mm",
+    "intent": "Donor input"
+  },
+  "D56": {
+    "group": "Converter 16",
+    "pins": [
+      "K",
+      "A"
+    ],
+    "mpn": "SMAJ5.0A",
+    "rating": "5 V 400 W transient",
+    "intent": "Input transient clamp"
+  },
+  "TP16": {
+    "group": "Converter 16",
+    "pins": [
+      "DIN"
+    ],
+    "mpn": "PCB",
+    "rating": "Bare board feature",
+    "intent": "DIN"
+  },
+  "R1": {
+    "group": "Sense bank 1",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "RC0603FR-07100RL",
+    "rating": "100 ohm 0603",
+    "intent": "Tap input"
+  },
+  "R2": {
+    "group": "Sense bank 1",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "RC0603FR-07100RL",
+    "rating": "100 ohm 0603",
+    "intent": "Tap input"
+  },
+  "C61": {
+    "group": "Sense bank 1",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C0603C104K5RACTU",
+    "rating": "100 nF 50 V 0603",
+    "intent": "Differential filter"
+  },
+  "D61": {
+    "group": "Sense bank 1",
+    "pins": [
+      "A1",
+      "A2"
+    ],
+    "mpn": "PESD5V0S1BA,115",
+    "rating": "5 V bidirectional",
+    "intent": "Differential ESD"
+  },
+  "R3": {
+    "group": "Sense bank 1",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "RC0603FR-07100RL",
+    "rating": "100 ohm 0603",
+    "intent": "Tap input"
+  },
+  "C62": {
+    "group": "Sense bank 1",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C0603C104K5RACTU",
+    "rating": "100 nF 50 V 0603",
+    "intent": "Differential filter"
+  },
+  "D62": {
+    "group": "Sense bank 1",
+    "pins": [
+      "A1",
+      "A2"
+    ],
+    "mpn": "PESD5V0S1BA,115",
+    "rating": "5 V bidirectional",
+    "intent": "Differential ESD"
+  },
+  "R4": {
+    "group": "Sense bank 1",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "RC0603FR-07100RL",
+    "rating": "100 ohm 0603",
+    "intent": "Tap input"
+  },
+  "C63": {
+    "group": "Sense bank 1",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C0603C104K5RACTU",
+    "rating": "100 nF 50 V 0603",
+    "intent": "Differential filter"
+  },
+  "D63": {
+    "group": "Sense bank 1",
+    "pins": [
+      "A1",
+      "A2"
+    ],
+    "mpn": "PESD5V0S1BA,115",
+    "rating": "5 V bidirectional",
+    "intent": "Differential ESD"
+  },
+  "R5": {
+    "group": "Sense bank 1",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "RC0603FR-07100RL",
+    "rating": "100 ohm 0603",
+    "intent": "Tap input"
+  },
+  "C64": {
+    "group": "Sense bank 1",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C0603C104K5RACTU",
+    "rating": "100 nF 50 V 0603",
+    "intent": "Differential filter"
+  },
+  "D64": {
+    "group": "Sense bank 1",
+    "pins": [
+      "A1",
+      "A2"
+    ],
+    "mpn": "PESD5V0S1BA,115",
+    "rating": "5 V bidirectional",
+    "intent": "Differential ESD"
+  },
+  "R6": {
+    "group": "Sense bank 1",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "RC0603FR-07100RL",
+    "rating": "100 ohm 0603",
+    "intent": "Tap input"
+  },
+  "C65": {
+    "group": "Sense bank 1",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C0603C104K5RACTU",
+    "rating": "100 nF 50 V 0603",
+    "intent": "Differential filter"
+  },
+  "D65": {
+    "group": "Sense bank 1",
+    "pins": [
+      "A1",
+      "A2"
+    ],
+    "mpn": "PESD5V0S1BA,115",
+    "rating": "5 V bidirectional",
+    "intent": "Differential ESD"
+  },
+  "R7": {
+    "group": "Sense bank 1",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "RC0603FR-07100RL",
+    "rating": "100 ohm 0603",
+    "intent": "Tap input"
+  },
+  "C66": {
+    "group": "Sense bank 1",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C0603C104K5RACTU",
+    "rating": "100 nF 50 V 0603",
+    "intent": "Differential filter"
+  },
+  "D66": {
+    "group": "Sense bank 1",
+    "pins": [
+      "A1",
+      "A2"
+    ],
+    "mpn": "PESD5V0S1BA,115",
+    "rating": "5 V bidirectional",
+    "intent": "Differential ESD"
+  },
+  "R8": {
+    "group": "Sense bank 1",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "RC0603FR-07100RL",
+    "rating": "100 ohm 0603",
+    "intent": "Tap input"
+  },
+  "C67": {
+    "group": "Sense bank 1",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C0603C104K5RACTU",
+    "rating": "100 nF 50 V 0603",
+    "intent": "Differential filter"
+  },
+  "D67": {
+    "group": "Sense bank 1",
+    "pins": [
+      "A1",
+      "A2"
+    ],
+    "mpn": "PESD5V0S1BA,115",
+    "rating": "5 V bidirectional",
+    "intent": "Differential ESD"
+  },
+  "R9": {
+    "group": "Sense bank 1",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "RC0603FR-07100RL",
+    "rating": "100 ohm 0603",
+    "intent": "Tap input"
+  },
+  "C68": {
+    "group": "Sense bank 1",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C0603C104K5RACTU",
+    "rating": "100 nF 50 V 0603",
+    "intent": "Differential filter"
+  },
+  "D68": {
+    "group": "Sense bank 1",
+    "pins": [
+      "A1",
+      "A2"
+    ],
+    "mpn": "PESD5V0S1BA,115",
+    "rating": "5 V bidirectional",
+    "intent": "Differential ESD"
+  },
+  "R10": {
+    "group": "Sense bank 2",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "RC0603FR-07100RL",
+    "rating": "100 ohm 0603",
+    "intent": "Tap input"
+  },
+  "C69": {
+    "group": "Sense bank 2",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C0603C104K5RACTU",
+    "rating": "100 nF 50 V 0603",
+    "intent": "Differential filter"
+  },
+  "D69": {
+    "group": "Sense bank 2",
+    "pins": [
+      "A1",
+      "A2"
+    ],
+    "mpn": "PESD5V0S1BA,115",
+    "rating": "5 V bidirectional",
+    "intent": "Differential ESD"
+  },
+  "R11": {
+    "group": "Sense bank 2",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "RC0603FR-07100RL",
+    "rating": "100 ohm 0603",
+    "intent": "Tap input"
+  },
+  "C70": {
+    "group": "Sense bank 2",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C0603C104K5RACTU",
+    "rating": "100 nF 50 V 0603",
+    "intent": "Differential filter"
+  },
+  "D70": {
+    "group": "Sense bank 2",
+    "pins": [
+      "A1",
+      "A2"
+    ],
+    "mpn": "PESD5V0S1BA,115",
+    "rating": "5 V bidirectional",
+    "intent": "Differential ESD"
+  },
+  "R12": {
+    "group": "Sense bank 2",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "RC0603FR-07100RL",
+    "rating": "100 ohm 0603",
+    "intent": "Tap input"
+  },
+  "C71": {
+    "group": "Sense bank 2",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C0603C104K5RACTU",
+    "rating": "100 nF 50 V 0603",
+    "intent": "Differential filter"
+  },
+  "D71": {
+    "group": "Sense bank 2",
+    "pins": [
+      "A1",
+      "A2"
+    ],
+    "mpn": "PESD5V0S1BA,115",
+    "rating": "5 V bidirectional",
+    "intent": "Differential ESD"
+  },
+  "R13": {
+    "group": "Sense bank 2",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "RC0603FR-07100RL",
+    "rating": "100 ohm 0603",
+    "intent": "Tap input"
+  },
+  "C72": {
+    "group": "Sense bank 2",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C0603C104K5RACTU",
+    "rating": "100 nF 50 V 0603",
+    "intent": "Differential filter"
+  },
+  "D72": {
+    "group": "Sense bank 2",
+    "pins": [
+      "A1",
+      "A2"
+    ],
+    "mpn": "PESD5V0S1BA,115",
+    "rating": "5 V bidirectional",
+    "intent": "Differential ESD"
+  },
+  "R14": {
+    "group": "Sense bank 2",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "RC0603FR-07100RL",
+    "rating": "100 ohm 0603",
+    "intent": "Tap input"
+  },
+  "C73": {
+    "group": "Sense bank 2",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C0603C104K5RACTU",
+    "rating": "100 nF 50 V 0603",
+    "intent": "Differential filter"
+  },
+  "D73": {
+    "group": "Sense bank 2",
+    "pins": [
+      "A1",
+      "A2"
+    ],
+    "mpn": "PESD5V0S1BA,115",
+    "rating": "5 V bidirectional",
+    "intent": "Differential ESD"
+  },
+  "R15": {
+    "group": "Sense bank 2",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "RC0603FR-07100RL",
+    "rating": "100 ohm 0603",
+    "intent": "Tap input"
+  },
+  "C74": {
+    "group": "Sense bank 2",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C0603C104K5RACTU",
+    "rating": "100 nF 50 V 0603",
+    "intent": "Differential filter"
+  },
+  "D74": {
+    "group": "Sense bank 2",
+    "pins": [
+      "A1",
+      "A2"
+    ],
+    "mpn": "PESD5V0S1BA,115",
+    "rating": "5 V bidirectional",
+    "intent": "Differential ESD"
+  },
+  "R16": {
+    "group": "Sense bank 2",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "RC0603FR-07100RL",
+    "rating": "100 ohm 0603",
+    "intent": "Tap input"
+  },
+  "C75": {
+    "group": "Sense bank 2",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C0603C104K5RACTU",
+    "rating": "100 nF 50 V 0603",
+    "intent": "Differential filter"
+  },
+  "D75": {
+    "group": "Sense bank 2",
+    "pins": [
+      "A1",
+      "A2"
+    ],
+    "mpn": "PESD5V0S1BA,115",
+    "rating": "5 V bidirectional",
+    "intent": "Differential ESD"
+  },
+  "R17": {
+    "group": "Sense bank 2",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "RC0603FR-07100RL",
+    "rating": "100 ohm 0603",
+    "intent": "Tap input"
+  },
+  "C76": {
+    "group": "Sense bank 2",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "mpn": "C0603C104K5RACTU",
+    "rating": "100 nF 50 V 0603",
+    "intent": "Differential filter"
+  },
+  "D76": {
+    "group": "Sense bank 2",
+    "pins": [
+      "A1",
+      "A2"
+    ],
+    "mpn": "PESD5V0S1BA,115",
+    "rating": "5 V bidirectional",
+    "intent": "Differential ESD"
+  },
+  "U17": {
+    "group": "Cell monitor",
+    "pins": [
+      "V+",
+      "C18",
+      "S18",
+      "C17",
+      "S17",
+      "C16",
+      "S16",
+      "C15",
+      "S15",
+      "C14",
+      "S14",
+      "C13",
+      "S13",
+      "C12",
+      "S12",
+      "C11",
+      "S11",
+      "C10",
+      "S10",
+      "C9",
+      "S9",
+      "C8",
+      "S8",
+      "C7",
+      "S7",
+      "C6",
+      "S6",
+      "C5",
+      "S5",
+      "C4",
+      "S4",
+      "C3",
+      "S3",
+      "C2",
+      "S2",
+      "C1",
+      "S1",
+      "C0",
+      "GPIO1",
+      "GPIO2",
+      "GPIO3",
+      "GPIO4",
+      "GPIO5",
+      "GPIO6",
+      "GPIO7",
+      "GPIO8",
+      "GPIO9",
+      "VREG",
+      "DRIVE",
+      "VREF2",
+      "VREF1",
+      "DTEN",
+      "NC_SDI",
+      "NC_SDO",
+      "ISOMD",
+      "WDT",
+      "IBIAS",
+      "ICMP",
+      "V-",
+      "V-",
+      "IMA",
+      "IPA",
+      "IMB",
+      "IPB",
+      "EP_V-"
+    ],
+    "mpn": "LTC6813ILWE-1#3ZZTRPBF",
+    "rating": "18-channel monitor",
+    "intent": "16 populated channels"
+  },
+  "J1": {
+    "group": "Sense bank 1",
+    "pins": [
+      "K8",
+      "K7",
+      "K6",
+      "K5",
+      "K4",
+      "K3",
+      "K2",
+      "K1",
+      "K0"
+    ],
+    "mpn": "B9B-XH-A",
+    "rating": "9 ways 2.50 mm",
+    "intent": "Kelvin loom"
+  },
+  "J2": {
+    "group": "Sense bank 2",
+    "pins": [
+      "K16",
+      "K15",
+      "K14",
+      "K13",
+      "K12",
+      "K11",
+      "K10",
+      "K9"
+    ],
+    "mpn": "B8B-XH-A",
+    "rating": "8 ways 2.50 mm",
+    "intent": "Kelvin loom"
+  },
+  "J3": {
+    "group": "Stack return",
+    "pins": [
+      "NEG",
+      "POS"
+    ],
+    "mpn": "B2P-VH",
+    "rating": "2 ways 3.96 mm",
+    "intent": "Stack output"
+  },
+  "D80": {
+    "group": "Stack return",
+    "pins": [
+      "K",
+      "A"
+    ],
+    "mpn": "SMBJ70A",
+    "rating": "70 V 600 W transient",
+    "intent": "Stack transient clamp"
+  },
+  "H1": {
+    "group": "Mechanical",
+    "pins": [],
+    "mpn": "PCB",
+    "rating": "Bare board feature",
+    "intent": "M3 clearance hole"
+  },
+  "H2": {
+    "group": "Mechanical",
+    "pins": [],
+    "mpn": "PCB",
+    "rating": "Bare board feature",
+    "intent": "M3 clearance hole"
+  },
+  "H3": {
+    "group": "Mechanical",
+    "pins": [],
+    "mpn": "PCB",
+    "rating": "Bare board feature",
+    "intent": "M3 clearance hole"
+  },
+  "H4": {
+    "group": "Mechanical",
+    "pins": [],
+    "mpn": "PCB",
+    "rating": "Bare board feature",
+    "intent": "M3 clearance hole"
+  },
+  "FID1": {
+    "group": "Mechanical",
+    "pins": [],
+    "mpn": "PCB",
+    "rating": "Bare board feature",
+    "intent": "Optical fiducial"
+  },
+  "FID2": {
+    "group": "Mechanical",
+    "pins": [],
+    "mpn": "PCB",
+    "rating": "Bare board feature",
+    "intent": "Optical fiducial"
+  },
+  "FID3": {
+    "group": "Mechanical",
+    "pins": [],
+    "mpn": "PCB",
+    "rating": "Bare board feature",
+    "intent": "Optical fiducial"
+  },
+  "D102": {
+    "group": "Monitor sensing",
+    "pins": [
+      "A",
+      "B"
+    ],
+    "mpn": "PESD5V0S1BA,115",
+    "rating": "5 V bidirectional"
+  },
+  "D103": {
+    "group": "Monitor sensing",
+    "pins": [
+      "A",
+      "B"
+    ],
+    "mpn": "PESD5V0S1BA,115",
+    "rating": "5 V bidirectional"
+  },
+  "D104": {
+    "group": "Monitor sensing",
+    "pins": [
+      "A",
+      "B"
+    ],
+    "mpn": "PESD5V0S1BA,115",
+    "rating": "5 V bidirectional"
+  },
+  "D105": {
+    "group": "Monitor sensing",
+    "pins": [
+      "A",
+      "B"
+    ],
+    "mpn": "PESD5V0S1BA,115",
+    "rating": "5 V bidirectional"
+  }
+}

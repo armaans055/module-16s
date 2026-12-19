@@ -1,0 +1,131 @@
+boards/coil.py:12-15 resize -> re.search, s.replace
+boards/feed.py:18-19 point -> p.FromMM, p.VECTOR2I
+boards/fields.py:10-11 axis -> int, max, np.ceil, np.concatenate, np.linspace, np.unique, zip
+boards/fields.py:14-46 impedance -> axis, cap, coo_matrix, coo_matrix((np.r_[g, g, -g, -g], (np.r_[i, j, i, j], np.r_[i, j, j, i])), shape=(X.size, X.size)).tocsr, fixed.ravel, gx.ravel, gy.ravel, half, hot.ravel, hot.ravel().astype, idx[1:].ravel, idx[:, 1:].ravel, idx[:, :-1].ravel, idx[:-1].ravel, lru_cache, np.arange, np.arange(X.size).reshape, np.diff, np.geomspace, np.meshgrid, np.ones_like, np.sqrt, spsolve
+boards/fields.py:48-73 analyze -> (work / (name + '.json')).read_text, LineString, Polygon, abs, bool, contains_xy, impedance, int, json.loads, line.interpolate, lines, make_valid, max, min, near.interpolate, near.project, np.ceil, np.diff, np.dot, np.hypot, pt.distance, range, round, union_all
+boards/fields.py:28-44 cap -> coo_matrix, coo_matrix((np.r_[g, g, -g, -g], (np.r_[i, j, i, j], np.r_[i, j, j, i])), shape=(X.size, X.size)).tocsr, fixed.ravel, gx.ravel, gy.ravel, half, hot.ravel, hot.ravel().astype, idx[1:].ravel, idx[:, 1:].ravel, idx[:, :-1].ravel, idx[:-1].ravel, np.ones_like, spsolve
+boards/fields.py:34-34 half -> 
+boards/fields.py:55-55 lines -> LineString
+boards/launch.py:10-14 place -> a.GetPosition, b.FindFootprintByReference, f.Pads, f.SetOrientationDegrees, f.SetPosition, p.ToMM, print, pt
+boards/launch.py:15-23 wire -> b.Add, b.FindNet, p.FromMM, p.PCB_TRACK, pt, t.SetEnd, t.SetLayer, t.SetNet, t.SetStart, t.SetWidth, zip
+boards/launch.py:24-30 via -> b.Add, b.FindNet, p.FromMM, p.PCB_VIA, pt, t.SetDrill, t.SetNet, t.SetPosition, t.SetWidth
+boards/launch.py:53-53 xy -> 
+boards/local.py:2-68 build -> b.Add, line, nets.items, obj.SetNetname, p.FromMM, p.PCB_TRACK, p.PCB_VIA, p.SHAPE_LINE_CHAIN, p.ZONE, poly.Append, poly.SetClosed, pt, range, re.fullmatch, rename, str, t.SetEnd, t.SetLayer, t.SetNet, t.SetStart, t.SetWidth, table.get, v.SetDrill, v.SetNet, v.SetPosition, v.SetWidth, via, z.AddPolygon, z.SetLayer, z.SetLocalClearance, z.SetMinThickness, z.SetNet, z.SetPadConnection, zip
+boards/local.py:3-11 line -> b.Add, p.FromMM, p.PCB_TRACK, pt, t.SetEnd, t.SetLayer, t.SetNet, t.SetStart, t.SetWidth, zip
+boards/local.py:12-18 via -> b.Add, p.FromMM, p.PCB_VIA, pt, v.SetDrill, v.SetNet, v.SetPosition, v.SetWidth
+boards/local.py:61-66 rename -> re.fullmatch, table.get
+boards/master.py:11-12 pt -> p.FromMM, p.VECTOR2I
+boards/master.py:25-57 part -> Path.cwd, b.Add, bom.append, foot.split, fp.Pads, fp.Reference, fp.Reference().SetTextSize, fp.Reference().SetTextThickness, fp.Reference().SetVisible, fp.SetExcludedFromBOM, fp.SetFPID, fp.SetPosition, fp.SetReference, fp.SetValue, fp.Value, fp.Value().SetVisible, int, isinstance, len, p.FootprintLoad, p.FromMM, p.LIB_ID, p.NETINFO_ITEM, p.VECTOR2I, pad.GetNumber, pad.SetNet, parts.append, pins.split, pt, ref.startswith, str
+boards/master_check.py:18-20 bounds -> box.GetBottom, box.GetLeft, box.GetRight, box.GetTop, item.GetBoundingBox, p.ToMM
+boards/master_check.py:21-26 domain -> net.startswith
+boards/master_check.py:44-45 distance -> math.hypot, max
+boards/master_stackup.py:3-24 apply_stackup -> Path, ValueError, board_file.read_text, board_file.read_text(encoding='utf-8').replace, board_file.write_text
+boards/monitor.py:9-16 box -> b.Add, p.FromMM, p.PCB_SHAPE, pt, s.SetEnd, s.SetLayer, s.SetShape, s.SetStart, s.SetWidth
+boards/monitor.py:18-25 label -> b.Add, p.FromMM, p.PCB_TEXT, pt, s.SetLayer, s.SetPosition, s.SetText, s.SetTextSize, s.SetTextThickness
+boards/monitor.py:28-48 add -> ValueError, b.Add, f.Pads, f.Reference, f.Reference().SetVisible, f.SetFPID, f.SetPosition, f.SetReference, f.SetValue, f.Value, f.Value().SetVisible, fp.split, int, p.FootprintLoad, p.LIB_ID, p.NETINFO_ITEM, pad.GetNumber, pad.SetNet, parts.append, pt, str
+boards/monitor.py:49-58 track -> a.GetNet, a.GetNetname, a.GetPosition, b.Add, c.GetNetname, c.GetPosition, f.FindPadByNumber, p.FromMM, p.PCB_TRACK, str, t.SetEnd, t.SetLayer, t.SetNet, t.SetStart, t.SetWidth
+boards/monitor.py:133-143 connect -> a.FindPadByNumber, b.Add, c.FindPadByNumber, end.GetNetname, end.GetPosition, p.FromMM, p.PCB_TRACK, start.GetNet, start.GetNetname, start.GetPosition, str, t.SetEnd, t.SetLayer, t.SetNet, t.SetStart, t.SetWidth
+boards/parity.py:6-7 clean -> n.startswith
+boards/release.py:16-33 check -> any, json.loads, path.exists, path.read_text, str, subprocess.run
+boards/release.py:35-61 export -> (folder / f'{name}_bom.csv').open, RuntimeError, any, csv.DictReader, csv.reader, csv.writer, csv.writer(f).writerows, folder.glob, folder.iterdir, folder.mkdir, layers.split, len, p.stat, pos.open, row['Reference'].startswith, sorted, str, subprocess.run, z.write, zipfile.ZipFile
+boards/release.py:63-83 main -> (stage / 'sha256.json').write_text, FileExistsError, Path, SystemExit, all, argparse.ArgumentParser, check, dest.exists, export, hashlib.sha256, hashlib.sha256(p.read_bytes()).hexdigest, json.dumps, outcomes.values, p.is_file, p.read_bytes, p.relative_to, p.relative_to(stage).as_posix, parser.add_argument, parser.parse_args, print, sorted, stage.mkdir, stage.rename, stage.rglob, tempfile.TemporaryDirectory
+boards/rules.py:3-4 cls -> dict
+boards/sheets.py:4-5 uid -> str, uuid.uuid5
+boards/sheets.py:6-7 font -> 
+boards/sheets.py:8-9 txt -> font, str, uid
+boards/sheets.py:10-11 poly -> ''.join
+boards/sheets.py:12-13 rect -> 
+boards/sheets.py:14-15 field -> font
+boards/sheets.py:16-17 doc -> ''.join, lib.values, name.upper
+boards/sheets.py:18-34 note -> g.startswith, {'Cell monitor': 'C17 and C18 follow C16. Keep S17 and S18 open. DTEN low disables extended discharge timing. Check all 16 channels for opens.', 'Control': 'R9 holds boot low. Place each bypass across its supply pins. Use the internal oscillator. Keep SWD short and hold outputs off at reset.', 'Mechanical': 'M3 holes are unplated. Keep conductive fasteners away from cell and isolated domains. Fiducials need clear mask openings.', 'Power': 'J1 requires independently regulated, current-limited rails. Green LED indicates presence of 3.3 V only. Confirm polarity before connection.', 'Monitor supply': 'R102 through R105 distribute dissipation. Check transistor junction temperature at maximum load. Keep the VREG bypass close.', 'Monitor diagnostics': 'Measure against stack return with isolated instruments. WDT is an indicator and cannot independently disconnect the battery.', 'Remote probes': 'Connector pin 1 goes to the NTC. Return through pin 2. The 5 V ESD devices do not tolerate sustained connection to a cell tap.', 'Monitor sensing': 'Use VREF2 for ratiometric sensing. Check for open and shorted probes. Remote returns connect to the floating stack domain only.', 'Interlock and feedback': 'Dry auxiliary contacts close to the local 3.3 V rail. Check for stuck inputs. A separate hardware disconnect is required.', 'Current sense': 'Route a Kelvin pair from an external shunt. Maintain the isolation gap on every layer. Do not bridge isolated and MCU returns.', 'Voltage sense': 'Only external isolated transducer outputs are allowed here. Never apply raw bus voltage. The RC networks reject high frequency pickup.', 'Coil drivers': 'Clamp common returns to the protected coil supply. The contacts, precharge resistor and independent cutoff are external.', 'CAN FD': 'Fit the 120 ohm resistor only at a bus end. Route H and L together and keep the protection close to the connector.', 'Stack return': 'Stack connector pin 1 is negative. Use a keyed, externally fused harness. Verify polarity and continuity before enabling any donor.'}.get
+boards/sheets.py:35-141 generate -> ''.join, Path, Path(file).write_text, Path(name + '.kicad_pcb').resolve, Path(name + '.kicad_sch').write_text, any, board.Add, board.GetFootprints, collections.defaultdict, doc, enumerate, f.GetReference, field, font, footprint.FindPadByNumber, footprint.GetFPIDAsString, footprint.GetField, footprint.GetField(k).SetVisible, footprint.SetExcludedFromBOM, footprint.SetField, footprint.SetPath, footprint.SetSheetfile, footprint.SetSheetname, full.update, g.lower, g.upper, groups[group].append, items.append, json.load, land.split, land.split(':')[-1].split, len, m.get, max, min, name.upper, note, open, order.index, pad.GetNetname, pad.SetNet, pcb.KIID_PATH, pcb.LoadBoard, pcb.NETINFO_ITEM, pcb.SaveBoard, poly, r.startswith, range, re.match, re.sub, rect, ref.startswith, round, sheets.append, sorted, str, txt, uid
+boards/sheets.py:61-63 priority -> r.startswith
+boards/spacing.py:3-16 bounds -> int, n.startswith, re.fullmatch
+boards/spacing.py:17-18 expr -> ' || '.join, sorted
+boards/spacing.py:19-34 rules -> '\n'.join, Path, Path('monitor.kicad_dru').write_text, bounds, enumerate, expr, frozenset, groups.items, groups.setdefault, groups.setdefault(peers, []).append, json.load, open, sorted, table.append
+boards/stackup.py:5-8 label -> HexColor, c.drawString, c.setFillColor, c.setFont
+boards/startup.py:5-7 move -> p.VECTOR2I_MM, t.SetEnd, t.SetStart
+boards/startup.py:8-14 line -> b.Add, move, p.FromMM, p.PCB_TRACK, t.GetNet, u.SetLayer, u.SetNet, u.SetWidth
+boards/support.py:5-100 populate -> (root / 'support-bom.csv').open, (root / 'support_pins.json').write_text, Decimal, add, b.Add, bom.append, c, connector, csv.writer, dict, enumerate, f.Pads, f.Reference, f.Reference().SetVisible, f.SetFPID, f.SetOrientationDegrees, f.SetPosition, f.SetReference, f.SetValue, f.Value, f.Value().SetVisible, fp.split, fp.startswith, int, json.dumps, len, p.FootprintLoad, p.LIB_ID, p.NETINFO_ITEM, p.VECTOR2I_MM, pad.GetNumber, pad.SetNet, parts.append, place, r, range, str, sum, writer.writerow, writer.writerows
+boards/support.py:13-42 place -> add, b.Add, bom.append, dict, f.Pads, f.Reference, f.Reference().SetVisible, f.SetFPID, f.SetOrientationDegrees, f.SetPosition, f.SetReference, f.SetValue, f.Value, f.Value().SetVisible, fp.split, fp.startswith, int, len, p.FootprintLoad, p.LIB_ID, p.NETINFO_ITEM, p.VECTOR2I_MM, pad.GetNumber, pad.SetNet, parts.append, str
+boards/support.py:43-46 r -> place, str
+boards/support.py:47-53 c -> place, str
+boards/support.py:54-55 connector -> place, str
+boards/tune.py:7-14 change -> n.startswith, re.search, re.sub, widths.setdefault
+thermal/bridge.py:6-145 bridge -> ((60 - fields[:, 0]) / np.maximum(fields[:, n], 1e-12)).min, ((abs(xs - px - offset) <= span / 2) & (abs(ys - py - offset) <= span / 2)).ravel, (fields[:, -1] + 0.5 * fields[:, n]).max, (fields[:, -1] + fields[:, n]).max, (fields[:, 0] + 0.1 * fields[:, n]).max, (fields[:, 0] + 0.25 * fields[:, n]).max, (fields[:, 0] + 0.5 * fields[:, n]).max, K.copy, M.diagonal, M.setdiag, abs, area.sum, ax.annotate, ax.imshow, ax.set, columns.append, cooled.argmax, cooled.max, cooled.reshape, cooled.sum, cover.max, dict, enumerate, field.argmax, fig.colorbar, fig.savefig, fig.suptitle, fixed_rhs[idx].copy, flux.sum, footprints.append, ids[1:].ravel, ids[:, 1:].ravel, ids[:, :-1].ravel, ids[:-1].ravel, int, labels.index, laplacian, len, np.allclose, np.arange, np.arange(nx * ny).reshape, np.array, np.bincount, np.clip, np.column_stack, np.diag, np.eye, np.full, np.indices, np.isclose, np.ix_, np.linalg.solve, np.maximum, np.minimum, np.sqrt, np.tanh, np.where, np.zeros_like, panel.ravel, patches, plt.subplots, range, refs.index, rejection, response.sum, results.append, scenario.split, scenario.startswith, sink.sum, spsolve, strip.ravel, strip.sum, sweep.append, uncooled.max, uncooled.ravel, uncooled.sum, uncoupled[:, [0, n]].sum, uncoupled[:, [0, n]].sum(axis=1).max, weighted.ravel, weighted.sum, x.ravel, y.ravel, zip
+thermal/bridge.py:10-16 patches -> ((abs(xs - px - offset) <= span / 2) & (abs(ys - py - offset) <= span / 2)).ravel, abs, area.sum, columns.append, enumerate, np.column_stack
+thermal/bridge.py:54-59 rejection -> K.copy, M.diagonal, M.setdiag, np.allclose, np.column_stack, np.full, spsolve
+thermal/extract.py:18-19 point -> p.ToMM, round
+thermal/extract.py:21-22 outline -> chain.CPoint, chain.PointCount, point, range
+thermal/solve.py:34-35 laplacian -> coo_matrix, coo_matrix((np.r_[g, g, -g, -g], (np.r_[a, b, a, b], np.r_[a, b, b, a])), shape=(n, n)).tocsr
+thermal/solve.py:38-90 circuit -> Polygon, Polygon(vertices).contains_points, a.astype, abs, b.astype, connected_components, contact.any, contact.sum, dict, edges.append, enumerate, index.items, int, j.max, laplacian, len, list, loss.sum, nodes.update, np.abs, np.array, np.ceil, np.ceil(vertices.max(0)).astype, np.flatnonzero, np.floor, np.floor(vertices.min(0)).astype, np.hypot, np.max, np.unique, np.zeros, set, sorted, spsolve, src.split, terminals.split, vertices.max, vertices.min, xx.ravel, yy.ravel
+thermal/solve.py:93-179 heat -> (baseline + q * rises[:, 2] + r * rises[:, 3]).max, (np.array(points) * scale).ravel, (np.array(points) * scale).ravel().tolist, (xx / pitch).astype, (yy / pitch).astype, Image.new, ImageDraw.Draw, L.diagonal, L.setdiag, abs, ballast.ravel, bridge, coil_heat.append, coil_loss.ravel, coil_loss.sum, component.ravel, component.sum, conductance.ravel, coupled.max, coupled[iy, ix].max, cu.ravel, cu.sum, derating.append, dict, donor.ravel, draw.polygon, enumerate, field.max, field.sum, indices[1:].ravel, indices[:, 1:].ravel, indices[:, :-1].ravel, indices[:-1].ravel, int, laplacian, len, limits.min, moved.append, np.add.at, np.allclose, np.arange, np.arange(nx * ny).reshape, np.array, np.asarray, np.asarray(img).reshape, np.asarray(img).reshape(ny, block, nx, block).mean, np.average, np.column_stack, np.full, np.indices, np.isclose, np.maximum, np.roll, np.roll(template, (round(dy / pitch), round(dx / pitch)), axis=(0, 1)).ravel, np.sqrt, np.subtract, np.unravel_index, np.zeros_like, operating.sum, pass_device.ravel, patch.sum, range, ref.startswith, rises[:, 1].max, rises[:, :2].sum, rises[:, :2].sum(1).reshape, round, sources[name].items, spsolve, spsolve(L, coil_loss.ravel()).reshape, str, template.sum, total.argmax, total.max, total.ravel, zip
+em/cable.py:15-27 fit -> abs, least_squares, lru_cache, nnls, np.exp, np.log, np.log10
+em/cable.py:29-52 network -> fit, row.replace, rows.append, rows.extend, zip
+em/cable.py:54-58 broadband -> enumerate, line.startswith, network, next, x.replace
+em/cable.py:60-75 check -> '\n'.join, (folder / 'test.cir').write_text, Path, abs, csv.writer, network, np.argmin, np.loadtxt, np.log10, open, subprocess.run, tempfile.TemporaryDirectory, w.writerow, zip
+em/cable.py:17-26 residual -> abs, np.exp, np.log10
+em/check_tail.py:6-14 spectrum -> int, len, np.array, np.exp, np.loadtxt, wave
+em/check_tail.py:16-20 check -> abs, max
+em/check_tail.py:22-25 measure -> abs, check, max, np.angle
+em/check_tail.py:7-10 wave -> int, len, np.exp, np.loadtxt
+em/convergence.py:7-37 examine -> 'board mesh_mm drive Dk air_mm step_cap cells actual_steps dt_s duration_ns logged_peak_J logged_end_J decay_dB target_decay_dB max_port_tail csv_lf_sha256'.split, Path, Path('convergence.csv').open, csv.writer, csvfile.read_text, csvfile.read_text().encode, file.read_text, file.stem.split, float, folder.glob, hashlib.sha256, hashlib.sha256(csvfile.read_text().encode()).hexdigest, int, len, max, re.findall, re.search, round, rows.append, s.split, s.startswith, sorted, text.splitlines, writer.writerow, writer.writerows
+em/couple.py:8-10 load -> np.loadtxt
+em/couple.py:12-20 model -> len, np.array, np.ones
+em/couple.py:41-49 replace -> '\n'.join, enumerate, next, original, original(case).splitlines, s.startswith, sum, zip
+em/couple.py:50-52 alternate -> '\n'.join, cable.broadband, replace, replace(case).splitlines
+em/couple.py:32-33 residual -> (model(p, mhz[m]) - data[:, m]).ravel, (model(p, mhz[m]) - data[:, m]).ravel().view, model
+em/duplex.py:10-16 pulse -> ' '.join, enumerate, wave.extend
+em/duplex.py:18-51 test -> '\n'.join, (folder / 'exchange.cir').write_text, Path, Path('exchange.cir').write_text, abs, abs(values[times >= 250]).max, cable.broadband, enumerate, idle.append, inversions.append, len, line.startswith, max, min, np.loadtxt, pulse, replace, replace(c).splitlines, simulate.longest, simulate.model, subprocess.run, widths.extend
+em/extract.py:9-12 xy -> p.ToMM, round
+em/launch3d.py:29-30 interval -> int, max, np.ceil, np.concatenate, np.linspace, np.round, np.unique, zip
+em/launch3d.py:31-35 pad -> np.arange, np.cumsum
+em/report.py:14-14 read -> np.loadtxt
+em/run.py:6-12 run -> '_'.join, log.open, map, print, str, subprocess.run
+em/turnaround.py:9-11 source -> 
+em/turnaround.py:13-36 run -> '\n'.join, (folder / 'turn.cir').write_text, Path, Path('wide.cir' if broadband else 'turn.cir').write_text, cable.broadband, inversion.append, max, min, np.abs, np.loadtxt, replace, replace(c).splitlines, simulate.longest, simulate.model, source, subprocess.run, widths.extend, x.startswith
+em/validate.py:9-11 rows -> Path, Path(name + '.csv').open, csv.DictReader, list
+insulation/check.py:9-14 domain -> net.startswith
+insulation/check.py:16-30 interval -> int, net.startswith, re.fullmatch
+insulation/check.py:32-44 differential -> bounds, interval, max, values.append
+insulation/check.py:46-49 gaprow -> nearest_points, round, x.distance
+insulation/check.py:51-101 audit -> (out / 'collector.csv').open, LineString, Polygon, Polygon(r[0], r[1:]).buffer, STRtree, barriers.append, collector.append, combinations, csv.writer, defaultdict, differential, domain, enumerate, g.buffer, gaprow, groups.items, groups[layer, test, dom].append, layer.startswith, metal[layer, test, net].append, near.append, net.startswith, pour.distance, round, row.append, set, shapes.items, sorted, surface.covers, tree.query, union_all, writer.writerow
+insulation/check.py:103-107 save -> (out / name).open, csv.writer, name.startswith, sorted, writer.writerow, writer.writerows
+insulation/check.py:36-40 bounds -> interval
+insulation/extract.py:4-5 ring -> line.CPoint, line.PointCount, range
+insulation/extract.py:7-8 polygons -> poly.CHole, poly.COutline, poly.HoleCount, poly.OutlineCount, range, ring
+insulation/extract.py:10-35 collect -> board.GetBoardPolygonOutlines, board.GetEnabledLayers, board.GetEnabledLayers().CuStack, board.GetLayerName, board.GetPads, board.GetTracks, board.Zones, entries.append, hashlib.sha256, hashlib.sha256(path.read_bytes()).hexdigest, isinstance, list, p.LoadBoard, p.SHAPE_POLY_SET, part.GetAttribute, part.GetNetname, part.GetNumber, part.GetParentFootprint, part.GetParentFootprint().GetReference, part.IsOnLayer, part.TransformShapeToPolygon, path.read_bytes, polygons, str, zone.GetFilledPolysList, zone.GetIsRuleArea, zone.GetNetname, zone.IsFilled, zone.IsOnLayer
+link/can.py:5-34 simulate -> ' '.join, '\n'.join, (directory / 'can.cir').write_text, enumerate, errors.append, int, len, lines.extend, min, np.loadtxt, sec, subprocess.run, waves.extend, y.max, y.min, y[mask].max, y[mask].min
+link/can.py:13-16 sec -> lines.extend
+link/inspect_pcb.py:6-16 audit -> board.FindFootprintByReference, checks.items, expected.items, f.FindPadByNumber, p.LoadBoard, pad.GetNetname, str
+link/inspect_pcb.py:18-19 pair -> 
+link/simulate.py:11-56 deck -> ' '.join, '\n'.join, enumerate, int, math.sqrt, rows.append, rows.extend, section, str, zip
+link/simulate.py:58-68 longest -> cross, len, max, np.diff, np.flatnonzero, on.reshape, spans.append
+link/simulate.py:70-94 run -> (completed.stdout + completed.stderr).lower, RuntimeError, abs, deck, float, len, longest, max, min, np.abs, np.column_stack, np.flatnonzero, np.loadtxt, np.max, path.write_text, round, subprocess.run
+link/simulate.py:96-103 model -> dict
+link/simulate.py:105-127 scenarios -> model
+link/simulate.py:25-29 section -> rows.extend
+link/simulate.py:63-64 cross -> 
+link/timing.py:7-26 miso -> '\n'.join, (root / 'miso.cir').write_text, (root / 'miso.csv').open, abs, csv.writer, float, int, lines.append, lines.extend, math.log, result.stdout.splitlines, round, s.split, s.startswith, str, subprocess.run, tempfile.TemporaryDirectory, w.writerow
+firmware/timing.py:13-20 checksum -> (2 * v).to_bytes, range
+firmware/timing.py:24-73 test -> Uc, all, bytearray, bytes, bytes.fromhex, bytes_out.append, checksum, cpu.emu_start, cpu.hook_add, cpu.mem_map, cpu.mem_read, cpu.mem_write, cpu.reg_read, cpu.reg_write, edges.append, int, len, machine.mem_write, section.data, struct.pack, wire.append, zip
+firmware/timing.py:75-89 startup -> Uc, cpu.emu_start, cpu.hook_add, cpu.mem_map, cpu.mem_write, cpu.reg_write, ctrl.append, len, machine.emu_stop, section.data
+firmware/timing.py:44-61 hook -> bytes, bytes_out.append, edges.append, len, machine.mem_write, struct.pack, wire.append
+firmware/timing.py:82-85 observe -> ctrl.append, machine.emu_stop
+control/index.py:9-14 structure -> ', '.join, ast.parse, ast.unparse, ast.walk, isinstance, path.read_text, path.relative_to, path.relative_to(root).as_posix, sorted
+control/return_time.py:6-8 read -> (root / path).open, csv.DictReader, list
+control/supervisor.py:6-18 Sample -> dataclass
+control/supervisor.py:33-55 check -> abs, all, any, len, sum, type
+control/supervisor.py:58-128 Supervisor -> abs, check, max, min, s.soc.index, self.enter, self.trip, sum
+control/supervisor.py:59-63 __init__ -> 
+control/supervisor.py:65-67 enter -> 
+control/supervisor.py:69-72 trip -> self.enter
+control/supervisor.py:74-128 tick -> abs, check, max, min, s.soc.index, self.enter, self.trip, sum
+control/verify.py:12-55 scenario -> Sample, Supervisor, ctrl.tick, dict, dict.fromkeys, list, map, math.exp, range, round, states.append, tests.append, trace.append, values.update
+mechanical/assembly.py:14-25 add -> bounds.intersect, doc.addObject, item.Shape.BoundBox.intersect, parts.append, piece.common, s.exportStl, s.isValid, str, sum
+mechanical/board.py:9-48 model -> (d / 'case.sif').write_text, (d / 'mesh.boundary').open, (d / 'mesh.elements').open, (d / 'mesh.header').write_text, (d / 'mesh.nodes').open, (z[1:, 1:] + z[1:, :-1] + z[:-1, 1:] + z[:-1, :-1]).sum, Path, Path('board.sif').read_text, RuntimeError, abs, d.glob, grid.GetPointData, grid.GetPointData().GetArray, grid.GetPoints, grid.GetPoints().GetData, int, next, node, np.lexsort, np.ndindex, print, reader.GetOutput, reader.SetFileName, reader.Update, rise[mask][order].reshape, str, subprocess.run, tempfile.TemporaryDirectory, vtk.vtkXMLUnstructuredGridReader, vtk_to_numpy, z.max
+mechanical/board.py:14-15 node -> 
+mechanical/thermal.py:9-40 solve -> (d / 'case.sif').write_text, (d / 'mesh.boundary').open, (d / 'mesh.elements').open, (d / 'mesh.header').write_text, (d / 'mesh.nodes').open, Path, Path('bar.sif').read_text, RuntimeError, abs, d.glob, grid.GetPointData, grid.GetPointData().GetArray, grid.GetPoints, grid.GetPoints().GetData, next, node, np.ndindex, print, reader.GetOutput, reader.SetFileName, reader.Update, str, subprocess.run, temp.max, temp.min, tempfile.TemporaryDirectory, vtk.vtkXMLUnstructuredGridReader, vtk_to_numpy
+mechanical/thermal.py:13-14 node -> 
+twin/pack.py:37-38 ocv -> np.interp
+twin/pack.py:41-112 trial -> (ph * h).sum, RuntimeError, abs, calibration.uniform, donor.sum, len, lp.solve_circuit, max, noise.normal, np.column_stack, np.diag, np.full, np.mean, np.ones, np.ptp, np.random.default_rng, np.sqrt, np.tile, np.zeros, ocv, pd.DataFrame, plt.plot, r.sum, range, source.sum, table.iloc[::12].to_csv, terminal.item, trace.append, v.min, v.sum, x[:, 0].argmax, x[:, 0].min, z.min, z0.copy

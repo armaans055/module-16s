@@ -1,0 +1,38 @@
+LTC6813 auxiliary supply and temperature front end
+Vstack stack 0 48
+Vdrive base 0 5.7
+R102 stack a 220
+R103 a b 220
+R104 b c 220
+R105 c coll 220
+C102 coll 0 100n
+Q101 coll base reg pass
+.model pass NPN(BF=70 Is=1e-14)
+C103 reg 0 1u
+Iload reg 0 35m
+R119 reg check 10k
+R120 check 0 10k
+C115 check 0 100n
+Vref ref 0 PULSE(0 3 0 1u 1u 20m 40m)
+R111 ref sense 10k
+Rntc sense 0 10k
+C107 sense 0 100n
+.control
+set wr_singlescale
+set wr_vecnames
+dc Vstack 40 67.21 0.2 Iload 5m 35m 10m
+let pass_W=(v(coll)-v(reg))*(-i(Vstack))
+let resistor_W=220*i(Vstack)^2
+let base_mA=-1000*i(Vdrive)
+let load_mA=1000*(-i(Vstack)-i(Vdrive)-v(reg)/20000)
+wrdata supply.txt load_mA v(reg) v(coll) base_mA pass_W resistor_W
+meas dc pass_worst max pass_W
+meas dc resistor_worst max resistor_W
+meas dc base_worst max base_mA
+meas dc headroom_min min v(coll)
+tran 1u 10m
+meas tran aux_8ms find v(sense) at=8m
+meas tran t99 when v(sense)=1.485 rise=1
+quit
+.endc
+.end

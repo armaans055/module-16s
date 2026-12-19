@@ -1,0 +1,41 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: ltc6813 auxiliary supply and temperature front end
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+
+No. of Data Rows : 548
+pass_worst          =  1.100426e+00 at=  6.720000e+01
+resistor_worst      =  2.656822e-01 at=  6.720000e+01
+base_worst          =  4.964458e-01 at=  4.000000e+01
+headroom_min        =  9.418936e+00 at=  4.000000e+01
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+stack                                       48
+base                                       5.7
+a                                      40.3547
+b                                      32.7095
+c                                      25.0642
+coll                                   17.4189
+reg                                    4.95311
+check                                  2.47655
+ref                                          0
+sense                                        0
+vref#branch                                  0
+vdrive#branch                     -0.000496446
+vstack#branch                       -0.0347512
+
+
+No. of Data Rows : 10015
+aux_8ms             =  1.500000e+00
+t99                 =  2.303085e-03
+ngspice-38 done

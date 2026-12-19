@@ -1,0 +1,58 @@
+Ref,MPN,Value,Footprint,Rating,Qty,Budget USD,Source
+R101,RC0603FR-07100RL,100,Resistor_SMD:R_0603_1608Metric,1% 0.1 W,1,0.10,https://www.digikey.com/en/products/detail/yageo/RC0603FR-07100RL/726888
+C101,CL10E104KC8VPNC,100n HV,Capacitor_SMD:C_0603_1608Metric,100 V X8L,1,0.14,https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL10E104KC8VPNC/20498486
+R102,RC2010FK-07220RL,220,Resistor_SMD:R_2010_5025Metric,1% 0.75 W,1,0.35,https://www.digikey.com/en/products/detail/yageo/RC2010FK-07220RL/5921157
+R103,RC2010FK-07220RL,220,Resistor_SMD:R_2010_5025Metric,1% 0.75 W,1,0.35,https://www.digikey.com/en/products/detail/yageo/RC2010FK-07220RL/5921157
+R104,RC2010FK-07220RL,220,Resistor_SMD:R_2010_5025Metric,1% 0.75 W,1,0.35,https://www.digikey.com/en/products/detail/yageo/RC2010FK-07220RL/5921157
+R105,RC2010FK-07220RL,220,Resistor_SMD:R_2010_5025Metric,1% 0.75 W,1,0.35,https://www.digikey.com/en/products/detail/yageo/RC2010FK-07220RL/5921157
+Q101,FZT653TA,FZT653,Package_TO_SOT_SMD:SOT-223-3_TabPin2,100 V NPN,1,1.34,https://www.digikey.com/en/products/detail/diodes-incorporated/FZT653TA/92830
+C102,CL10E104KC8VPNC,100n HV,Capacitor_SMD:C_0603_1608Metric,100 V X8L,1,0.14,https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL10E104KC8VPNC/20498486
+C103,C0603C105K4RACTU,1u,Capacitor_SMD:C_0603_1608Metric,16 V X7R,1,0.40,https://www.digikey.com/en/products/detail/kemet/C0603C105K4RACTU/2199788
+C104,C0603C105K4RACTU,1u,Capacitor_SMD:C_0603_1608Metric,16 V X7R,1,0.40,https://www.digikey.com/en/products/detail/kemet/C0603C105K4RACTU/2199788
+C105,C0603C105K4RACTU,1u,Capacitor_SMD:C_0603_1608Metric,16 V X7R,1,0.40,https://www.digikey.com/en/products/detail/kemet/C0603C105K4RACTU/2199788
+R106,RC0603FR-071ML,1M,Resistor_SMD:R_0603_1608Metric,1% 0.1 W,1,0.10,https://www.digikey.com/en/products/detail/yageo/RC0603FR-071ML/729791
+TP101,PCB,B0,TestPoint:TestPoint_Pad_D1.0mm,1 mm copper pad,1,0,
+TP102,PCB,VREG,TestPoint:TestPoint_Pad_D1.0mm,1 mm copper pad,1,0,
+TP103,PCB,WDT,TestPoint:TestPoint_Pad_D1.0mm,1 mm copper pad,1,0,
+TP104,PCB,VREF2,TestPoint:TestPoint_Pad_D1.0mm,1 mm copper pad,1,0,
+TP105,PCB,DRIVE,TestPoint:TestPoint_Pad_D1.0mm,1 mm copper pad,1,0,
+R107,RC0603FR-071K5L,1k5,Resistor_SMD:R_0603_1608Metric,1% 0.1 W,1,0.10,https://www.digikey.com/en/products/detail/yageo/RC0603FR-071K5L/729811
+R108,RC0603FR-07634RL,634,Resistor_SMD:R_0603_1608Metric,1% 0.1 W,1,0.10,https://www.digikey.com/en/products/detail/yageo/RC0603FR-07634RL/727341
+R109,RC0603FR-07100RL,100,Resistor_SMD:R_0603_1608Metric,1% 0.1 W,1,0.10,https://www.digikey.com/en/products/detail/yageo/RC0603FR-07100RL/726888
+R110,RC0603FR-07100RL,100,Resistor_SMD:R_0603_1608Metric,1% 0.1 W,1,0.10,https://www.digikey.com/en/products/detail/yageo/RC0603FR-07100RL/726888
+TR101,SM91502ALA-E,SM91502ALA-E,Module16:SM91502AL,1:1 CT with choke,1,2.35,https://www.digikey.com/en/products/detail/bourns-inc/SM91502ALA-E/15211516
+C106,C0603C103K5RACTU,10n,Capacitor_SMD:C_0603_1608Metric,50 V X7R,1,0.20,https://www.digikey.com/en/products/detail/kemet/C0603C103K5RACTU/411090
+J101,B2B-XH-A,isoSPI A,Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical,2.50 mm XH,1,0.10,https://www.digikey.com/en/products/detail/jst-sales-america-inc/B2B-XH-A/1651045
+D101,CDSOD323-T05LC,CDSOD323-T05LC,Diode_SMD:D_SOD-323,5 V bidirectional,1,1.29,https://www.digikey.com/en/products/detail/bourns-inc/CDSOD323-T05LC/3742080
+R111,RC0603FR-0710KL,10k,Resistor_SMD:R_0603_1608Metric,1% 0.1 W,1,0.10,https://www.digikey.com/en/products/detail/yageo/RC0603FR-0710KL/726880
+C107,C0603C104K5RACTU,100n,Capacitor_SMD:C_0603_1608Metric,50 V X7R,1,0.13,https://www.digikey.com/en/products/detail/kemet/C0603C104K5RACTU/1465623
+RT101,NCP18XH103F03RB,10k NTC,Resistor_SMD:R_0603_1608Metric,3380 K 1%,1,0.50,https://www.digikey.com/en/products/detail/murata-electronics/NCP18XH103F03RB/1644665
+R112,RC0603FR-0710KL,10k,Resistor_SMD:R_0603_1608Metric,1% 0.1 W,1,0.10,https://www.digikey.com/en/products/detail/yageo/RC0603FR-0710KL/726880
+C108,C0603C104K5RACTU,100n,Capacitor_SMD:C_0603_1608Metric,50 V X7R,1,0.13,https://www.digikey.com/en/products/detail/kemet/C0603C104K5RACTU/1465623
+RT102,NCP18XH103F03RB,10k NTC,Resistor_SMD:R_0603_1608Metric,3380 K 1%,1,0.50,https://www.digikey.com/en/products/detail/murata-electronics/NCP18XH103F03RB/1644665
+R113,RC0603FR-0710KL,10k,Resistor_SMD:R_0603_1608Metric,1% 0.1 W,1,0.10,https://www.digikey.com/en/products/detail/yageo/RC0603FR-0710KL/726880
+C109,C0603C104K5RACTU,100n,Capacitor_SMD:C_0603_1608Metric,50 V X7R,1,0.13,https://www.digikey.com/en/products/detail/kemet/C0603C104K5RACTU/1465623
+RT103,NCP18XH103F03RB,10k NTC,Resistor_SMD:R_0603_1608Metric,3380 K 1%,1,0.50,https://www.digikey.com/en/products/detail/murata-electronics/NCP18XH103F03RB/1644665
+R114,RC0603FR-0710KL,10k,Resistor_SMD:R_0603_1608Metric,1% 0.1 W,1,0.10,https://www.digikey.com/en/products/detail/yageo/RC0603FR-0710KL/726880
+C110,C0603C104K5RACTU,100n,Capacitor_SMD:C_0603_1608Metric,50 V X7R,1,0.13,https://www.digikey.com/en/products/detail/kemet/C0603C104K5RACTU/1465623
+RT104,NCP18XH103F03RB,10k NTC,Resistor_SMD:R_0603_1608Metric,3380 K 1%,1,0.50,https://www.digikey.com/en/products/detail/murata-electronics/NCP18XH103F03RB/1644665
+R115,RC0603FR-0710KL,10k,Resistor_SMD:R_0603_1608Metric,1% 0.1 W,1,0.10,https://www.digikey.com/en/products/detail/yageo/RC0603FR-0710KL/726880
+C111,C0603C104K5RACTU,100n,Capacitor_SMD:C_0603_1608Metric,50 V X7R,1,0.13,https://www.digikey.com/en/products/detail/kemet/C0603C104K5RACTU/1465623
+D102,"PESD5V0S1BA,115",ESD 5V,Diode_SMD:D_SOD-323,5 V bidirectional,1,0.20,
+J102,B2B-XH-A,Remote NTC 1,Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical,2.50 mm XH,1,0.10,https://www.digikey.com/en/products/detail/jst-sales-america-inc/B2B-XH-A/1651045
+R116,RC0603FR-0710KL,10k,Resistor_SMD:R_0603_1608Metric,1% 0.1 W,1,0.10,https://www.digikey.com/en/products/detail/yageo/RC0603FR-0710KL/726880
+C112,C0603C104K5RACTU,100n,Capacitor_SMD:C_0603_1608Metric,50 V X7R,1,0.13,https://www.digikey.com/en/products/detail/kemet/C0603C104K5RACTU/1465623
+D103,"PESD5V0S1BA,115",ESD 5V,Diode_SMD:D_SOD-323,5 V bidirectional,1,0.20,
+J103,B2B-XH-A,Remote NTC 2,Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical,2.50 mm XH,1,0.10,https://www.digikey.com/en/products/detail/jst-sales-america-inc/B2B-XH-A/1651045
+R117,RC0603FR-0710KL,10k,Resistor_SMD:R_0603_1608Metric,1% 0.1 W,1,0.10,https://www.digikey.com/en/products/detail/yageo/RC0603FR-0710KL/726880
+C113,C0603C104K5RACTU,100n,Capacitor_SMD:C_0603_1608Metric,50 V X7R,1,0.13,https://www.digikey.com/en/products/detail/kemet/C0603C104K5RACTU/1465623
+D104,"PESD5V0S1BA,115",ESD 5V,Diode_SMD:D_SOD-323,5 V bidirectional,1,0.20,
+J104,B2B-XH-A,Remote NTC 3,Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical,2.50 mm XH,1,0.10,https://www.digikey.com/en/products/detail/jst-sales-america-inc/B2B-XH-A/1651045
+R118,RC0603FR-0710KL,10k,Resistor_SMD:R_0603_1608Metric,1% 0.1 W,1,0.10,https://www.digikey.com/en/products/detail/yageo/RC0603FR-0710KL/726880
+C114,C0603C104K5RACTU,100n,Capacitor_SMD:C_0603_1608Metric,50 V X7R,1,0.13,https://www.digikey.com/en/products/detail/kemet/C0603C104K5RACTU/1465623
+D105,"PESD5V0S1BA,115",ESD 5V,Diode_SMD:D_SOD-323,5 V bidirectional,1,0.20,
+J105,B2B-XH-A,Remote NTC 4,Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical,2.50 mm XH,1,0.10,https://www.digikey.com/en/products/detail/jst-sales-america-inc/B2B-XH-A/1651045
+R119,RC0603FR-0710KL,10k,Resistor_SMD:R_0603_1608Metric,1% 0.1 W,1,0.10,https://www.digikey.com/en/products/detail/yageo/RC0603FR-0710KL/726880
+R120,RC0603FR-0710KL,10k,Resistor_SMD:R_0603_1608Metric,1% 0.1 W,1,0.10,https://www.digikey.com/en/products/detail/yageo/RC0603FR-0710KL/726880
+C115,C0603C104K5RACTU,100n,Capacitor_SMD:C_0603_1608Metric,50 V X7R,1,0.13,https://www.digikey.com/en/products/detail/kemet/C0603C104K5RACTU/1465623
+Support total,,,,,56,14.13,

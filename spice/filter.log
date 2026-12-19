@@ -1,0 +1,14 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: sixteen cell differential filter ladder
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+
+No. of Data Rows : 601
+cutoff              =  6.891738e+03
+own100k             =  -1.400184e+01
+next100k            =  -1.642968e+01
+ngspice-38 done

@@ -1,0 +1,29 @@
+single donor to full module
+Vcell source 0 {cell}
+Rin source vin 12m
+Cin vin 0 100u Rser=5m
+Vpack stack 0 {16*cell}
+Vdin din 0 PWL(0 {cell} 100u {cell} 101u 0 900u 0 901u {cell})
+X1 0 sw vin vin vin 0 din out vin vin LT8584
+Cout out 0 47n
+Lp vin sw 4u Rser=12m
+Ls 0 rect 64u Rser=0.50
+K1 Lp Ls {sqrt(1-0.116/4)}
+D1 rect stack fast
+.model fast D(Is=2n Rs=.12 N=1.6 Cjo=12p Tt=20n Bv=400)
+Cfb stack 0 1u
+.lib LT8584.sub
+.tran 0 1.1m 0 20n
+.options plotwinsize=0
+.meas tran donor AVG -I(Vcell) FROM 400u TO 850u
+.meas tran returned AVG I(Vpack) FROM 400u TO 850u
+.meas tran efficiency PARAM returned*16/donor
+.meas tran peak MAX V(sw)
+.meas tran shutdown AVG I(Vpack) FROM 1m TO 1.1m
+.step param cell list 3 3.8 4.2
+Dcl sw clamp clampd
+.model clampd D(Is=1n Rs=.06 N=1.3 Cjo=60p Tt=3n Bv=100)
+Rcl clamp vin 680
+Ccl clamp vin 100n Rser=.02
+.meas tran heat AVG V(clamp,vin)*I(Rcl) FROM 400u TO 850u
+.end

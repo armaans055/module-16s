@@ -1,0 +1,74 @@
+isoSPI differential port experiment
+Itransmit 0 A PWL(0n 0 40n 0 44n 0.0187441425 90n 0.0187441425 94n -0.0187441425 140n -0.0187441425 144n 0)
+RinputA A 0 70k
+CinputA A 0 5p
+RtermA Aterm 0 100
+CA0a A 0 4.427978442e-13
+RA0 A A0mid 0.04823323
+LA0 A0mid Apri 9.905545056e-09
+CA0b Apri 0 4.427978442e-13
+CA1a Apri 0 1.458490923e-13
+RA1 Apri A1mid 0.0158871
+LA1 A1mid Aterm 3.262696e-09
+CA1b Aterm 0 1.458490923e-13
+RApri Apri Ap 0.45
+LAp Ap 0 300u
+LAs As 0 300u
+KA LAp LAs 0.9995832465
+RAsec As Asec 0.85
+CApar Asec 0 5p
+CA2a Asec 0 3.587982021e-14
+RA2 Asec A2mid 0.004698886
+LA2 A2mid Ainner 3.962926142e-09
+CA2b Ainner 0 3.587982021e-14
+CA3a Ainner 0 1.625563482e-13
+RA3 Ainner A3mid 0.004228696
+LA3 A3mid Aouter 3.262190192e-09
+CA3b Aouter 0 1.625563482e-13
+LAlaunch Aouter Ajack 1.9n
+CAesd Ajack 0 1p
+RinputB B 0 70k
+CinputB B 0 5p
+RtermB Bterm 0 100
+CB0a B 0 1.408989391e-12
+RB0 B B0mid 0.1556935
+LB0 B0mid Bterm 3.25410372e-08
+CB0b Bterm 0 1.408989391e-12
+CB1a Bterm 0 1.890633724e-13
+RB1 Bterm B1mid 0.02089153
+LB1 B1mid Bpri 4.36647591e-09
+CB1b Bpri 0 1.890633724e-13
+RBpri Bpri Bp 0.45
+LBp Bp 0 300u
+LBs Bs 0 300u
+KB LBp LBs 0.9995832465
+RBsec Bs Bsec 0.85
+CBpar Bsec 0 5p
+CB2a Bsec 0 3.587982021e-14
+RB2 Bsec B2mid 0.004698886
+LB2 B2mid Binner 3.962926142e-09
+CB2b Binner 0 3.587982021e-14
+CB3a Binner 0 2.226040122e-13
+RB3 Binner B3mid 0.005790759
+LB3 B3mid Bouter 4.467230183e-09
+CB3b Bouter 0 2.226040122e-13
+LBlaunch Bouter Bjack 1.9n
+CBesd Bjack 0 1p
+RAdc Ajack Ar 0.235
+RAa Ar Apad 0.865750364
+RAb Apad Aline 0.865750364
+RAsh Apad 0 5774.904
+RBdc Bjack Br 0.235
+RBa Br Bpad 0.865750364
+RBb Bpad Bline 0.865750364
+RBsh Bpad 0 5774.904
+Tpair Aline 0 Bline 0 Z0=100 TD=10.64n
+.options method=trap reltol=0.0001
+.control
+tran 0.1n 370n 0 0.1n
+set wr_singlescale
+set wr_vecnames
+wrdata wave.txt v(A) v(B) v(ajack) v(bjack)
+quit
+.endc
+.end

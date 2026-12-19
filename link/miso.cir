@@ -1,0 +1,16 @@
+MISO release at controller input
+Vrail rail 0 3.3
+R10 rail data10 4747
+C10 data10 0 10p IC=0
+R25 rail data25 4747
+C25 data25 0 25p IC=0
+R50 rail data50 4747
+C50 data50 0 50p IC=0
+.control
+tran 0.1n 800n 0 0.1n uic
+meas tran rise10 WHEN v(data10)=2.31 rise=1
+meas tran rise25 WHEN v(data25)=2.31 rise=1
+meas tran rise50 WHEN v(data50)=2.31 rise=1
+quit
+.endc
+.end

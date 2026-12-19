@@ -1,0 +1,70 @@
+LTspice 26.2.1 for Windows
+Circuit: na5743.cir
+Start Time: Sat Dec 19 13:57:12 2026
+Options:plotwinsize=0
+
+.step cell=3
+solver = Normal
+Maximum thread count: 20
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step cell=3.8
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step cell=4.2
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+Files loaded:
+na5743.cir
+LT8584.sub
+
+
+Measurement: donor
+  step	AVG(-I(Vcell))	FROM	TO
+     1	2.56561626435	0.0004	0.00085
+     2	2.50724901851	0.0004	0.00085
+     3	2.49667218844	0.0004	0.00085
+
+Measurement: returned
+  step	AVG(I(Vpack))	FROM	TO
+     1	0.131508899583	0.0004	0.00085
+     2	0.129395657551	0.0004	0.00085
+     3	0.129621771648	0.0004	0.00085
+
+Measurement: efficiency
+  step	returned*16/donor
+     1	0.820131374501
+     2	0.825737892618
+     3	0.830685083917
+
+Measurement: peak
+  step	MAX(V(sw))	FROM	TO
+     1	23.201587677	0	0.0011
+     2	27.4072284698	0	0.0011
+     3	29.494884491	0	0.0011
+
+Measurement: shutdown
+  step	AVG(I(Vpack))	FROM	TO
+     1	-2.04802720584e-09	0.001	0.0011
+     2	-2.06138330545e-09	0.001	0.0011
+     3	-2.06825343415e-09	0.001	0.0011
+
+Measurement: heat
+  step	AVG(V(clamp,vin)*I(Rcl))	FROM	TO
+     1	0.476230264278	0.0004	0.00085
+     2	0.680146979987	0.0004	0.00085
+     3	0.792435516443	0.0004	0.00085
+
+Total elapsed time: 24.326 seconds.

@@ -1,2 +1,6 @@
+fab/** -text
+boards/*.kicad_pcb -text
+
 *.pdf binary
 *.zip binary
+*.FCStd binary

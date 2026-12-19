@@ -1,0 +1,118 @@
+{
+  "meta": {
+    "filename": "master.kicad_pro",
+    "version": 3
+  },
+  "board": {
+    "design_settings": {
+      "meta": {
+        "version": 2
+      },
+      "rules": {
+        "min_clearance": 0.15,
+        "min_track_width": 0.15,
+        "min_via_diameter": 0.6,
+        "min_through_hole_diameter": 0.3,
+        "min_via_annular_width": 0.15,
+        "min_copper_edge_clearance": 0.3,
+        "min_hole_clearance": 0.2,
+        "min_hole_to_hole": 0.25,
+        "min_silk_clearance": 0.1,
+        "min_text_height": 0.8,
+        "min_text_thickness": 0.12
+      },
+      "track_widths": [
+        0,
+        0.15,
+        0.16,
+        0.2,
+        0.33,
+        0.4,
+        0.8,
+        1,
+        1.2
+      ],
+      "via_dimensions": [
+        {
+          "diameter": 0.6,
+          "drill": 0.3
+        }
+      ]
+    }
+  },
+  "net_settings": {
+    "meta": {
+      "version": 5
+    },
+    "classes": [
+      {
+        "name": "Default",
+        "clearance": 0.15,
+        "track_width": 0.16,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "diff_pair_width": 0.33,
+        "diff_pair_gap": 0.22,
+        "diff_pair_via_gap": 0.3
+      },
+      {
+        "name": "CellFeed",
+        "clearance": 0.2,
+        "track_width": 1,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "diff_pair_width": 0.33,
+        "diff_pair_gap": 0.22,
+        "diff_pair_via_gap": 0.3
+      },
+      {
+        "name": "Sense",
+        "clearance": 0.15,
+        "track_width": 0.16,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "diff_pair_width": 0.33,
+        "diff_pair_gap": 0.22,
+        "diff_pair_via_gap": 0.3
+      },
+      {
+        "name": "Differential",
+        "clearance": 0.16,
+        "track_width": 0.33,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "diff_pair_width": 0.33,
+        "diff_pair_gap": 0.22,
+        "diff_pair_via_gap": 0.3
+      },
+      {
+        "name": "Stack",
+        "clearance": 0.2,
+        "track_width": 0.4,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "diff_pair_width": 0.33,
+        "diff_pair_gap": 0.22,
+        "diff_pair_via_gap": 0.3
+      }
+    ],
+    "netclass_patterns": [
+      {
+        "netclass": "CellFeed",
+        "pattern": "CELL*_PWR*"
+      },
+      {
+        "netclass": "Sense",
+        "pattern": "CELL*_SENSE"
+      },
+      {
+        "netclass": "Differential",
+        "pattern": "ISOSPI*"
+      },
+      {
+        "netclass": "Stack",
+        "pattern": "VBAT_STACK"
+      }
+    ]
+  }
+}

@@ -1,0 +1,59 @@
+CAN bench differential model
+Ibus locall localh PWL(0 0 50n 0m 500n 0m 550n 27m 1000n 27m 1050n 0m 1500n 0m 1550n 27m 2000n 27m 2050n 27m 2500n 27m 2550n 0m 3000n 0m 3050n 0m 3500n 0m 3550n 0m 4000n 0m 4050n 27m 4500n 27m 4550n 0m 5000n 0m 5050n 27m 5500n 27m 5550n 0m 6000n 0m)
+Rend remoteh remotel 120
+Rboard termh terml 120
+Vmid mid 0 2.5
+Rah localh rah 0.011300000000000001
+Lah rah taph 2.0340000000000002e-09
+Caah localh 0 2.825e-13
+Cabh taph 0 2.825e-13
+Rbh taph rbh 0.013000000000000001
+Lbh rbh esdnodeh 2.34e-09
+Cbah taph 0 3.2500000000000003e-13
+Cbbh esdnodeh 0 3.2500000000000003e-13
+Rch esdnodeh rch 0.0154
+Lch rch jackh 2.7720000000000004e-09
+Ccah esdnodeh 0 3.8500000000000003e-13
+Ccbh jackh 0 3.8500000000000003e-13
+Rdh taph rdh 0.0092
+Ldh rdh termh 1.656e-09
+Cdah taph 0 2.3e-13
+Cdbh termh 0 2.3e-13
+Cesdh esdnodeh 0 17p
+Cth localh 0 20p
+Crh remoteh 0 20p
+Rcmh localh mid 20k
+Rrefh remoteh mid 20k
+Rlossh jackh nearh .18
+Tbush nearh 0 remoteh 0 Z0=54.0 TD=10.752n
+Ral locall ral 0.0132
+Lal ral tapl 2.376e-09
+Caal locall 0 3.2999999999999996e-13
+Cabl tapl 0 3.2999999999999996e-13
+Rbl tapl rbl 0.00908
+Lbl rbl esdnodel 1.6344e-09
+Cbal tapl 0 2.2700000000000002e-13
+Cbbl esdnodel 0 2.2700000000000002e-13
+Rcl esdnodel rcl 0.013800000000000002
+Lcl rcl jackl 2.4840000000000005e-09
+Ccal esdnodel 0 3.4500000000000004e-13
+Ccbl jackl 0 3.4500000000000004e-13
+Rdl tapl rdl 0.005200000000000001
+Ldl rdl terml 9.36e-10
+Cdal tapl 0 1.3e-13
+Cdbl terml 0 1.3e-13
+Cesdl esdnodel 0 17p
+Ctl locall 0 20p
+Crl remotel 0 20p
+Rcml locall mid 20k
+Rrefl remotel mid 20k
+Rlossl jackl nearl .18
+Tbusl nearl 0 remotel 0 Z0=54.0 TD=10.752n
+.control
+tran .5n 6000n 0 .5n
+set wr_singlescale
+set wr_vecnames
+wrdata out.txt v(localh,locall) v(remoteh,remotel)
+quit
+.endc
+.end

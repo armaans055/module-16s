@@ -1,0 +1,64 @@
+sixteen cell differential filter ladder
+V0 b0 0 0
+R0 b0 c0 100
+V1 b1 b0 DC 3.8 AC 0
+R1 b1 c1 100
+C1 c1 c0 100n
+V2 b2 b1 DC 3.8 AC 0
+R2 b2 c2 100
+C2 c2 c1 100n
+V3 b3 b2 DC 3.8 AC 0
+R3 b3 c3 100
+C3 c3 c2 100n
+V4 b4 b3 DC 3.8 AC 0
+R4 b4 c4 100
+C4 c4 c3 100n
+V5 b5 b4 DC 3.8 AC 0
+R5 b5 c5 100
+C5 c5 c4 100n
+V6 b6 b5 DC 3.8 AC 0
+R6 b6 c6 100
+C6 c6 c5 100n
+V7 b7 b6 DC 3.8 AC 0
+R7 b7 c7 100
+C7 c7 c6 100n
+V8 b8 b7 DC 3.8 AC 1
+R8 b8 c8 100
+C8 c8 c7 100n
+V9 b9 b8 DC 3.8 AC 0
+R9 b9 c9 100
+C9 c9 c8 100n
+V10 b10 b9 DC 3.8 AC 0
+R10 b10 c10 100
+C10 c10 c9 100n
+V11 b11 b10 DC 3.8 AC 0
+R11 b11 c11 100
+C11 c11 c10 100n
+V12 b12 b11 DC 3.8 AC 0
+R12 b12 c12 100
+C12 c12 c11 100n
+V13 b13 b12 DC 3.8 AC 0
+R13 b13 c13 100
+C13 c13 c12 100n
+V14 b14 b13 DC 3.8 AC 0
+R14 b14 c14 100
+C14 c14 c13 100n
+V15 b15 b14 DC 3.8 AC 0
+R15 b15 c15 100
+C15 c15 c14 100n
+V16 b16 b15 DC 3.8 AC 0
+R16 b16 c16 100
+C16 c16 c15 100n
+.control
+ac dec 100 10 10meg
+let gain=db(v(c8,c7))
+let neighbor=db(v(c9,c8))
+meas ac cutoff when gain=-3.0103 fall=1
+meas ac own100k find gain at=100k
+meas ac next100k find neighbor at=100k
+set wr_singlescale
+set wr_vecnames
+wrdata response.txt gain neighbor
+quit
+.endc
+.end

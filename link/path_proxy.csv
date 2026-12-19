@@ -1,0 +1,5 @@
+Cable_m,Clock_kHz,Threshold_roundtrip_ns,Proxy_min_period_ns,Proxy_margin_ns,Proxy_screen
+2,500,44.0,1000,1000.0,within
+2,1000,44.0,1000,0.0,within
+10,500,114.3991,1014.3991,985.6009,within
+10,1000,114.3991,1014.3991,-14.3991,derate

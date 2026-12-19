@@ -1,0 +1,5 @@
+mode,Ah,Wh,balancer_loss_Wh,convergence_min,soc_rmse_pp
+passive_target,2.97778,171.956,23.1181,3527.17,0.0113953
+active_target,3.26111,189.465,4.64911,348.917,0.0144121
+active_noise,3.26111,189.456,4.72847,349.333,0.0361193
+active_stress,3.26111,189.456,4.72848,349.25,0.216674

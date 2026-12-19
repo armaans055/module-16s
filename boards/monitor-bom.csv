@@ -1,0 +1,327 @@
+Reference,Group,MPN,Value,Rating,Footprint,Qty,Budget USD,Basis,Source
+U1,Converter 01,LT8584IFE#PBF,LT8584IFE,flyback IC,Module16:FE16,1,8.155,tier 10,https://www.digikey.com/en/products/detail/analog-devices-inc/LT8584IFE-PBF/4488944
+C1,Converter 01,C1210C107M8PACTU,100u,100 uF 10 V 1210,Capacitor_SMD:C_1210_3225Metric,1,2.225,tier 10,https://www.digikey.com/en/products/detail/kemet/C1210C107M8PACTU/4918887
+C21,Converter 01,C0603C473K1RACTU,47n,47 nF 100 V 0603,Capacitor_SMD:C_0603_1608Metric,1,0.305,tier 10,https://www.digikey.com/en/products/detail/kemet/C0603C473K1RACTU/3522613
+T1,Converter 01,NA5743-ALD,NA5743-ALD,4 uH 1 to 4,Module16:NA5743,1,6.56,tier 1,https://www.coilcraft.com/en-us/products/transformers/power-transformers/power-converter-transformers/na5743/
+D1,Converter 01,ES1G,ES1G,400 V SMA output rectifier,Diode_SMD:D_SMA,1,0.323,tier 10,https://www.digikey.com/en/products/detail/onsemi/ES1G/1642647
+C41,Converter 01,C4532X7T2E105K250KE,1u 250V,1 uF 250 V X7T 1812,Capacitor_SMD:C_1812_4532Metric,1,1.236,budget,https://www.digikey.com/en/products/detail/tdk/C4532X7T2E105K250KE/3283754
+C301,Converter 01,C4532X7T2E105K250KE,1u 250V,1 uF 250 V X7T 1812,Capacitor_SMD:C_1812_4532Metric,1,1.236,budget,https://www.digikey.com/en/products/detail/tdk/C4532X7T2E105K250KE/3283754
+D21,Converter 01,ES1D-E3/61T,ES1D,SMA 200 V candidate only,Diode_SMD:D_SMA,1,0.306,tier 10,https://www.digikey.com/en/products/detail/vishay-general-semiconductor-diodes-division/ES1D-E3-61T/1091571
+R31,Converter 01,CRGH2512J680R,680 2W,680 ohm 2 W 2512,Resistor_SMD:R_2512_6332Metric,1,0.381,tier 10,https://www.digikey.com/en/products/detail/te-connectivity-passive-product/CRGH2512J680R/2386110
+C81,Converter 01,CL10E104KC8VPNC,100n 100V,100 nF 100 V 0603,Capacitor_SMD:C_0603_1608Metric,1,0.075,tier 10,https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL10E104KC8VPNC/20498486
+J11,Converter 01,B2P-VH,B2P-VH,2 ways 3.96 mm,Connector_JST:JST_VH_B2P-VH_1x02_P3.96mm_Vertical,1,0.134,budget,https://www.digikey.com/en/products/detail/jst-sales-america-inc/B2P-VH/926547
+D41,Converter 01,SMAJ5.0A,SMAJ5.0A,5 V 400 W transient,Diode_SMD:D_SMA,1,0.305,budget,https://www.digikey.com/en/products/detail/littelfuse-inc/SMAJ5.0A/762250
+TP1,Converter 01,PCB,DIN,Bare board feature,TestPoint:TestPoint_Pad_D1.0mm,1,0,budget,
+U2,Converter 02,LT8584IFE#PBF,LT8584IFE,flyback IC,Module16:FE16,1,8.155,tier 10,https://www.digikey.com/en/products/detail/analog-devices-inc/LT8584IFE-PBF/4488944
+C2,Converter 02,C1210C107M8PACTU,100u,100 uF 10 V 1210,Capacitor_SMD:C_1210_3225Metric,1,2.225,tier 10,https://www.digikey.com/en/products/detail/kemet/C1210C107M8PACTU/4918887
+C22,Converter 02,C0603C473K1RACTU,47n,47 nF 100 V 0603,Capacitor_SMD:C_0603_1608Metric,1,0.305,tier 10,https://www.digikey.com/en/products/detail/kemet/C0603C473K1RACTU/3522613
+T2,Converter 02,NA5743-ALD,NA5743-ALD,4 uH 1 to 4,Module16:NA5743,1,6.56,tier 1,https://www.coilcraft.com/en-us/products/transformers/power-transformers/power-converter-transformers/na5743/
+D2,Converter 02,ES1G,ES1G,400 V SMA output rectifier,Diode_SMD:D_SMA,1,0.323,tier 10,https://www.digikey.com/en/products/detail/onsemi/ES1G/1642647
+C42,Converter 02,C4532X7T2E105K250KE,1u 250V,1 uF 250 V X7T 1812,Capacitor_SMD:C_1812_4532Metric,1,1.236,budget,https://www.digikey.com/en/products/detail/tdk/C4532X7T2E105K250KE/3283754
+C302,Converter 02,C4532X7T2E105K250KE,1u 250V,1 uF 250 V X7T 1812,Capacitor_SMD:C_1812_4532Metric,1,1.236,budget,https://www.digikey.com/en/products/detail/tdk/C4532X7T2E105K250KE/3283754
+D22,Converter 02,ES1D-E3/61T,ES1D,SMA 200 V candidate only,Diode_SMD:D_SMA,1,0.306,tier 10,https://www.digikey.com/en/products/detail/vishay-general-semiconductor-diodes-division/ES1D-E3-61T/1091571
+R32,Converter 02,CRGH2512J680R,680 2W,680 ohm 2 W 2512,Resistor_SMD:R_2512_6332Metric,1,0.381,tier 10,https://www.digikey.com/en/products/detail/te-connectivity-passive-product/CRGH2512J680R/2386110
+C82,Converter 02,CL10E104KC8VPNC,100n 100V,100 nF 100 V 0603,Capacitor_SMD:C_0603_1608Metric,1,0.075,tier 10,https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL10E104KC8VPNC/20498486
+J12,Converter 02,B2P-VH,B2P-VH,2 ways 3.96 mm,Connector_JST:JST_VH_B2P-VH_1x02_P3.96mm_Vertical,1,0.134,budget,https://www.digikey.com/en/products/detail/jst-sales-america-inc/B2P-VH/926547
+D42,Converter 02,SMAJ5.0A,SMAJ5.0A,5 V 400 W transient,Diode_SMD:D_SMA,1,0.305,budget,https://www.digikey.com/en/products/detail/littelfuse-inc/SMAJ5.0A/762250
+TP2,Converter 02,PCB,DIN,Bare board feature,TestPoint:TestPoint_Pad_D1.0mm,1,0,budget,
+U3,Converter 03,LT8584IFE#PBF,LT8584IFE,flyback IC,Module16:FE16,1,8.155,tier 10,https://www.digikey.com/en/products/detail/analog-devices-inc/LT8584IFE-PBF/4488944
+C3,Converter 03,C1210C107M8PACTU,100u,100 uF 10 V 1210,Capacitor_SMD:C_1210_3225Metric,1,2.225,tier 10,https://www.digikey.com/en/products/detail/kemet/C1210C107M8PACTU/4918887
+C23,Converter 03,C0603C473K1RACTU,47n,47 nF 100 V 0603,Capacitor_SMD:C_0603_1608Metric,1,0.305,tier 10,https://www.digikey.com/en/products/detail/kemet/C0603C473K1RACTU/3522613
+T3,Converter 03,NA5743-ALD,NA5743-ALD,4 uH 1 to 4,Module16:NA5743,1,6.56,tier 1,https://www.coilcraft.com/en-us/products/transformers/power-transformers/power-converter-transformers/na5743/
+D3,Converter 03,ES1G,ES1G,400 V SMA output rectifier,Diode_SMD:D_SMA,1,0.323,tier 10,https://www.digikey.com/en/products/detail/onsemi/ES1G/1642647
+C43,Converter 03,C4532X7T2E105K250KE,1u 250V,1 uF 250 V X7T 1812,Capacitor_SMD:C_1812_4532Metric,1,1.236,budget,https://www.digikey.com/en/products/detail/tdk/C4532X7T2E105K250KE/3283754
+C303,Converter 03,C4532X7T2E105K250KE,1u 250V,1 uF 250 V X7T 1812,Capacitor_SMD:C_1812_4532Metric,1,1.236,budget,https://www.digikey.com/en/products/detail/tdk/C4532X7T2E105K250KE/3283754
+D23,Converter 03,ES1D-E3/61T,ES1D,SMA 200 V candidate only,Diode_SMD:D_SMA,1,0.306,tier 10,https://www.digikey.com/en/products/detail/vishay-general-semiconductor-diodes-division/ES1D-E3-61T/1091571
+R33,Converter 03,CRGH2512J680R,680 2W,680 ohm 2 W 2512,Resistor_SMD:R_2512_6332Metric,1,0.381,tier 10,https://www.digikey.com/en/products/detail/te-connectivity-passive-product/CRGH2512J680R/2386110
+C83,Converter 03,CL10E104KC8VPNC,100n 100V,100 nF 100 V 0603,Capacitor_SMD:C_0603_1608Metric,1,0.075,tier 10,https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL10E104KC8VPNC/20498486
+J13,Converter 03,B2P-VH,B2P-VH,2 ways 3.96 mm,Connector_JST:JST_VH_B2P-VH_1x02_P3.96mm_Vertical,1,0.134,budget,https://www.digikey.com/en/products/detail/jst-sales-america-inc/B2P-VH/926547
+D43,Converter 03,SMAJ5.0A,SMAJ5.0A,5 V 400 W transient,Diode_SMD:D_SMA,1,0.305,budget,https://www.digikey.com/en/products/detail/littelfuse-inc/SMAJ5.0A/762250
+TP3,Converter 03,PCB,DIN,Bare board feature,TestPoint:TestPoint_Pad_D1.0mm,1,0,budget,
+U4,Converter 04,LT8584IFE#PBF,LT8584IFE,flyback IC,Module16:FE16,1,8.155,tier 10,https://www.digikey.com/en/products/detail/analog-devices-inc/LT8584IFE-PBF/4488944
+C4,Converter 04,C1210C107M8PACTU,100u,100 uF 10 V 1210,Capacitor_SMD:C_1210_3225Metric,1,2.225,tier 10,https://www.digikey.com/en/products/detail/kemet/C1210C107M8PACTU/4918887
+C24,Converter 04,C0603C473K1RACTU,47n,47 nF 100 V 0603,Capacitor_SMD:C_0603_1608Metric,1,0.305,tier 10,https://www.digikey.com/en/products/detail/kemet/C0603C473K1RACTU/3522613
+T4,Converter 04,NA5743-ALD,NA5743-ALD,4 uH 1 to 4,Module16:NA5743,1,6.56,tier 1,https://www.coilcraft.com/en-us/products/transformers/power-transformers/power-converter-transformers/na5743/
+D4,Converter 04,ES1G,ES1G,400 V SMA output rectifier,Diode_SMD:D_SMA,1,0.323,tier 10,https://www.digikey.com/en/products/detail/onsemi/ES1G/1642647
+C44,Converter 04,C4532X7T2E105K250KE,1u 250V,1 uF 250 V X7T 1812,Capacitor_SMD:C_1812_4532Metric,1,1.236,budget,https://www.digikey.com/en/products/detail/tdk/C4532X7T2E105K250KE/3283754
+C304,Converter 04,C4532X7T2E105K250KE,1u 250V,1 uF 250 V X7T 1812,Capacitor_SMD:C_1812_4532Metric,1,1.236,budget,https://www.digikey.com/en/products/detail/tdk/C4532X7T2E105K250KE/3283754
+D24,Converter 04,ES1D-E3/61T,ES1D,SMA 200 V candidate only,Diode_SMD:D_SMA,1,0.306,tier 10,https://www.digikey.com/en/products/detail/vishay-general-semiconductor-diodes-division/ES1D-E3-61T/1091571
+R34,Converter 04,CRGH2512J680R,680 2W,680 ohm 2 W 2512,Resistor_SMD:R_2512_6332Metric,1,0.381,tier 10,https://www.digikey.com/en/products/detail/te-connectivity-passive-product/CRGH2512J680R/2386110
+C84,Converter 04,CL10E104KC8VPNC,100n 100V,100 nF 100 V 0603,Capacitor_SMD:C_0603_1608Metric,1,0.075,tier 10,https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL10E104KC8VPNC/20498486
+J14,Converter 04,B2P-VH,B2P-VH,2 ways 3.96 mm,Connector_JST:JST_VH_B2P-VH_1x02_P3.96mm_Vertical,1,0.134,budget,https://www.digikey.com/en/products/detail/jst-sales-america-inc/B2P-VH/926547
+D44,Converter 04,SMAJ5.0A,SMAJ5.0A,5 V 400 W transient,Diode_SMD:D_SMA,1,0.305,budget,https://www.digikey.com/en/products/detail/littelfuse-inc/SMAJ5.0A/762250
+TP4,Converter 04,PCB,DIN,Bare board feature,TestPoint:TestPoint_Pad_D1.0mm,1,0,budget,
+U5,Converter 05,LT8584IFE#PBF,LT8584IFE,flyback IC,Module16:FE16,1,8.155,tier 10,https://www.digikey.com/en/products/detail/analog-devices-inc/LT8584IFE-PBF/4488944
+C5,Converter 05,C1210C107M8PACTU,100u,100 uF 10 V 1210,Capacitor_SMD:C_1210_3225Metric,1,2.225,tier 10,https://www.digikey.com/en/products/detail/kemet/C1210C107M8PACTU/4918887
+C25,Converter 05,C0603C473K1RACTU,47n,47 nF 100 V 0603,Capacitor_SMD:C_0603_1608Metric,1,0.305,tier 10,https://www.digikey.com/en/products/detail/kemet/C0603C473K1RACTU/3522613
+T5,Converter 05,NA5743-ALD,NA5743-ALD,4 uH 1 to 4,Module16:NA5743,1,6.56,tier 1,https://www.coilcraft.com/en-us/products/transformers/power-transformers/power-converter-transformers/na5743/
+D5,Converter 05,ES1G,ES1G,400 V SMA output rectifier,Diode_SMD:D_SMA,1,0.323,tier 10,https://www.digikey.com/en/products/detail/onsemi/ES1G/1642647
+C45,Converter 05,C4532X7T2E105K250KE,1u 250V,1 uF 250 V X7T 1812,Capacitor_SMD:C_1812_4532Metric,1,1.236,budget,https://www.digikey.com/en/products/detail/tdk/C4532X7T2E105K250KE/3283754
+C305,Converter 05,C4532X7T2E105K250KE,1u 250V,1 uF 250 V X7T 1812,Capacitor_SMD:C_1812_4532Metric,1,1.236,budget,https://www.digikey.com/en/products/detail/tdk/C4532X7T2E105K250KE/3283754
+D25,Converter 05,ES1D-E3/61T,ES1D,SMA 200 V candidate only,Diode_SMD:D_SMA,1,0.306,tier 10,https://www.digikey.com/en/products/detail/vishay-general-semiconductor-diodes-division/ES1D-E3-61T/1091571
+R35,Converter 05,CRGH2512J680R,680 2W,680 ohm 2 W 2512,Resistor_SMD:R_2512_6332Metric,1,0.381,tier 10,https://www.digikey.com/en/products/detail/te-connectivity-passive-product/CRGH2512J680R/2386110
+C85,Converter 05,CL10E104KC8VPNC,100n 100V,100 nF 100 V 0603,Capacitor_SMD:C_0603_1608Metric,1,0.075,tier 10,https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL10E104KC8VPNC/20498486
+J15,Converter 05,B2P-VH,B2P-VH,2 ways 3.96 mm,Connector_JST:JST_VH_B2P-VH_1x02_P3.96mm_Vertical,1,0.134,budget,https://www.digikey.com/en/products/detail/jst-sales-america-inc/B2P-VH/926547
+D45,Converter 05,SMAJ5.0A,SMAJ5.0A,5 V 400 W transient,Diode_SMD:D_SMA,1,0.305,budget,https://www.digikey.com/en/products/detail/littelfuse-inc/SMAJ5.0A/762250
+TP5,Converter 05,PCB,DIN,Bare board feature,TestPoint:TestPoint_Pad_D1.0mm,1,0,budget,
+U6,Converter 06,LT8584IFE#PBF,LT8584IFE,flyback IC,Module16:FE16,1,8.155,tier 10,https://www.digikey.com/en/products/detail/analog-devices-inc/LT8584IFE-PBF/4488944
+C6,Converter 06,C1210C107M8PACTU,100u,100 uF 10 V 1210,Capacitor_SMD:C_1210_3225Metric,1,2.225,tier 10,https://www.digikey.com/en/products/detail/kemet/C1210C107M8PACTU/4918887
+C26,Converter 06,C0603C473K1RACTU,47n,47 nF 100 V 0603,Capacitor_SMD:C_0603_1608Metric,1,0.305,tier 10,https://www.digikey.com/en/products/detail/kemet/C0603C473K1RACTU/3522613
+T6,Converter 06,NA5743-ALD,NA5743-ALD,4 uH 1 to 4,Module16:NA5743,1,6.56,tier 1,https://www.coilcraft.com/en-us/products/transformers/power-transformers/power-converter-transformers/na5743/
+D6,Converter 06,ES1G,ES1G,400 V SMA output rectifier,Diode_SMD:D_SMA,1,0.323,tier 10,https://www.digikey.com/en/products/detail/onsemi/ES1G/1642647
+C46,Converter 06,C4532X7T2E105K250KE,1u 250V,1 uF 250 V X7T 1812,Capacitor_SMD:C_1812_4532Metric,1,1.236,budget,https://www.digikey.com/en/products/detail/tdk/C4532X7T2E105K250KE/3283754
+C306,Converter 06,C4532X7T2E105K250KE,1u 250V,1 uF 250 V X7T 1812,Capacitor_SMD:C_1812_4532Metric,1,1.236,budget,https://www.digikey.com/en/products/detail/tdk/C4532X7T2E105K250KE/3283754
+D26,Converter 06,ES1D-E3/61T,ES1D,SMA 200 V candidate only,Diode_SMD:D_SMA,1,0.306,tier 10,https://www.digikey.com/en/products/detail/vishay-general-semiconductor-diodes-division/ES1D-E3-61T/1091571
+R36,Converter 06,CRGH2512J680R,680 2W,680 ohm 2 W 2512,Resistor_SMD:R_2512_6332Metric,1,0.381,tier 10,https://www.digikey.com/en/products/detail/te-connectivity-passive-product/CRGH2512J680R/2386110
+C86,Converter 06,CL10E104KC8VPNC,100n 100V,100 nF 100 V 0603,Capacitor_SMD:C_0603_1608Metric,1,0.075,tier 10,https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL10E104KC8VPNC/20498486
+J16,Converter 06,B2P-VH,B2P-VH,2 ways 3.96 mm,Connector_JST:JST_VH_B2P-VH_1x02_P3.96mm_Vertical,1,0.134,budget,https://www.digikey.com/en/products/detail/jst-sales-america-inc/B2P-VH/926547
+D46,Converter 06,SMAJ5.0A,SMAJ5.0A,5 V 400 W transient,Diode_SMD:D_SMA,1,0.305,budget,https://www.digikey.com/en/products/detail/littelfuse-inc/SMAJ5.0A/762250
+TP6,Converter 06,PCB,DIN,Bare board feature,TestPoint:TestPoint_Pad_D1.0mm,1,0,budget,
+U7,Converter 07,LT8584IFE#PBF,LT8584IFE,flyback IC,Module16:FE16,1,8.155,tier 10,https://www.digikey.com/en/products/detail/analog-devices-inc/LT8584IFE-PBF/4488944
+C7,Converter 07,C1210C107M8PACTU,100u,100 uF 10 V 1210,Capacitor_SMD:C_1210_3225Metric,1,2.225,tier 10,https://www.digikey.com/en/products/detail/kemet/C1210C107M8PACTU/4918887
+C27,Converter 07,C0603C473K1RACTU,47n,47 nF 100 V 0603,Capacitor_SMD:C_0603_1608Metric,1,0.305,tier 10,https://www.digikey.com/en/products/detail/kemet/C0603C473K1RACTU/3522613
+T7,Converter 07,NA5743-ALD,NA5743-ALD,4 uH 1 to 4,Module16:NA5743,1,6.56,tier 1,https://www.coilcraft.com/en-us/products/transformers/power-transformers/power-converter-transformers/na5743/
+D7,Converter 07,ES1G,ES1G,400 V SMA output rectifier,Diode_SMD:D_SMA,1,0.323,tier 10,https://www.digikey.com/en/products/detail/onsemi/ES1G/1642647
+C47,Converter 07,C4532X7T2E105K250KE,1u 250V,1 uF 250 V X7T 1812,Capacitor_SMD:C_1812_4532Metric,1,1.236,budget,https://www.digikey.com/en/products/detail/tdk/C4532X7T2E105K250KE/3283754
+C307,Converter 07,C4532X7T2E105K250KE,1u 250V,1 uF 250 V X7T 1812,Capacitor_SMD:C_1812_4532Metric,1,1.236,budget,https://www.digikey.com/en/products/detail/tdk/C4532X7T2E105K250KE/3283754
+D27,Converter 07,ES1D-E3/61T,ES1D,SMA 200 V candidate only,Diode_SMD:D_SMA,1,0.306,tier 10,https://www.digikey.com/en/products/detail/vishay-general-semiconductor-diodes-division/ES1D-E3-61T/1091571
+R37,Converter 07,CRGH2512J680R,680 2W,680 ohm 2 W 2512,Resistor_SMD:R_2512_6332Metric,1,0.381,tier 10,https://www.digikey.com/en/products/detail/te-connectivity-passive-product/CRGH2512J680R/2386110
+C87,Converter 07,CL10E104KC8VPNC,100n 100V,100 nF 100 V 0603,Capacitor_SMD:C_0603_1608Metric,1,0.075,tier 10,https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL10E104KC8VPNC/20498486
+J17,Converter 07,B2P-VH,B2P-VH,2 ways 3.96 mm,Connector_JST:JST_VH_B2P-VH_1x02_P3.96mm_Vertical,1,0.134,budget,https://www.digikey.com/en/products/detail/jst-sales-america-inc/B2P-VH/926547
+D47,Converter 07,SMAJ5.0A,SMAJ5.0A,5 V 400 W transient,Diode_SMD:D_SMA,1,0.305,budget,https://www.digikey.com/en/products/detail/littelfuse-inc/SMAJ5.0A/762250
+TP7,Converter 07,PCB,DIN,Bare board feature,TestPoint:TestPoint_Pad_D1.0mm,1,0,budget,
+U8,Converter 08,LT8584IFE#PBF,LT8584IFE,flyback IC,Module16:FE16,1,8.155,tier 10,https://www.digikey.com/en/products/detail/analog-devices-inc/LT8584IFE-PBF/4488944
+C8,Converter 08,C1210C107M8PACTU,100u,100 uF 10 V 1210,Capacitor_SMD:C_1210_3225Metric,1,2.225,tier 10,https://www.digikey.com/en/products/detail/kemet/C1210C107M8PACTU/4918887
+C28,Converter 08,C0603C473K1RACTU,47n,47 nF 100 V 0603,Capacitor_SMD:C_0603_1608Metric,1,0.305,tier 10,https://www.digikey.com/en/products/detail/kemet/C0603C473K1RACTU/3522613
+T8,Converter 08,NA5743-ALD,NA5743-ALD,4 uH 1 to 4,Module16:NA5743,1,6.56,tier 1,https://www.coilcraft.com/en-us/products/transformers/power-transformers/power-converter-transformers/na5743/
+D8,Converter 08,ES1G,ES1G,400 V SMA output rectifier,Diode_SMD:D_SMA,1,0.323,tier 10,https://www.digikey.com/en/products/detail/onsemi/ES1G/1642647
+C48,Converter 08,C4532X7T2E105K250KE,1u 250V,1 uF 250 V X7T 1812,Capacitor_SMD:C_1812_4532Metric,1,1.236,budget,https://www.digikey.com/en/products/detail/tdk/C4532X7T2E105K250KE/3283754
+C308,Converter 08,C4532X7T2E105K250KE,1u 250V,1 uF 250 V X7T 1812,Capacitor_SMD:C_1812_4532Metric,1,1.236,budget,https://www.digikey.com/en/products/detail/tdk/C4532X7T2E105K250KE/3283754
+D28,Converter 08,ES1D-E3/61T,ES1D,SMA 200 V candidate only,Diode_SMD:D_SMA,1,0.306,tier 10,https://www.digikey.com/en/products/detail/vishay-general-semiconductor-diodes-division/ES1D-E3-61T/1091571
+R38,Converter 08,CRGH2512J680R,680 2W,680 ohm 2 W 2512,Resistor_SMD:R_2512_6332Metric,1,0.381,tier 10,https://www.digikey.com/en/products/detail/te-connectivity-passive-product/CRGH2512J680R/2386110
+C88,Converter 08,CL10E104KC8VPNC,100n 100V,100 nF 100 V 0603,Capacitor_SMD:C_0603_1608Metric,1,0.075,tier 10,https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL10E104KC8VPNC/20498486
+J18,Converter 08,B2P-VH,B2P-VH,2 ways 3.96 mm,Connector_JST:JST_VH_B2P-VH_1x02_P3.96mm_Vertical,1,0.134,budget,https://www.digikey.com/en/products/detail/jst-sales-america-inc/B2P-VH/926547
+D48,Converter 08,SMAJ5.0A,SMAJ5.0A,5 V 400 W transient,Diode_SMD:D_SMA,1,0.305,budget,https://www.digikey.com/en/products/detail/littelfuse-inc/SMAJ5.0A/762250
+TP8,Converter 08,PCB,DIN,Bare board feature,TestPoint:TestPoint_Pad_D1.0mm,1,0,budget,
+U9,Converter 09,LT8584IFE#PBF,LT8584IFE,flyback IC,Module16:FE16,1,8.155,tier 10,https://www.digikey.com/en/products/detail/analog-devices-inc/LT8584IFE-PBF/4488944
+C9,Converter 09,C1210C107M8PACTU,100u,100 uF 10 V 1210,Capacitor_SMD:C_1210_3225Metric,1,2.225,tier 10,https://www.digikey.com/en/products/detail/kemet/C1210C107M8PACTU/4918887
+C29,Converter 09,C0603C473K1RACTU,47n,47 nF 100 V 0603,Capacitor_SMD:C_0603_1608Metric,1,0.305,tier 10,https://www.digikey.com/en/products/detail/kemet/C0603C473K1RACTU/3522613
+T9,Converter 09,NA5743-ALD,NA5743-ALD,4 uH 1 to 4,Module16:NA5743,1,6.56,tier 1,https://www.coilcraft.com/en-us/products/transformers/power-transformers/power-converter-transformers/na5743/
+D9,Converter 09,ES1G,ES1G,400 V SMA output rectifier,Diode_SMD:D_SMA,1,0.323,tier 10,https://www.digikey.com/en/products/detail/onsemi/ES1G/1642647
+C49,Converter 09,C4532X7T2E105K250KE,1u 250V,1 uF 250 V X7T 1812,Capacitor_SMD:C_1812_4532Metric,1,1.236,budget,https://www.digikey.com/en/products/detail/tdk/C4532X7T2E105K250KE/3283754
+C309,Converter 09,C4532X7T2E105K250KE,1u 250V,1 uF 250 V X7T 1812,Capacitor_SMD:C_1812_4532Metric,1,1.236,budget,https://www.digikey.com/en/products/detail/tdk/C4532X7T2E105K250KE/3283754
+D29,Converter 09,ES1D-E3/61T,ES1D,SMA 200 V candidate only,Diode_SMD:D_SMA,1,0.306,tier 10,https://www.digikey.com/en/products/detail/vishay-general-semiconductor-diodes-division/ES1D-E3-61T/1091571
+R39,Converter 09,CRGH2512J680R,680 2W,680 ohm 2 W 2512,Resistor_SMD:R_2512_6332Metric,1,0.381,tier 10,https://www.digikey.com/en/products/detail/te-connectivity-passive-product/CRGH2512J680R/2386110
+C89,Converter 09,CL10E104KC8VPNC,100n 100V,100 nF 100 V 0603,Capacitor_SMD:C_0603_1608Metric,1,0.075,tier 10,https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL10E104KC8VPNC/20498486
+J19,Converter 09,B2P-VH,B2P-VH,2 ways 3.96 mm,Connector_JST:JST_VH_B2P-VH_1x02_P3.96mm_Vertical,1,0.134,budget,https://www.digikey.com/en/products/detail/jst-sales-america-inc/B2P-VH/926547
+D49,Converter 09,SMAJ5.0A,SMAJ5.0A,5 V 400 W transient,Diode_SMD:D_SMA,1,0.305,budget,https://www.digikey.com/en/products/detail/littelfuse-inc/SMAJ5.0A/762250
+TP9,Converter 09,PCB,DIN,Bare board feature,TestPoint:TestPoint_Pad_D1.0mm,1,0,budget,
+U10,Converter 10,LT8584IFE#PBF,LT8584IFE,flyback IC,Module16:FE16,1,8.155,tier 10,https://www.digikey.com/en/products/detail/analog-devices-inc/LT8584IFE-PBF/4488944
+C10,Converter 10,C1210C107M8PACTU,100u,100 uF 10 V 1210,Capacitor_SMD:C_1210_3225Metric,1,2.225,tier 10,https://www.digikey.com/en/products/detail/kemet/C1210C107M8PACTU/4918887
+C30,Converter 10,C0603C473K1RACTU,47n,47 nF 100 V 0603,Capacitor_SMD:C_0603_1608Metric,1,0.305,tier 10,https://www.digikey.com/en/products/detail/kemet/C0603C473K1RACTU/3522613
+T10,Converter 10,NA5743-ALD,NA5743-ALD,4 uH 1 to 4,Module16:NA5743,1,6.56,tier 1,https://www.coilcraft.com/en-us/products/transformers/power-transformers/power-converter-transformers/na5743/
+D10,Converter 10,ES1G,ES1G,400 V SMA output rectifier,Diode_SMD:D_SMA,1,0.323,tier 10,https://www.digikey.com/en/products/detail/onsemi/ES1G/1642647
+C50,Converter 10,C4532X7T2E105K250KE,1u 250V,1 uF 250 V X7T 1812,Capacitor_SMD:C_1812_4532Metric,1,1.236,budget,https://www.digikey.com/en/products/detail/tdk/C4532X7T2E105K250KE/3283754
+C310,Converter 10,C4532X7T2E105K250KE,1u 250V,1 uF 250 V X7T 1812,Capacitor_SMD:C_1812_4532Metric,1,1.236,budget,https://www.digikey.com/en/products/detail/tdk/C4532X7T2E105K250KE/3283754
+D30,Converter 10,ES1D-E3/61T,ES1D,SMA 200 V candidate only,Diode_SMD:D_SMA,1,0.306,tier 10,https://www.digikey.com/en/products/detail/vishay-general-semiconductor-diodes-division/ES1D-E3-61T/1091571
+R40,Converter 10,CRGH2512J680R,680 2W,680 ohm 2 W 2512,Resistor_SMD:R_2512_6332Metric,1,0.381,tier 10,https://www.digikey.com/en/products/detail/te-connectivity-passive-product/CRGH2512J680R/2386110
+C90,Converter 10,CL10E104KC8VPNC,100n 100V,100 nF 100 V 0603,Capacitor_SMD:C_0603_1608Metric,1,0.075,tier 10,https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL10E104KC8VPNC/20498486
+J20,Converter 10,B2P-VH,B2P-VH,2 ways 3.96 mm,Connector_JST:JST_VH_B2P-VH_1x02_P3.96mm_Vertical,1,0.134,budget,https://www.digikey.com/en/products/detail/jst-sales-america-inc/B2P-VH/926547
+D50,Converter 10,SMAJ5.0A,SMAJ5.0A,5 V 400 W transient,Diode_SMD:D_SMA,1,0.305,budget,https://www.digikey.com/en/products/detail/littelfuse-inc/SMAJ5.0A/762250
+TP10,Converter 10,PCB,DIN,Bare board feature,TestPoint:TestPoint_Pad_D1.0mm,1,0,budget,
+U11,Converter 11,LT8584IFE#PBF,LT8584IFE,flyback IC,Module16:FE16,1,8.155,tier 10,https://www.digikey.com/en/products/detail/analog-devices-inc/LT8584IFE-PBF/4488944
+C11,Converter 11,C1210C107M8PACTU,100u,100 uF 10 V 1210,Capacitor_SMD:C_1210_3225Metric,1,2.225,tier 10,https://www.digikey.com/en/products/detail/kemet/C1210C107M8PACTU/4918887
+C31,Converter 11,C0603C473K1RACTU,47n,47 nF 100 V 0603,Capacitor_SMD:C_0603_1608Metric,1,0.305,tier 10,https://www.digikey.com/en/products/detail/kemet/C0603C473K1RACTU/3522613
+T11,Converter 11,NA5743-ALD,NA5743-ALD,4 uH 1 to 4,Module16:NA5743,1,6.56,tier 1,https://www.coilcraft.com/en-us/products/transformers/power-transformers/power-converter-transformers/na5743/
+D11,Converter 11,ES1G,ES1G,400 V SMA output rectifier,Diode_SMD:D_SMA,1,0.323,tier 10,https://www.digikey.com/en/products/detail/onsemi/ES1G/1642647
+C51,Converter 11,C4532X7T2E105K250KE,1u 250V,1 uF 250 V X7T 1812,Capacitor_SMD:C_1812_4532Metric,1,1.236,budget,https://www.digikey.com/en/products/detail/tdk/C4532X7T2E105K250KE/3283754
+C311,Converter 11,C4532X7T2E105K250KE,1u 250V,1 uF 250 V X7T 1812,Capacitor_SMD:C_1812_4532Metric,1,1.236,budget,https://www.digikey.com/en/products/detail/tdk/C4532X7T2E105K250KE/3283754
+D31,Converter 11,ES1D-E3/61T,ES1D,SMA 200 V candidate only,Diode_SMD:D_SMA,1,0.306,tier 10,https://www.digikey.com/en/products/detail/vishay-general-semiconductor-diodes-division/ES1D-E3-61T/1091571
+R41,Converter 11,CRGH2512J680R,680 2W,680 ohm 2 W 2512,Resistor_SMD:R_2512_6332Metric,1,0.381,tier 10,https://www.digikey.com/en/products/detail/te-connectivity-passive-product/CRGH2512J680R/2386110
+C91,Converter 11,CL10E104KC8VPNC,100n 100V,100 nF 100 V 0603,Capacitor_SMD:C_0603_1608Metric,1,0.075,tier 10,https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL10E104KC8VPNC/20498486
+J21,Converter 11,B2P-VH,B2P-VH,2 ways 3.96 mm,Connector_JST:JST_VH_B2P-VH_1x02_P3.96mm_Vertical,1,0.134,budget,https://www.digikey.com/en/products/detail/jst-sales-america-inc/B2P-VH/926547
+D51,Converter 11,SMAJ5.0A,SMAJ5.0A,5 V 400 W transient,Diode_SMD:D_SMA,1,0.305,budget,https://www.digikey.com/en/products/detail/littelfuse-inc/SMAJ5.0A/762250
+TP11,Converter 11,PCB,DIN,Bare board feature,TestPoint:TestPoint_Pad_D1.0mm,1,0,budget,
+U12,Converter 12,LT8584IFE#PBF,LT8584IFE,flyback IC,Module16:FE16,1,8.155,tier 10,https://www.digikey.com/en/products/detail/analog-devices-inc/LT8584IFE-PBF/4488944
+C12,Converter 12,C1210C107M8PACTU,100u,100 uF 10 V 1210,Capacitor_SMD:C_1210_3225Metric,1,2.225,tier 10,https://www.digikey.com/en/products/detail/kemet/C1210C107M8PACTU/4918887
+C32,Converter 12,C0603C473K1RACTU,47n,47 nF 100 V 0603,Capacitor_SMD:C_0603_1608Metric,1,0.305,tier 10,https://www.digikey.com/en/products/detail/kemet/C0603C473K1RACTU/3522613
+T12,Converter 12,NA5743-ALD,NA5743-ALD,4 uH 1 to 4,Module16:NA5743,1,6.56,tier 1,https://www.coilcraft.com/en-us/products/transformers/power-transformers/power-converter-transformers/na5743/
+D12,Converter 12,ES1G,ES1G,400 V SMA output rectifier,Diode_SMD:D_SMA,1,0.323,tier 10,https://www.digikey.com/en/products/detail/onsemi/ES1G/1642647
+C52,Converter 12,C4532X7T2E105K250KE,1u 250V,1 uF 250 V X7T 1812,Capacitor_SMD:C_1812_4532Metric,1,1.236,budget,https://www.digikey.com/en/products/detail/tdk/C4532X7T2E105K250KE/3283754
+C312,Converter 12,C4532X7T2E105K250KE,1u 250V,1 uF 250 V X7T 1812,Capacitor_SMD:C_1812_4532Metric,1,1.236,budget,https://www.digikey.com/en/products/detail/tdk/C4532X7T2E105K250KE/3283754
+D32,Converter 12,ES1D-E3/61T,ES1D,SMA 200 V candidate only,Diode_SMD:D_SMA,1,0.306,tier 10,https://www.digikey.com/en/products/detail/vishay-general-semiconductor-diodes-division/ES1D-E3-61T/1091571
+R42,Converter 12,CRGH2512J680R,680 2W,680 ohm 2 W 2512,Resistor_SMD:R_2512_6332Metric,1,0.381,tier 10,https://www.digikey.com/en/products/detail/te-connectivity-passive-product/CRGH2512J680R/2386110
+C92,Converter 12,CL10E104KC8VPNC,100n 100V,100 nF 100 V 0603,Capacitor_SMD:C_0603_1608Metric,1,0.075,tier 10,https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL10E104KC8VPNC/20498486
+J22,Converter 12,B2P-VH,B2P-VH,2 ways 3.96 mm,Connector_JST:JST_VH_B2P-VH_1x02_P3.96mm_Vertical,1,0.134,budget,https://www.digikey.com/en/products/detail/jst-sales-america-inc/B2P-VH/926547
+D52,Converter 12,SMAJ5.0A,SMAJ5.0A,5 V 400 W transient,Diode_SMD:D_SMA,1,0.305,budget,https://www.digikey.com/en/products/detail/littelfuse-inc/SMAJ5.0A/762250
+TP12,Converter 12,PCB,DIN,Bare board feature,TestPoint:TestPoint_Pad_D1.0mm,1,0,budget,
+U13,Converter 13,LT8584IFE#PBF,LT8584IFE,flyback IC,Module16:FE16,1,8.155,tier 10,https://www.digikey.com/en/products/detail/analog-devices-inc/LT8584IFE-PBF/4488944
+C13,Converter 13,C1210C107M8PACTU,100u,100 uF 10 V 1210,Capacitor_SMD:C_1210_3225Metric,1,2.225,tier 10,https://www.digikey.com/en/products/detail/kemet/C1210C107M8PACTU/4918887
+C33,Converter 13,C0603C473K1RACTU,47n,47 nF 100 V 0603,Capacitor_SMD:C_0603_1608Metric,1,0.305,tier 10,https://www.digikey.com/en/products/detail/kemet/C0603C473K1RACTU/3522613
+T13,Converter 13,NA5743-ALD,NA5743-ALD,4 uH 1 to 4,Module16:NA5743,1,6.56,tier 1,https://www.coilcraft.com/en-us/products/transformers/power-transformers/power-converter-transformers/na5743/
+D13,Converter 13,ES1G,ES1G,400 V SMA output rectifier,Diode_SMD:D_SMA,1,0.323,tier 10,https://www.digikey.com/en/products/detail/onsemi/ES1G/1642647
+C53,Converter 13,C4532X7T2E105K250KE,1u 250V,1 uF 250 V X7T 1812,Capacitor_SMD:C_1812_4532Metric,1,1.236,budget,https://www.digikey.com/en/products/detail/tdk/C4532X7T2E105K250KE/3283754
+C313,Converter 13,C4532X7T2E105K250KE,1u 250V,1 uF 250 V X7T 1812,Capacitor_SMD:C_1812_4532Metric,1,1.236,budget,https://www.digikey.com/en/products/detail/tdk/C4532X7T2E105K250KE/3283754
+D33,Converter 13,ES1D-E3/61T,ES1D,SMA 200 V candidate only,Diode_SMD:D_SMA,1,0.306,tier 10,https://www.digikey.com/en/products/detail/vishay-general-semiconductor-diodes-division/ES1D-E3-61T/1091571
+R43,Converter 13,CRGH2512J680R,680 2W,680 ohm 2 W 2512,Resistor_SMD:R_2512_6332Metric,1,0.381,tier 10,https://www.digikey.com/en/products/detail/te-connectivity-passive-product/CRGH2512J680R/2386110
+C93,Converter 13,CL10E104KC8VPNC,100n 100V,100 nF 100 V 0603,Capacitor_SMD:C_0603_1608Metric,1,0.075,tier 10,https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL10E104KC8VPNC/20498486
+J23,Converter 13,B2P-VH,B2P-VH,2 ways 3.96 mm,Connector_JST:JST_VH_B2P-VH_1x02_P3.96mm_Vertical,1,0.134,budget,https://www.digikey.com/en/products/detail/jst-sales-america-inc/B2P-VH/926547
+D53,Converter 13,SMAJ5.0A,SMAJ5.0A,5 V 400 W transient,Diode_SMD:D_SMA,1,0.305,budget,https://www.digikey.com/en/products/detail/littelfuse-inc/SMAJ5.0A/762250
+TP13,Converter 13,PCB,DIN,Bare board feature,TestPoint:TestPoint_Pad_D1.0mm,1,0,budget,
+U14,Converter 14,LT8584IFE#PBF,LT8584IFE,flyback IC,Module16:FE16,1,8.155,tier 10,https://www.digikey.com/en/products/detail/analog-devices-inc/LT8584IFE-PBF/4488944
+C14,Converter 14,C1210C107M8PACTU,100u,100 uF 10 V 1210,Capacitor_SMD:C_1210_3225Metric,1,2.225,tier 10,https://www.digikey.com/en/products/detail/kemet/C1210C107M8PACTU/4918887
+C34,Converter 14,C0603C473K1RACTU,47n,47 nF 100 V 0603,Capacitor_SMD:C_0603_1608Metric,1,0.305,tier 10,https://www.digikey.com/en/products/detail/kemet/C0603C473K1RACTU/3522613
+T14,Converter 14,NA5743-ALD,NA5743-ALD,4 uH 1 to 4,Module16:NA5743,1,6.56,tier 1,https://www.coilcraft.com/en-us/products/transformers/power-transformers/power-converter-transformers/na5743/
+D14,Converter 14,ES1G,ES1G,400 V SMA output rectifier,Diode_SMD:D_SMA,1,0.323,tier 10,https://www.digikey.com/en/products/detail/onsemi/ES1G/1642647
+C54,Converter 14,C4532X7T2E105K250KE,1u 250V,1 uF 250 V X7T 1812,Capacitor_SMD:C_1812_4532Metric,1,1.236,budget,https://www.digikey.com/en/products/detail/tdk/C4532X7T2E105K250KE/3283754
+C314,Converter 14,C4532X7T2E105K250KE,1u 250V,1 uF 250 V X7T 1812,Capacitor_SMD:C_1812_4532Metric,1,1.236,budget,https://www.digikey.com/en/products/detail/tdk/C4532X7T2E105K250KE/3283754
+D34,Converter 14,ES1D-E3/61T,ES1D,SMA 200 V candidate only,Diode_SMD:D_SMA,1,0.306,tier 10,https://www.digikey.com/en/products/detail/vishay-general-semiconductor-diodes-division/ES1D-E3-61T/1091571
+R44,Converter 14,CRGH2512J680R,680 2W,680 ohm 2 W 2512,Resistor_SMD:R_2512_6332Metric,1,0.381,tier 10,https://www.digikey.com/en/products/detail/te-connectivity-passive-product/CRGH2512J680R/2386110
+C94,Converter 14,CL10E104KC8VPNC,100n 100V,100 nF 100 V 0603,Capacitor_SMD:C_0603_1608Metric,1,0.075,tier 10,https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL10E104KC8VPNC/20498486
+J24,Converter 14,B2P-VH,B2P-VH,2 ways 3.96 mm,Connector_JST:JST_VH_B2P-VH_1x02_P3.96mm_Vertical,1,0.134,budget,https://www.digikey.com/en/products/detail/jst-sales-america-inc/B2P-VH/926547
+D54,Converter 14,SMAJ5.0A,SMAJ5.0A,5 V 400 W transient,Diode_SMD:D_SMA,1,0.305,budget,https://www.digikey.com/en/products/detail/littelfuse-inc/SMAJ5.0A/762250
+TP14,Converter 14,PCB,DIN,Bare board feature,TestPoint:TestPoint_Pad_D1.0mm,1,0,budget,
+U15,Converter 15,LT8584IFE#PBF,LT8584IFE,flyback IC,Module16:FE16,1,8.155,tier 10,https://www.digikey.com/en/products/detail/analog-devices-inc/LT8584IFE-PBF/4488944
+C15,Converter 15,C1210C107M8PACTU,100u,100 uF 10 V 1210,Capacitor_SMD:C_1210_3225Metric,1,2.225,tier 10,https://www.digikey.com/en/products/detail/kemet/C1210C107M8PACTU/4918887
+C35,Converter 15,C0603C473K1RACTU,47n,47 nF 100 V 0603,Capacitor_SMD:C_0603_1608Metric,1,0.305,tier 10,https://www.digikey.com/en/products/detail/kemet/C0603C473K1RACTU/3522613
+T15,Converter 15,NA5743-ALD,NA5743-ALD,4 uH 1 to 4,Module16:NA5743,1,6.56,tier 1,https://www.coilcraft.com/en-us/products/transformers/power-transformers/power-converter-transformers/na5743/
+D15,Converter 15,ES1G,ES1G,400 V SMA output rectifier,Diode_SMD:D_SMA,1,0.323,tier 10,https://www.digikey.com/en/products/detail/onsemi/ES1G/1642647
+C55,Converter 15,C4532X7T2E105K250KE,1u 250V,1 uF 250 V X7T 1812,Capacitor_SMD:C_1812_4532Metric,1,1.236,budget,https://www.digikey.com/en/products/detail/tdk/C4532X7T2E105K250KE/3283754
+C315,Converter 15,C4532X7T2E105K250KE,1u 250V,1 uF 250 V X7T 1812,Capacitor_SMD:C_1812_4532Metric,1,1.236,budget,https://www.digikey.com/en/products/detail/tdk/C4532X7T2E105K250KE/3283754
+D35,Converter 15,ES1D-E3/61T,ES1D,SMA 200 V candidate only,Diode_SMD:D_SMA,1,0.306,tier 10,https://www.digikey.com/en/products/detail/vishay-general-semiconductor-diodes-division/ES1D-E3-61T/1091571
+R45,Converter 15,CRGH2512J680R,680 2W,680 ohm 2 W 2512,Resistor_SMD:R_2512_6332Metric,1,0.381,tier 10,https://www.digikey.com/en/products/detail/te-connectivity-passive-product/CRGH2512J680R/2386110
+C95,Converter 15,CL10E104KC8VPNC,100n 100V,100 nF 100 V 0603,Capacitor_SMD:C_0603_1608Metric,1,0.075,tier 10,https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL10E104KC8VPNC/20498486
+J25,Converter 15,B2P-VH,B2P-VH,2 ways 3.96 mm,Connector_JST:JST_VH_B2P-VH_1x02_P3.96mm_Vertical,1,0.134,budget,https://www.digikey.com/en/products/detail/jst-sales-america-inc/B2P-VH/926547
+D55,Converter 15,SMAJ5.0A,SMAJ5.0A,5 V 400 W transient,Diode_SMD:D_SMA,1,0.305,budget,https://www.digikey.com/en/products/detail/littelfuse-inc/SMAJ5.0A/762250
+TP15,Converter 15,PCB,DIN,Bare board feature,TestPoint:TestPoint_Pad_D1.0mm,1,0,budget,
+U16,Converter 16,LT8584IFE#PBF,LT8584IFE,flyback IC,Module16:FE16,1,8.155,tier 10,https://www.digikey.com/en/products/detail/analog-devices-inc/LT8584IFE-PBF/4488944
+C16,Converter 16,C1210C107M8PACTU,100u,100 uF 10 V 1210,Capacitor_SMD:C_1210_3225Metric,1,2.225,tier 10,https://www.digikey.com/en/products/detail/kemet/C1210C107M8PACTU/4918887
+C36,Converter 16,C0603C473K1RACTU,47n,47 nF 100 V 0603,Capacitor_SMD:C_0603_1608Metric,1,0.305,tier 10,https://www.digikey.com/en/products/detail/kemet/C0603C473K1RACTU/3522613
+T16,Converter 16,NA5743-ALD,NA5743-ALD,4 uH 1 to 4,Module16:NA5743,1,6.56,tier 1,https://www.coilcraft.com/en-us/products/transformers/power-transformers/power-converter-transformers/na5743/
+D16,Converter 16,ES1G,ES1G,400 V SMA output rectifier,Diode_SMD:D_SMA,1,0.323,tier 10,https://www.digikey.com/en/products/detail/onsemi/ES1G/1642647
+C56,Converter 16,C4532X7T2E105K250KE,1u 250V,1 uF 250 V X7T 1812,Capacitor_SMD:C_1812_4532Metric,1,1.236,budget,https://www.digikey.com/en/products/detail/tdk/C4532X7T2E105K250KE/3283754
+C316,Converter 16,C4532X7T2E105K250KE,1u 250V,1 uF 250 V X7T 1812,Capacitor_SMD:C_1812_4532Metric,1,1.236,budget,https://www.digikey.com/en/products/detail/tdk/C4532X7T2E105K250KE/3283754
+D36,Converter 16,ES1D-E3/61T,ES1D,SMA 200 V candidate only,Diode_SMD:D_SMA,1,0.306,tier 10,https://www.digikey.com/en/products/detail/vishay-general-semiconductor-diodes-division/ES1D-E3-61T/1091571
+R46,Converter 16,CRGH2512J680R,680 2W,680 ohm 2 W 2512,Resistor_SMD:R_2512_6332Metric,1,0.381,tier 10,https://www.digikey.com/en/products/detail/te-connectivity-passive-product/CRGH2512J680R/2386110
+C96,Converter 16,CL10E104KC8VPNC,100n 100V,100 nF 100 V 0603,Capacitor_SMD:C_0603_1608Metric,1,0.075,tier 10,https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL10E104KC8VPNC/20498486
+J26,Converter 16,B2P-VH,B2P-VH,2 ways 3.96 mm,Connector_JST:JST_VH_B2P-VH_1x02_P3.96mm_Vertical,1,0.134,budget,https://www.digikey.com/en/products/detail/jst-sales-america-inc/B2P-VH/926547
+D56,Converter 16,SMAJ5.0A,SMAJ5.0A,5 V 400 W transient,Diode_SMD:D_SMA,1,0.305,budget,https://www.digikey.com/en/products/detail/littelfuse-inc/SMAJ5.0A/762250
+TP16,Converter 16,PCB,DIN,Bare board feature,TestPoint:TestPoint_Pad_D1.0mm,1,0,budget,
+R1,Sense bank 1,RC0603FR-07100RL,100,100 ohm 0603,Resistor_SMD:R_0603_1608Metric,1,0.025,tier 10,https://www.digikey.com/en/products/detail/yageo/RC0603FR-07100RL/726888
+R2,Sense bank 1,RC0603FR-07100RL,100,100 ohm 0603,Resistor_SMD:R_0603_1608Metric,1,0.025,tier 10,https://www.digikey.com/en/products/detail/yageo/RC0603FR-07100RL/726888
+C61,Sense bank 1,C0603C104K5RACTU,100n,100 nF 50 V 0603,Capacitor_SMD:C_0603_1608Metric,1,0.13,tier 1,https://www.digikey.com/en/products/detail/kemet/C0603C104K5RACTU/1465623
+D61,Sense bank 1,"PESD5V0S1BA,115",PESD5V0S1BA,5 V bidirectional,Diode_SMD:D_SOD-323,1,0.50,allowance,https://www.digikey.com/en/products/detail/nexperia-usa-inc/PESD5V0S1BA-115/1530843
+R3,Sense bank 1,RC0603FR-07100RL,100,100 ohm 0603,Resistor_SMD:R_0603_1608Metric,1,0.025,tier 10,https://www.digikey.com/en/products/detail/yageo/RC0603FR-07100RL/726888
+C62,Sense bank 1,C0603C104K5RACTU,100n,100 nF 50 V 0603,Capacitor_SMD:C_0603_1608Metric,1,0.13,tier 1,https://www.digikey.com/en/products/detail/kemet/C0603C104K5RACTU/1465623
+D62,Sense bank 1,"PESD5V0S1BA,115",PESD5V0S1BA,5 V bidirectional,Diode_SMD:D_SOD-323,1,0.50,allowance,https://www.digikey.com/en/products/detail/nexperia-usa-inc/PESD5V0S1BA-115/1530843
+R4,Sense bank 1,RC0603FR-07100RL,100,100 ohm 0603,Resistor_SMD:R_0603_1608Metric,1,0.025,tier 10,https://www.digikey.com/en/products/detail/yageo/RC0603FR-07100RL/726888
+C63,Sense bank 1,C0603C104K5RACTU,100n,100 nF 50 V 0603,Capacitor_SMD:C_0603_1608Metric,1,0.13,tier 1,https://www.digikey.com/en/products/detail/kemet/C0603C104K5RACTU/1465623
+D63,Sense bank 1,"PESD5V0S1BA,115",PESD5V0S1BA,5 V bidirectional,Diode_SMD:D_SOD-323,1,0.50,allowance,https://www.digikey.com/en/products/detail/nexperia-usa-inc/PESD5V0S1BA-115/1530843
+R5,Sense bank 1,RC0603FR-07100RL,100,100 ohm 0603,Resistor_SMD:R_0603_1608Metric,1,0.025,tier 10,https://www.digikey.com/en/products/detail/yageo/RC0603FR-07100RL/726888
+C64,Sense bank 1,C0603C104K5RACTU,100n,100 nF 50 V 0603,Capacitor_SMD:C_0603_1608Metric,1,0.13,tier 1,https://www.digikey.com/en/products/detail/kemet/C0603C104K5RACTU/1465623
+D64,Sense bank 1,"PESD5V0S1BA,115",PESD5V0S1BA,5 V bidirectional,Diode_SMD:D_SOD-323,1,0.50,allowance,https://www.digikey.com/en/products/detail/nexperia-usa-inc/PESD5V0S1BA-115/1530843
+R6,Sense bank 1,RC0603FR-07100RL,100,100 ohm 0603,Resistor_SMD:R_0603_1608Metric,1,0.025,tier 10,https://www.digikey.com/en/products/detail/yageo/RC0603FR-07100RL/726888
+C65,Sense bank 1,C0603C104K5RACTU,100n,100 nF 50 V 0603,Capacitor_SMD:C_0603_1608Metric,1,0.13,tier 1,https://www.digikey.com/en/products/detail/kemet/C0603C104K5RACTU/1465623
+D65,Sense bank 1,"PESD5V0S1BA,115",PESD5V0S1BA,5 V bidirectional,Diode_SMD:D_SOD-323,1,0.50,allowance,https://www.digikey.com/en/products/detail/nexperia-usa-inc/PESD5V0S1BA-115/1530843
+R7,Sense bank 1,RC0603FR-07100RL,100,100 ohm 0603,Resistor_SMD:R_0603_1608Metric,1,0.025,tier 10,https://www.digikey.com/en/products/detail/yageo/RC0603FR-07100RL/726888
+C66,Sense bank 1,C0603C104K5RACTU,100n,100 nF 50 V 0603,Capacitor_SMD:C_0603_1608Metric,1,0.13,tier 1,https://www.digikey.com/en/products/detail/kemet/C0603C104K5RACTU/1465623
+D66,Sense bank 1,"PESD5V0S1BA,115",PESD5V0S1BA,5 V bidirectional,Diode_SMD:D_SOD-323,1,0.50,allowance,https://www.digikey.com/en/products/detail/nexperia-usa-inc/PESD5V0S1BA-115/1530843
+R8,Sense bank 1,RC0603FR-07100RL,100,100 ohm 0603,Resistor_SMD:R_0603_1608Metric,1,0.025,tier 10,https://www.digikey.com/en/products/detail/yageo/RC0603FR-07100RL/726888
+C67,Sense bank 1,C0603C104K5RACTU,100n,100 nF 50 V 0603,Capacitor_SMD:C_0603_1608Metric,1,0.13,tier 1,https://www.digikey.com/en/products/detail/kemet/C0603C104K5RACTU/1465623
+D67,Sense bank 1,"PESD5V0S1BA,115",PESD5V0S1BA,5 V bidirectional,Diode_SMD:D_SOD-323,1,0.50,allowance,https://www.digikey.com/en/products/detail/nexperia-usa-inc/PESD5V0S1BA-115/1530843
+R9,Sense bank 1,RC0603FR-07100RL,100,100 ohm 0603,Resistor_SMD:R_0603_1608Metric,1,0.025,tier 10,https://www.digikey.com/en/products/detail/yageo/RC0603FR-07100RL/726888
+C68,Sense bank 1,C0603C104K5RACTU,100n,100 nF 50 V 0603,Capacitor_SMD:C_0603_1608Metric,1,0.13,tier 1,https://www.digikey.com/en/products/detail/kemet/C0603C104K5RACTU/1465623
+D68,Sense bank 1,"PESD5V0S1BA,115",PESD5V0S1BA,5 V bidirectional,Diode_SMD:D_SOD-323,1,0.50,allowance,https://www.digikey.com/en/products/detail/nexperia-usa-inc/PESD5V0S1BA-115/1530843
+R10,Sense bank 2,RC0603FR-07100RL,100,100 ohm 0603,Resistor_SMD:R_0603_1608Metric,1,0.025,tier 10,https://www.digikey.com/en/products/detail/yageo/RC0603FR-07100RL/726888
+C69,Sense bank 2,C0603C104K5RACTU,100n,100 nF 50 V 0603,Capacitor_SMD:C_0603_1608Metric,1,0.13,tier 1,https://www.digikey.com/en/products/detail/kemet/C0603C104K5RACTU/1465623
+D69,Sense bank 2,"PESD5V0S1BA,115",PESD5V0S1BA,5 V bidirectional,Diode_SMD:D_SOD-323,1,0.50,allowance,https://www.digikey.com/en/products/detail/nexperia-usa-inc/PESD5V0S1BA-115/1530843
+R11,Sense bank 2,RC0603FR-07100RL,100,100 ohm 0603,Resistor_SMD:R_0603_1608Metric,1,0.025,tier 10,https://www.digikey.com/en/products/detail/yageo/RC0603FR-07100RL/726888
+C70,Sense bank 2,C0603C104K5RACTU,100n,100 nF 50 V 0603,Capacitor_SMD:C_0603_1608Metric,1,0.13,tier 1,https://www.digikey.com/en/products/detail/kemet/C0603C104K5RACTU/1465623
+D70,Sense bank 2,"PESD5V0S1BA,115",PESD5V0S1BA,5 V bidirectional,Diode_SMD:D_SOD-323,1,0.50,allowance,https://www.digikey.com/en/products/detail/nexperia-usa-inc/PESD5V0S1BA-115/1530843
+R12,Sense bank 2,RC0603FR-07100RL,100,100 ohm 0603,Resistor_SMD:R_0603_1608Metric,1,0.025,tier 10,https://www.digikey.com/en/products/detail/yageo/RC0603FR-07100RL/726888
+C71,Sense bank 2,C0603C104K5RACTU,100n,100 nF 50 V 0603,Capacitor_SMD:C_0603_1608Metric,1,0.13,tier 1,https://www.digikey.com/en/products/detail/kemet/C0603C104K5RACTU/1465623
+D71,Sense bank 2,"PESD5V0S1BA,115",PESD5V0S1BA,5 V bidirectional,Diode_SMD:D_SOD-323,1,0.50,allowance,https://www.digikey.com/en/products/detail/nexperia-usa-inc/PESD5V0S1BA-115/1530843
+R13,Sense bank 2,RC0603FR-07100RL,100,100 ohm 0603,Resistor_SMD:R_0603_1608Metric,1,0.025,tier 10,https://www.digikey.com/en/products/detail/yageo/RC0603FR-07100RL/726888
+C72,Sense bank 2,C0603C104K5RACTU,100n,100 nF 50 V 0603,Capacitor_SMD:C_0603_1608Metric,1,0.13,tier 1,https://www.digikey.com/en/products/detail/kemet/C0603C104K5RACTU/1465623
+D72,Sense bank 2,"PESD5V0S1BA,115",PESD5V0S1BA,5 V bidirectional,Diode_SMD:D_SOD-323,1,0.50,allowance,https://www.digikey.com/en/products/detail/nexperia-usa-inc/PESD5V0S1BA-115/1530843
+R14,Sense bank 2,RC0603FR-07100RL,100,100 ohm 0603,Resistor_SMD:R_0603_1608Metric,1,0.025,tier 10,https://www.digikey.com/en/products/detail/yageo/RC0603FR-07100RL/726888
+C73,Sense bank 2,C0603C104K5RACTU,100n,100 nF 50 V 0603,Capacitor_SMD:C_0603_1608Metric,1,0.13,tier 1,https://www.digikey.com/en/products/detail/kemet/C0603C104K5RACTU/1465623
+D73,Sense bank 2,"PESD5V0S1BA,115",PESD5V0S1BA,5 V bidirectional,Diode_SMD:D_SOD-323,1,0.50,allowance,https://www.digikey.com/en/products/detail/nexperia-usa-inc/PESD5V0S1BA-115/1530843
+R15,Sense bank 2,RC0603FR-07100RL,100,100 ohm 0603,Resistor_SMD:R_0603_1608Metric,1,0.025,tier 10,https://www.digikey.com/en/products/detail/yageo/RC0603FR-07100RL/726888
+C74,Sense bank 2,C0603C104K5RACTU,100n,100 nF 50 V 0603,Capacitor_SMD:C_0603_1608Metric,1,0.13,tier 1,https://www.digikey.com/en/products/detail/kemet/C0603C104K5RACTU/1465623
+D74,Sense bank 2,"PESD5V0S1BA,115",PESD5V0S1BA,5 V bidirectional,Diode_SMD:D_SOD-323,1,0.50,allowance,https://www.digikey.com/en/products/detail/nexperia-usa-inc/PESD5V0S1BA-115/1530843
+R16,Sense bank 2,RC0603FR-07100RL,100,100 ohm 0603,Resistor_SMD:R_0603_1608Metric,1,0.025,tier 10,https://www.digikey.com/en/products/detail/yageo/RC0603FR-07100RL/726888
+C75,Sense bank 2,C0603C104K5RACTU,100n,100 nF 50 V 0603,Capacitor_SMD:C_0603_1608Metric,1,0.13,tier 1,https://www.digikey.com/en/products/detail/kemet/C0603C104K5RACTU/1465623
+D75,Sense bank 2,"PESD5V0S1BA,115",PESD5V0S1BA,5 V bidirectional,Diode_SMD:D_SOD-323,1,0.50,allowance,https://www.digikey.com/en/products/detail/nexperia-usa-inc/PESD5V0S1BA-115/1530843
+R17,Sense bank 2,RC0603FR-07100RL,100,100 ohm 0603,Resistor_SMD:R_0603_1608Metric,1,0.025,tier 10,https://www.digikey.com/en/products/detail/yageo/RC0603FR-07100RL/726888
+C76,Sense bank 2,C0603C104K5RACTU,100n,100 nF 50 V 0603,Capacitor_SMD:C_0603_1608Metric,1,0.13,tier 1,https://www.digikey.com/en/products/detail/kemet/C0603C104K5RACTU/1465623
+D76,Sense bank 2,"PESD5V0S1BA,115",PESD5V0S1BA,5 V bidirectional,Diode_SMD:D_SOD-323,1,0.50,allowance,https://www.digikey.com/en/products/detail/nexperia-usa-inc/PESD5V0S1BA-115/1530843
+U17,Cell monitor,LTC6813ILWE-1#3ZZTRPBF,LTC6813ILWE-1,18-channel monitor,Module16:LWE64,1,42.4623,tier 1,https://www.entegreci.com/en/urun/ltc6813ilwe-13zztrpbf/
+J1,Sense bank 1,B9B-XH-A,XH sense,9 ways 2.50 mm,Connector_JST:JST_XH_B9B-XH-A_1x09_P2.50mm_Vertical,1,0.34,budget,https://www.digikey.com/en/products/detail/jst-sales-america-inc/B9B-XH-A/1651042
+J2,Sense bank 2,B8B-XH-A,XH sense,8 ways 2.50 mm,Connector_JST:JST_XH_B8B-XH-A_1x08_P2.50mm_Vertical,1,0.30,budget,https://www.digikey.com/en/products/detail/jst-sales-america-inc/B8B-XH-A/1651049
+J3,Stack return,B2P-VH,STACK,2 ways 3.96 mm,Connector_JST:JST_VH_B2P-VH_1x02_P3.96mm_Vertical,1,0.134,budget,https://www.digikey.com/en/products/detail/jst-sales-america-inc/B2P-VH/926547
+D80,Stack return,SMBJ70A,SMBJ70A,70 V 600 W transient,Diode_SMD:D_SMB,1,0.50,budget,https://www.digikey.com/en/products/detail/littelfuse-inc/SMBJ70A/688291
+H1,Mechanical,PCB,M3,Bare board feature,MountingHole:MountingHole_3.2mm_M3,1,0,budget,
+H2,Mechanical,PCB,M3,Bare board feature,MountingHole:MountingHole_3.2mm_M3,1,0,budget,
+H3,Mechanical,PCB,M3,Bare board feature,MountingHole:MountingHole_3.2mm_M3,1,0,budget,
+H4,Mechanical,PCB,M3,Bare board feature,MountingHole:MountingHole_3.2mm_M3,1,0,budget,
+FID1,Mechanical,PCB,1mm,Bare board feature,Fiducial:Fiducial_1mm_Mask2mm,1,0,budget,
+FID2,Mechanical,PCB,1mm,Bare board feature,Fiducial:Fiducial_1mm_Mask2mm,1,0,budget,
+FID3,Mechanical,PCB,1mm,Bare board feature,Fiducial:Fiducial_1mm_Mask2mm,1,0,budget,
+R101,Monitor supply,RC0603FR-07100RL,100,1% 0.1 W,Resistor_SMD:R_0603_1608Metric,1,0.10,budget,https://www.digikey.com/en/products/detail/yageo/RC0603FR-07100RL/726888
+C101,Monitor supply,CL10E104KC8VPNC,100n HV,100 V X8L,Capacitor_SMD:C_0603_1608Metric,1,0.14,budget,https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL10E104KC8VPNC/20498486
+R102,Monitor supply,RC2010FK-07220RL,220,1% 0.75 W,Resistor_SMD:R_2010_5025Metric,1,0.35,budget,https://www.digikey.com/en/products/detail/yageo/RC2010FK-07220RL/5921157
+R103,Monitor supply,RC2010FK-07220RL,220,1% 0.75 W,Resistor_SMD:R_2010_5025Metric,1,0.35,budget,https://www.digikey.com/en/products/detail/yageo/RC2010FK-07220RL/5921157
+R104,Monitor supply,RC2010FK-07220RL,220,1% 0.75 W,Resistor_SMD:R_2010_5025Metric,1,0.35,budget,https://www.digikey.com/en/products/detail/yageo/RC2010FK-07220RL/5921157
+R105,Monitor supply,RC2010FK-07220RL,220,1% 0.75 W,Resistor_SMD:R_2010_5025Metric,1,0.35,budget,https://www.digikey.com/en/products/detail/yageo/RC2010FK-07220RL/5921157
+Q101,Monitor supply,FZT653TA,FZT653,100 V NPN,Package_TO_SOT_SMD:SOT-223-3_TabPin2,1,1.34,budget,https://www.digikey.com/en/products/detail/diodes-incorporated/FZT653TA/92830
+C102,Monitor supply,CL10E104KC8VPNC,100n HV,100 V X8L,Capacitor_SMD:C_0603_1608Metric,1,0.14,budget,https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL10E104KC8VPNC/20498486
+C103,Monitor supply,C0603C105K4RACTU,1u,16 V X7R,Capacitor_SMD:C_0603_1608Metric,1,0.40,budget,https://www.digikey.com/en/products/detail/kemet/C0603C105K4RACTU/2199788
+C104,Monitor supply,C0603C105K4RACTU,1u,16 V X7R,Capacitor_SMD:C_0603_1608Metric,1,0.40,budget,https://www.digikey.com/en/products/detail/kemet/C0603C105K4RACTU/2199788
+C105,Monitor supply,C0603C105K4RACTU,1u,16 V X7R,Capacitor_SMD:C_0603_1608Metric,1,0.40,budget,https://www.digikey.com/en/products/detail/kemet/C0603C105K4RACTU/2199788
+R106,Monitor diagnostics,RC0603FR-071ML,1M,1% 0.1 W,Resistor_SMD:R_0603_1608Metric,1,0.10,budget,https://www.digikey.com/en/products/detail/yageo/RC0603FR-071ML/729791
+TP101,Monitor diagnostics,PCB,B0,1 mm copper pad,TestPoint:TestPoint_Pad_D1.0mm,1,0,budget,
+TP102,Monitor diagnostics,PCB,VREG,1 mm copper pad,TestPoint:TestPoint_Pad_D1.0mm,1,0,budget,
+TP103,Monitor diagnostics,PCB,WDT,1 mm copper pad,TestPoint:TestPoint_Pad_D1.0mm,1,0,budget,
+TP104,Monitor diagnostics,PCB,VREF2,1 mm copper pad,TestPoint:TestPoint_Pad_D1.0mm,1,0,budget,
+TP105,Monitor diagnostics,PCB,DRIVE,1 mm copper pad,TestPoint:TestPoint_Pad_D1.0mm,1,0,budget,
+R107,Monitor isoSPI,RC0603FR-071K5L,1k5,1% 0.1 W,Resistor_SMD:R_0603_1608Metric,1,0.10,budget,https://www.digikey.com/en/products/detail/yageo/RC0603FR-071K5L/729811
+R108,Monitor isoSPI,RC0603FR-07634RL,634,1% 0.1 W,Resistor_SMD:R_0603_1608Metric,1,0.10,budget,https://www.digikey.com/en/products/detail/yageo/RC0603FR-07634RL/727341
+R109,Monitor isoSPI,RC0603FR-07100RL,100,1% 0.1 W,Resistor_SMD:R_0603_1608Metric,1,0.10,budget,https://www.digikey.com/en/products/detail/yageo/RC0603FR-07100RL/726888
+R110,Monitor isoSPI,RC0603FR-07100RL,100,1% 0.1 W,Resistor_SMD:R_0603_1608Metric,1,0.10,budget,https://www.digikey.com/en/products/detail/yageo/RC0603FR-07100RL/726888
+TR101,Monitor isoSPI,SM91502ALA-E,SM91502ALA-E,1:1 CT with choke,Module16:SM91502AL,1,2.35,budget,https://www.digikey.com/en/products/detail/bourns-inc/SM91502ALA-E/15211516
+C106,Monitor isoSPI,C0603C103K5RACTU,10n,50 V X7R,Capacitor_SMD:C_0603_1608Metric,1,0.20,budget,https://www.digikey.com/en/products/detail/kemet/C0603C103K5RACTU/411090
+J101,Monitor isoSPI,B2B-XH-A,isoSPI A,2.50 mm XH,Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical,1,0.10,budget,https://www.digikey.com/en/products/detail/jst-sales-america-inc/B2B-XH-A/1651045
+D101,Monitor isoSPI,CDSOD323-T05LC,CDSOD323-T05LC,5 V bidirectional,Diode_SMD:D_SOD-323,1,1.29,budget,https://www.digikey.com/en/products/detail/bourns-inc/CDSOD323-T05LC/3742080
+R111,Monitor sensing,RC0603FR-0710KL,10k,1% 0.1 W,Resistor_SMD:R_0603_1608Metric,1,0.10,budget,https://www.digikey.com/en/products/detail/yageo/RC0603FR-0710KL/726880
+C107,Monitor sensing,C0603C104K5RACTU,100n,50 V X7R,Capacitor_SMD:C_0603_1608Metric,1,0.13,budget,https://www.digikey.com/en/products/detail/kemet/C0603C104K5RACTU/1465623
+RT101,Monitor sensing,NCP18XH103F03RB,10k NTC,3380 K 1%,Resistor_SMD:R_0603_1608Metric,1,0.50,budget,https://www.digikey.com/en/products/detail/murata-electronics/NCP18XH103F03RB/1644665
+R112,Monitor sensing,RC0603FR-0710KL,10k,1% 0.1 W,Resistor_SMD:R_0603_1608Metric,1,0.10,budget,https://www.digikey.com/en/products/detail/yageo/RC0603FR-0710KL/726880
+C108,Monitor sensing,C0603C104K5RACTU,100n,50 V X7R,Capacitor_SMD:C_0603_1608Metric,1,0.13,budget,https://www.digikey.com/en/products/detail/kemet/C0603C104K5RACTU/1465623
+RT102,Monitor sensing,NCP18XH103F03RB,10k NTC,3380 K 1%,Resistor_SMD:R_0603_1608Metric,1,0.50,budget,https://www.digikey.com/en/products/detail/murata-electronics/NCP18XH103F03RB/1644665
+R113,Monitor sensing,RC0603FR-0710KL,10k,1% 0.1 W,Resistor_SMD:R_0603_1608Metric,1,0.10,budget,https://www.digikey.com/en/products/detail/yageo/RC0603FR-0710KL/726880
+C109,Monitor sensing,C0603C104K5RACTU,100n,50 V X7R,Capacitor_SMD:C_0603_1608Metric,1,0.13,budget,https://www.digikey.com/en/products/detail/kemet/C0603C104K5RACTU/1465623
+RT103,Monitor sensing,NCP18XH103F03RB,10k NTC,3380 K 1%,Resistor_SMD:R_0603_1608Metric,1,0.50,budget,https://www.digikey.com/en/products/detail/murata-electronics/NCP18XH103F03RB/1644665
+R114,Monitor sensing,RC0603FR-0710KL,10k,1% 0.1 W,Resistor_SMD:R_0603_1608Metric,1,0.10,budget,https://www.digikey.com/en/products/detail/yageo/RC0603FR-0710KL/726880
+C110,Monitor sensing,C0603C104K5RACTU,100n,50 V X7R,Capacitor_SMD:C_0603_1608Metric,1,0.13,budget,https://www.digikey.com/en/products/detail/kemet/C0603C104K5RACTU/1465623
+RT104,Monitor sensing,NCP18XH103F03RB,10k NTC,3380 K 1%,Resistor_SMD:R_0603_1608Metric,1,0.50,budget,https://www.digikey.com/en/products/detail/murata-electronics/NCP18XH103F03RB/1644665
+R115,Monitor sensing,RC0603FR-0710KL,10k,1% 0.1 W,Resistor_SMD:R_0603_1608Metric,1,0.10,budget,https://www.digikey.com/en/products/detail/yageo/RC0603FR-0710KL/726880
+C111,Monitor sensing,C0603C104K5RACTU,100n,50 V X7R,Capacitor_SMD:C_0603_1608Metric,1,0.13,budget,https://www.digikey.com/en/products/detail/kemet/C0603C104K5RACTU/1465623
+J102,Monitor sensing,B2B-XH-A,Remote NTC 1,2.50 mm XH,Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical,1,0.10,budget,https://www.digikey.com/en/products/detail/jst-sales-america-inc/B2B-XH-A/1651045
+R116,Monitor sensing,RC0603FR-0710KL,10k,1% 0.1 W,Resistor_SMD:R_0603_1608Metric,1,0.10,budget,https://www.digikey.com/en/products/detail/yageo/RC0603FR-0710KL/726880
+C112,Monitor sensing,C0603C104K5RACTU,100n,50 V X7R,Capacitor_SMD:C_0603_1608Metric,1,0.13,budget,https://www.digikey.com/en/products/detail/kemet/C0603C104K5RACTU/1465623
+J103,Monitor sensing,B2B-XH-A,Remote NTC 2,2.50 mm XH,Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical,1,0.10,budget,https://www.digikey.com/en/products/detail/jst-sales-america-inc/B2B-XH-A/1651045
+R117,Monitor sensing,RC0603FR-0710KL,10k,1% 0.1 W,Resistor_SMD:R_0603_1608Metric,1,0.10,budget,https://www.digikey.com/en/products/detail/yageo/RC0603FR-0710KL/726880
+C113,Monitor sensing,C0603C104K5RACTU,100n,50 V X7R,Capacitor_SMD:C_0603_1608Metric,1,0.13,budget,https://www.digikey.com/en/products/detail/kemet/C0603C104K5RACTU/1465623
+J104,Monitor sensing,B2B-XH-A,Remote NTC 3,2.50 mm XH,Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical,1,0.10,budget,https://www.digikey.com/en/products/detail/jst-sales-america-inc/B2B-XH-A/1651045
+R118,Monitor sensing,RC0603FR-0710KL,10k,1% 0.1 W,Resistor_SMD:R_0603_1608Metric,1,0.10,budget,https://www.digikey.com/en/products/detail/yageo/RC0603FR-0710KL/726880
+C114,Monitor sensing,C0603C104K5RACTU,100n,50 V X7R,Capacitor_SMD:C_0603_1608Metric,1,0.13,budget,https://www.digikey.com/en/products/detail/kemet/C0603C104K5RACTU/1465623
+J105,Monitor sensing,B2B-XH-A,Remote NTC 4,2.50 mm XH,Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical,1,0.10,budget,https://www.digikey.com/en/products/detail/jst-sales-america-inc/B2B-XH-A/1651045
+R119,Monitor sensing,RC0603FR-0710KL,10k,1% 0.1 W,Resistor_SMD:R_0603_1608Metric,1,0.10,budget,https://www.digikey.com/en/products/detail/yageo/RC0603FR-0710KL/726880
+R120,Monitor sensing,RC0603FR-0710KL,10k,1% 0.1 W,Resistor_SMD:R_0603_1608Metric,1,0.10,budget,https://www.digikey.com/en/products/detail/yageo/RC0603FR-0710KL/726880
+C115,Monitor sensing,C0603C104K5RACTU,100n,50 V X7R,Capacitor_SMD:C_0603_1608Metric,1,0.13,budget,https://www.digikey.com/en/products/detail/kemet/C0603C104K5RACTU/1465623
+D102,Monitor sensing,"PESD5V0S1BA,115",ESD 5V,5 V bidirectional,Diode_SMD:D_SOD-323,1,0.2,budget,https://www.nexperia.com/product/pesd5v0s1ba
+D103,Monitor sensing,"PESD5V0S1BA,115",ESD 5V,5 V bidirectional,Diode_SMD:D_SOD-323,1,0.2,budget,https://www.nexperia.com/product/pesd5v0s1ba
+D104,Monitor sensing,"PESD5V0S1BA,115",ESD 5V,5 V bidirectional,Diode_SMD:D_SOD-323,1,0.2,budget,https://www.nexperia.com/product/pesd5v0s1ba
+D105,Monitor sensing,"PESD5V0S1BA,115",ESD 5V,5 V bidirectional,Diode_SMD:D_SOD-323,1,0.2,budget,https://www.nexperia.com/product/pesd5v0s1ba
+Total,,,,,,325,408.23,,

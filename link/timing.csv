@@ -1,0 +1,5 @@
+Cable_m,Clock_kHz,Period_ns,Cable_roundtrip_ns,PCB_roundtrip_ns,Modeled_roundtrip_ns,ADI_cable_margin_ns,Period_floor_margin_ns,Return_budget_margin_ns,MISO_halfcycle_margin_ns,Screen
+2,500,2000.0,21.64,2,44.0,1076.36,1000.0,1115.2371,534.2371,within
+2,1000,1000.0,21.64,2,44.0,76.36,0.0,115.2371,84.2371,within
+10,500,2000.0,90.44,2,114.3991,1007.56,1000.0,1044.838,534.2371,within
+10,1000,1000.0,90.44,2,114.3991,7.56,0.0,44.838,84.2371,within
